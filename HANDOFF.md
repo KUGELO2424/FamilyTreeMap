@@ -8,7 +8,7 @@ Plik dla kolejnej rozmowy z Claude: co zrobione, co dalej, jakie są tropy. Plan
 
 - Repozytorium git (gałąź `main`); Faza 0 to `ad19def`, Faza 1 to `42d534d`; faza 2 w kolejnych commitach.
 - Postgres 17 w Dockerze: kontener `drzewo-db`, port `127.0.0.1:5434`, hasło w `.env` (poza Gitem).
-- Baza: 63 osoby (8 żyjących), 29 małżeństw, 60 dokumentów, 179 dowodów, 33 otwarte zagadki, 18 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: 1704 (Antoni Tukalski-Nielubowicz, za artykułem Czeppe z ksiąg Pińska); z dokumentów: 1839 (Szymon Niewiadomski i Marianna Iwińska, parafia Ciechanów).
+- Baza: 63 osoby (8 żyjących), 29 małżeństw, 64 dokumenty, 181 dowodów, 33 otwarte zagadki, 18 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: 1704 (Antoni Tukalski-Nielubowicz, za artykułem Czeppe z ksiąg Pińska); z dokumentów: 1839 (Szymon Niewiadomski i Marianna Iwińska, parafia Ciechanów).
 
 ## Faza 1: co ustaliliśmy
 
@@ -65,6 +65,7 @@ Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każd
 - **Łuków 1911 (29.12, 18:22–18:39, Geneteka + metryki)**: aktu zgonu Stanisława w parafii Łuków **nie ma** (Geneteka nie indeksuje Łukowa po 1868; skany AP Siedlce, zesp. 601: skorowidz Т/М/Н i akty 117–140 z 1–15.03.1911). Zgon zapewne wpisano w parafii pochówku (Pińsk?). Notatka: `badania/skany/1911-lukow-Z-brak-tukalski.md`.
 - **Prasa z marca 1911 (29.12, 18:40–19:26, Polona)**: Kurjer Warszawski 67/1911 (dod. poranny) – Stanisław zmarł „w pociągu pocztowym na odnodze brzeskiej od st. Łuków … w wagonie 2-ej kl.”, „obywatel ziemski z pow. pińskiego”. Słowo 72/1911, „Lista zmarłych”: „**W Pińsku** Tukalski-Nielubowicz Stanisław, obywatel ziemski, l. 45” – wspiera pogrzeb w Pińsku. Płatnego nekrologu w KW 68–79 i Słowie 68–73 nie ma. Nowe tropy (wycinki): Kazimierz T.-N. z Nienkowicz i Edyta Ratyńska (Kraj 24/1905), Antoni T.-N. sprzedał ok. 2240 dzies. w pow. pińskim (1925).
 - **Kazimierz 1905 i Antoni 1925 (29.12, 19:29–19:45, Polona)**: „Kraj” 24/1905 – **Kazimierz T.-N., właściciel Nienkowicz, ślub 14.06.1905 w kaplicy Maltańskiej w Petersburgu z Edytą Ratyńską** (córką Bohdana, dobra Sińcze, pow. ihumeński). Gazeta Sądowa 7/1925 (i Obwieszczenia 12/1925) – Antoni T.-N. sprzedał Aleksandrze Korol majątek **Planta-Murowana** (gm. Pohost Zahorodzki, ok. 2240 dzies.). Obu nie dodałem jako osób – brak drugiego szczegółu łączącego z linią Stanisława; zapisane w zagadce 48.
+- **Ojciec Kazimierza (29.12, 19:38–19:54, Polona)**: „Słowo” 151/1905 – Kazimierz był **synem „pp. Janostwa Tukalskich-Nielubowiczów”** (Jan żył w 1905; zgadza się z Janem zm. 1909 i „I. B.” na Nienkowiczach 1889/90). Nienkowicze: parcelacja 200 ha 1927, w 1939 „p. N. Nielubowiczowa”. Obwieszczenia 82/1925 (tylko wycinki): Anna T.-N. żąda regulacji majątku 1156 dzies. po Władysławie i Stanisławie-Benedykcie. Jana i Kazimierza nadal nie ma jako osób – brakuje ogniwa Jan → Benedykt.
 - GenBaza: wbudowana przeglądarka dostaje 403 (Cloudflare); stopka stron prosi agentów o przerwanie. Właściciel zgodził się na pojedyncze strony w swoim Chrome (zasady w `badania/zasady.md`).
 - Inny Karol Szlezyngier (żona Jadwiga Tołoczko) miał córkę Leokadię (ślub w Radomiu 1923); związek nieznany.
 

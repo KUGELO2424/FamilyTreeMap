@@ -115,3 +115,21 @@ Wniosek: płatnego nekrologu z datą i miejscem pogrzebu nie znaleziono (OCR mo�
 | 29.12 19:33 | Kraj 24/1905, skan 24 („Zaślubiny i zaręczyny”) | **14.06.1905 n. st., kaplica Maltańska w Petersburgu: ślub Kazimierza T.-N., właściciela dóbr Niańkiewicze w Pińskiem, z Edytą Ratyńską, córką Bohdanostwa Ratyńskich z dóbr Sińcze w pow. ihumeńskim** |
 | 29.12 19:36 | Obwieszczenia Publiczne 12/1925, skan 6 | trafienie jest, ale warstwa OCR pusta i skan się nie wczytał (serwer obrazów, bez 403/429) – tekst z wycinka: „2239,80 dzies., nabyty przez Aleksandrę Korol od Antoniego Tukalskiego-Nielubowicza” |
 | 29.12 19:41 | Gazeta Sądowa 7/1925, skan 16 (s. 112) | Wydział Hipoteczny SO w Pińsku (31.01.1925), termin 26.09.1925: „21/979. Majątek ziemski **Planta-Murowana w gm. Pohost-Zahorodzkie**, pow. Pińskim, ok. 2239,90 dzies., nabyty przez Aleksandrę Korol od Antoniego Tukalskiego-Nielubowicza” |
+
+### Ojciec Kazimierza (29.12.2026 19:38–19:54)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 29.12 19:38 | treść: „"Kazimierz Tukalski-Nielubowicz"” | 0 |
+| 29.12 19:39 | treść: „"Tukalska-Nielubowicz"” | 7 – tylko wzmianki po 1927 (Zbiór Orzeczeń SN 1927, indeksy BZCz, dzienniki urzędowe 1973/1978) |
+| 29.12 19:40 | treść: „"z Ratyńskich"” | 32 – żadne o Edycie ani Bohdanie z Sińcza |
+| 29.12 19:41 | treść: Nielubowiczowa / -owej / -ówna | 82 – m.in. Czas 190/1939 (Nienkowicze), Obwieszczenia 82/1925 (Anna), Gazeta Sądowa 9/1933 (Helena T.-N., siostra ubezwłasnowolnionego – nieotwarte), Życie Polesia 10/1925 (nieotwarte) |
+| 29.12 19:43 | Czas 190/1939 679b16c4-6e59-4e45-bfdd-97b06e177ac9, skan 10 | „u p. N. Nielubowiczowej w Nienkowiczach (gmina Moroczno)” – sprzedaż drewna dębowego |
+| 29.12 19:44 | treść: „"Kazimierza Tukalskiego"” | 8 – m.in. **Słowo 151/1905** a3c9dca6-bead-4a1d-a8be-f877ae144e4c, Czas 8/1927 83ecaffe-7121-40bb-b16e-ebf49ba32162, Dz. Urz. MRR 1/2 1927 780b055a-a121-4db1-b3a7-f9efc47a93cc, Gazeta Sądowa 39/1927 (3113 dzies., gm. Moroczno), 52/1925 i 31/1930 (przejęcia na Skarb Państwa) |
+| 29.12 19:46 | Słowo 151/1905, skan 3 | **„p. Kazimierza Tukalskiego-Nielubowicza, właściciela dóbr Niańkiewicze w Pińskiem, syna pp. Janostwa Tukalskich-Nielubowiczów”**; ślubu udzielił ks. prałat Świderski o 16:00 |
+| 29.12 19:47 | Czas 8/1927, skan 3 | 200 ha z maj. Nienkowicze wł. Kazimierza T.-N. do parcelacji |
+| 29.12 19:48 | treść: „"Tukalskich"” | 10 – Obwieszczenia 82/1925 (01753003-9db0-4ceb-95ac-599bb7d4beac): Anna T.-N., 1156 dzies. 537 sążni po Władysławie i Stanisławie-Benedykcie |
+| 29.12 19:49–19:51 | Obwieszczenia 82/1925, skan 5 | trafienie jest, warstwa OCR pusta (jak 12/1925); jedno wyszukiwanie w obiekcie z omyłkowo sklejonym słowem |
+| 29.12 19:52 | treść: „"Anny Tukalskiej"” | 1 – ten sam wycinek |
+| 29.12 19:53 | treść: „"Nielubowiczowej majątek"” … | 0 |
+| 29.12 19:54 | treść: „"Stanisławie-Benedykcie"” | 2 – Obwieszczenia 82/1925 i **Obwieszczenia 20/1926 s. 10** (nieotwarte) |

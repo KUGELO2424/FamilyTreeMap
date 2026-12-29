@@ -1,4 +1,4 @@
--- Porcja 35 (29.12.2026, 21:48–21:53): Adam T.-N. (zm. 1838 w Plancie) w FamilySearch – wynik negatywny.
+-- Porcja 35 (29.12.2026, ok. 21:47–21:49): Adam T.-N. (zm. 1838 w Plancie) w FamilySearch – wynik negatywny.
 -- Indeks kolekcji 4158550 jest tylko cyrylicą i dla Nielubowiczów/Tukalskich zaczyna się od 1864 (ślub Władysława);
 -- „Адам Нелюбович” zm. 1835–1841 – 0 trafień (13 luźnych, obcych); łacińskie „Nielubowicz” – 9 trafień, sama transliteracja-szum;
 -- Нелюбович z datami 1800–1860 – filtr nie działa, najstarsze trafienia to 1864+. Katalog FS po miejscu „Pinsk” – 0 wyników.

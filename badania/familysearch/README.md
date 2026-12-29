@@ -23,11 +23,12 @@ Kolekcja: **Беларусь, Минск Метрические Книги, 1700
 | 29.12 ok. 21:09–21:12 | obraz 465 i ponownie 459, film 007766645 (Prużana, śluby 1897 i 1896) | akt 10/1897 Janiny – odczytany; poprawka matki Anny: Cecylia z Andrzejkowiczów (?) |
 | 29.12 ok. 21:12 | indeks: Корсак, matka Цецилия | luźne dopasowania, nic nowego |
 | 29.12 ok. 21:13–21:16 | indeks: Юрковский z ojcem Карл; Мальвина Юрковская; rekord 6VSL-RPSJ → obraz 816, film 007766806 | zgon Malwiny Konstantinowny Jurkowskiej 1913 – inna osoba, odrzucony |
+| 29.12 ok. 21:30–21:33 | obraz 506, film 007766806 (Pińsk, zgony 1911) | akt 44/1911 Leokadii – odczytany: **zostawiła synów Aleksandra i Kazimierza**; pochowana w grobowcu rodzinnym w Nienkowiczach |
 
 Uwaga: godziny w wierszach z porcji 29–30 (20:55–21:37) były szacowane i są przesunięte – część z nich wypada po rzeczywistym czasie pracy; kolejność wierszy jest prawdziwa. Od porcji 31 godziny podawane z zegara systemowego (ok.).
 
-Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `../skany/1864-1907-familysearch-wladyslaw-stanislaw.md`, `../skany/1890-1897-familysearch-irena-korsakowie.md`.
+Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `../skany/1864-1907-familysearch-wladyslaw-stanislaw.md`, `../skany/1890-1897-familysearch-irena-korsakowie.md`, `../skany/1911-familysearch-zgon-leokadii.md`.
 
 ## Do obejrzenia później (skany jeszcze nieczytane)
 
-- Zgon Leokadii 1911 (wpis miński): `3:1:3Q9M-CSM4-89GB-Y`
+- (wszystkie zanotowane skany przeczytane)

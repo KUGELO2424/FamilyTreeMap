@@ -61,3 +61,4 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 13:52 | B | Niekrasów (rid 9) | imię Karol, bez nazwiska, 1898–1901 | 0 (bez nazwiska nie szuka) | `wyniki/B-13sk-9-niekrasow-1895-1905-test.json` |
 | 29.12 13:54 | B | Niekrasów (rid 9) | Nowak 1895–1905 (test zasięgu) | 14, lata 1895–1904: indeks skrócony, bez rodziców | `wyniki/B-13sk-9-niekrasow-1895-1905-test.json` |
 | 29.12 13:54–13:58 | metryki | Niekrasów (zespół 0243d, `id456`) | wyszukiwarka, powiat staszowski, zespół | skany tylko 1810–12, 1817–25, 1919–22; **brak 1899–1900** | — |
+| 29.12 14:02–14:08 | GenBaza (Chrome właściciela) | Niekrasów 1899 (AP_Sandomierz-24) | spis archiwów, zespół, rocznik, skorowidz (pliki 036–037), akt (plik 026) | **akt 102/1899 odczytany**; Geneteka go nie ma | `badania/skany/1899-niekrasow-U-102-karol-roman-szlezyngier.md` |

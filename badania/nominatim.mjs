@@ -29,6 +29,7 @@ const MIEJSCA = {
   lewiczyn: "Lewiczyn, powiat grójecki",
   kociszew: "Kociszew, powiat grójecki",
   bierwce: "Bierwce, powiat radomski",
+  kowalkow: "Kowalków, mazowieckie",
 };
 
 const UA = "drzewo-genealogiczne-prywatne/0.1 (projekt lokalny, pojedyncze zapytania)";

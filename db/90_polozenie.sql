@@ -8,6 +8,7 @@ from (values
   ('lewiczyn', 51.80127, 20.86047, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6634814', 'gmina Belsk Duży'),
   ('kociszew', 51.85545, 20.92725, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6630213', 'gmina Grójec'),
   ('bierwce', 51.56622, 21.15932, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3380546', 'gmina Jedlińsk'),
+  ('kowalkow', 51.23756, 21.39949, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3639467', 'gmina Kazanów'),
   ('radom', 51.41673, 21.16074, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/1668045', null),
   ('kozienice', 51.58497, 21.54988, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/2649921', 'gmina Kozienice'),
   ('wierzbica', 51.24929, 21.07925, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3425064', 'gmina Wierzbica'),

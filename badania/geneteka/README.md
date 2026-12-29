@@ -163,3 +163,13 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 23:33 | D | mazowieckie, wszystkie | Cielniak 1866–1945 (strona 1 z 4) | Apolonia (Urban, Józefa Drozd) zm. 1877 Lisów, 1 rok; **Wojciech „Cielnik” (Urban, Józefa) zm. 24.12.1879 Radom św. Jan**; Wojciech zm. 1881 Lisów | — |
 | 29.12 23:35 | B | mazowieckie, wszystkie | Cielnik 1866–1885 | 52 (to samo co Cielniak), Grzegorza brak | — |
 | 29.12 23:36 | skan | FamilySearch, Wierzbica Z 1939 | akt 120 | **Grzegorz, 66 l., syn Urbana i Józefy z Drożdżów, wdowa Eleonora z Mierzwów** – `../skany/1939-wierzbica-Z-120-grzegorz-cielniak.md` | — |
+| 29.12 23:37 | B | mazowieckie, wszystkie | Wojtal + Piątek | 4, nie nasi | — |
+| 29.12 23:39 | B | mazowieckie, wszystkie | Wojtal Józef + Agnieszka 1855–1895 | 1: Marianna ur. 1869 Bukówno 22 (Młodynie), matka Agnieszka „Pentka” – kandydatka | — |
+| 29.12 23:41 | B | mazowieckie, wszystkie | Wojtal + Pentka | to samo 1 | — |
+| 29.12 23:43 | S | mazowieckie, wszystkie | Wojtal Józef + Agnieszka 1845–1875 | 1, nie ten (Bąk × Chmielewska, Bukówno 1865) | — |
+| 29.12 23:43–23:46 | skany | metryki, Kowala 1893 M (0143d) i Odechów 1865 Z (0149d) | akty 41 i 23 | **Karolina z Siwirskich Klimer, 63 l., wdowa po Romanie zm. 22.03.1865; Roman Klimer, młynarz, 38 l., zm. 22.03.1865 Kowalków** – `../skany/1893-kowala-M-41-jablonski-klimer.md`, `../skany/1865-odechow-Z-23-roman-klimer.md` | — |
+| 29.12 23:45 | D | mazowieckie, wszystkie | Klimer Roman 1855–1875 | 3: Antonina (Roman, Karolina Siewierska) zm. 1862 Wielgie; **Roman zm. 22.03.1865 Odechów 23**; Katarzyna zm. 1865 | — |
+| 29.12 23:47 | S | mazowieckie, wszystkie | Klimer Roman 1840–1865 | brak danych | — |
+| 29.12 23:49 | B | mazowieckie, wszystkie | Klimer + Siwierska | 3: Jan 1853 Iłża (Seredzice Bliższe), Antonina 1856 Iłża, Katarzyna 1864 Odechów (Kowalków) | — |
+| 29.12 23:51 | B | mazowieckie, wszystkie | Klimer Roman 1818–1835 | brak danych | — |
+| 29.12 23:53 | B | mazowieckie, wszystkie | Siwierski + Dębska | 1, nie nasi | — |

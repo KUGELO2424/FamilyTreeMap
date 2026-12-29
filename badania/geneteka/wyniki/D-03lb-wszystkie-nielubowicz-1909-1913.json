@@ -1,0 +1,9 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=03lb&rid=D&search_lastname=Nielubowicz&search_name=&search_lastname2=&search_name2=&from_date=1909&to_date=1913",
+  "pobrano": "2026-12-29T18:24:50+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "D", "teren": "lubelskie", "parafia": "wszystkie", "search_lastname": "Nielubowicz", "od": 1909, "do": 1913, "exac": false },
+  "status": "brak wyników",
+  "wiersze": []
+}

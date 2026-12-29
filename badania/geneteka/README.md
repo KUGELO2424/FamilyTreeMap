@@ -106,3 +106,7 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 16:25 | B | Białoruś, wszystkie | Tukalski 1830–1915, dokładne | 37: tylko Zelwa, Słonim, Różana, Międzyrzecz (rodziny mieszczańskie); żadnego wpisu z Pińska, żadnego Stanisława ok. 1860–1880 z ojcem Władysławem | — |
 | 29.12 16:27 | D | Białoruś, wszystkie | Tukalski 1850–1945, dokładne | 17: tylko Słonim, Zelwa, Międzyrzecz; nic z Pińska | — |
 | 29.12 16:29 | B | Białoruś, wszystkie | Skorsak | 1 (Skorszyn, Wasiliszki 1881 – nie nasz) | — |
+| 29.12 18:22 | D | lubelskie, wszystkie | Tukalski 1909–1913 | 0 | `wyniki/D-03lb-wszystkie-tukalski-1909-1913.json` |
+| 29.12 18:24 | D | lubelskie, wszystkie | Nielubowicz 1909–1913 | 0 (Łuków: zgony zindeksowane tylko do 1830 i 1866–68, wg Katalogu Zasobów Metrykalnych) | `wyniki/D-03lb-wszystkie-nielubowicz-1909-1913.json` |
+| 29.12 18:26 | D | Łuków (rid zgonów 1966) | próba (Kowalski 1905–1915) | 0, czyli lata 1905–1915 nie są w indeksie; rid parafii Łuków: U 1998, M 656, Z 1966 | — |
+| 29.12 18:27–18:39 | skany | metryki, Łuków 1911 Z (zespół 601) | skorowidz SkZ-02/03, akty 85–92, 117–140 | **brak aktu Stanisława** (szczegóły: `../skany/1911-lukow-Z-brak-tukalski.md`) | — |

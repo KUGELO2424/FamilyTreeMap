@@ -28,6 +28,7 @@ const MIEJSCA = {
   boruty: "Boruty, powiat grójecki",
   lewiczyn: "Lewiczyn, powiat grójecki",
   kociszew: "Kociszew, powiat grójecki",
+  bierwce: "Bierwce, powiat radomski",
 };
 
 const UA = "drzewo-genealogiczne-prywatne/0.1 (projekt lokalny, pojedyncze zapytania)";

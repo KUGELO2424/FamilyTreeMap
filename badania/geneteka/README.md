@@ -153,3 +153,13 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 23:09 | S | mazowieckie, wszystkie | Cielniak + Wojtala | 2: **Radom św. Jan 41/1898 (02.02.1898): Grzegorz (Urban, Józefa Drozd) × Maryanna Wojtal (Józef, Agnieszka Piątek)**; Wierzbica 21/1919 (znany) | — |
 | 29.12 23:10 | B | mazowieckie, wszystkie | Cielniak + Wojtala | 2: **Jan ur. 05.11.1898, Radom św. Jan 1266**; Aleksander ur. 12.12.1904 (1570/1904) | — |
 | 29.12 23:13 | D | mazowieckie, wszystkie | Cielniak + Wojtala | 2: Aleksander zm. 02.02.1906 (Radom św. Jan 60); Jan zm. 1938 Wierzbica 16 (znany) | — |
+| 29.12 23:17 | B | mazowieckie, wszystkie | Cielniak + Drozd | 3: Walenty 1867 (Lisów, Kruszyny), Wojciech 1881 i Józef 1882 (Lisów, Bierwce) – dzieci Urbana i Józefy | — |
+| 29.12 23:19 | S | mazowieckie, wszystkie | Cielniak Urban + Drozd | 2 (Urban jako ojciec): ślub Grzegorza 1898 Radom; Stanisław × Barbara Jańczyk, Lisów 7/1900 (Bierwce) | — |
+| 29.12 23:21–23:23 | B | mazowieckie, wszystkie | Cielniak 1855–1880 (2 strony) | 67; Grzegorza brak | — |
+| 29.12 23:25 | S | mazowieckie, wszystkie | Cielniak Urban 1845–1880 | **Goryń 1/1866: Urban (Błażej, Franciszka) × Józefa Dróźdź (Stanisław, Agnieszka Ciołek)** | — |
+| 29.12 23:27 | B | mazowieckie, wszystkie | Cielniak Urban | 7: **Urban ur. 11.05.1841 Bierwce (Goryń 22, Błażej i Franciszka Górka)**; dzieci z Józefą: 1867, 1881, 1882, Agnieszka 1886 (Godzisz); z Franciszką Maj: 1894, 1895 | — |
+| 29.12 23:29 | B | mazowieckie, wszystkie | (puste nazwisko: Grzegorz + Drozd) | zapytanie stracone | — |
+| 29.12 23:31 | B | mazowieckie, wszystkie | Celniak 1865–1885 | 6, nie nasi | — |
+| 29.12 23:33 | D | mazowieckie, wszystkie | Cielniak 1866–1945 (strona 1 z 4) | Apolonia (Urban, Józefa Drozd) zm. 1877 Lisów, 1 rok; **Wojciech „Cielnik” (Urban, Józefa) zm. 24.12.1879 Radom św. Jan**; Wojciech zm. 1881 Lisów | — |
+| 29.12 23:35 | B | mazowieckie, wszystkie | Cielnik 1866–1885 | 52 (to samo co Cielniak), Grzegorza brak | — |
+| 29.12 23:36 | skan | FamilySearch, Wierzbica Z 1939 | akt 120 | **Grzegorz, 66 l., syn Urbana i Józefy z Drożdżów, wdowa Eleonora z Mierzwów** – `../skany/1939-wierzbica-Z-120-grzegorz-cielniak.md` | — |

@@ -1,0 +1,14 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=07mz&rid=D&search_lastname=Szlezyngier&search_name=Franciszek&search_lastname2=&from_date=&to_date=&exac=",
+  "czas": "2026-12-29T15:56:41+01:00",
+  "wiersze": [
+    "1861 | 140 | Franciszek Szlezyngier | — | Solec nad Wisłą | dane ze skorowidza",
+    "1891 | 61 | Franciszek Szlezyngier (Ślezyngier) | o. Józef | m. Elżbieta Wojciechowska | Szydłowiec",
+    "1897 | 64 | Katarzyna Różycka (Szlezyngier), mąż Franciszek | o. Franciszek | m. Marianna Wójcikowska | Solec nad Wisłą | zm. 04.06.1897",
+    "1909 | 1107 | Stanisław Szlezyngier | o. Franciszek | m. Marianna | Radom św. Jan Chrzciciel | zm. 22.12.1909",
+    "1912 | 830 | Antonina Szlezyngier | o. Franciszek | m. Cecylia Kowalska | Radom św. Jan Chrzciciel | zm. 02.10.1912",
+    "1933 | 110 | Franciszek Szlezyngier | o. Józef | m. Marjanna Stadnicka | Radom Opieki NMP | zm. 20.05.1933",
+    "1945 | 654 | Karol Roman Szlezyngier | o. Franciszek | m. Cecylia Kowalska | Radom św. Jan Chrzciciel | zm. 27.08.1945"
+  ],
+  "wniosek": "Kandydat na zgon Franciszka (ojca Karola): Radom NMP 1933 akt 110, zm. 20.05.1933, syn Józefa i Marianny Stadnickiej. Ta sama parafia co zgon Cecylii (1931). Indeks nie wymienia żony – identyfikacja prawdopodobna."
+}

@@ -1,0 +1,10 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=07mz&rid=D&search_lastname=Szlezyngier&search_name=&search_lastname2=Kowalska&from_date=&to_date=&exac=",
+  "czas": "2026-12-29T15:40:33+01:00",
+  "wiersze": [
+    "1912 | 830 | Antonina Szlezyngier | o. Franciszek | m. Cecylia Kowalska | Radom św. Jan Chrzciciel | Radom | zm. 02.10.1912 | AP Radom",
+    "1931 | 161 | Cecylja Szlezyngier z d. Kowalska | o. Jakób | m. Marjanna Orlicka | Radom Opieki NMP | Radom | zm. 17.09.1931",
+    "1945 | 654 | Karol Roman Szlezyngier | o. Franciszek | m. Cecylia Kowalska | Radom św. Jan Chrzciciel | Radom | zm. 27.08.1945"
+  ],
+  "wniosek": "Zgon Cecylii (rodzice Jakub i Marianna z Orlickich), zgon Karola Romana w Radomiu 1945, zgon siostry Antoniny 1912."
+}

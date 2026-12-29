@@ -85,3 +85,17 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 15:23 | S | mazowieckie, wszystkie | Niewiadomska Marianna 1866–1885 | 50 (obcięte do 1873); **1871 akt 28 Ciechanów, Niechodzin: Antoni Kaczorowski + Marianna Niewiadomska z d. Iwińska (Jan, Franciszka Bazylak)** – powtórny ślub wdowy | `wyniki/S-07mz-wszystkie-niewiadomska-marianna-1866-1885.json` |
 | 29.12 15:25 | D | mazowieckie, wszystkie | Kaczorowska Marianna 1871–1925 | 51 (obcięte); w pierwszych 50 brak Ciechanowa/Niechodzina; zgonu Marianny nie ustalono | — |
 | 29.12 15:27 | D | mazowieckie, wszystkie | Budzyński Józef 1925–1960 | 20; zgonu Józefa (ur. 1859) brak; Lekowo 1927 akt 84: Karol, syn Józefa i Bronisławy Kosińskiej (Regimin) – raczej rodzina syna Józefa (ur. 1896), nie dodany | — |
+| 29.12 15:36 | S | łódzkie, wszystkie | Szlezyngier + Kowalska | 1: Kobiele Wielkie 1858 (Adrysiak + Bronisława Szlezyngier) – nie dotyczy | — |
+| 29.12 15:38 | S | Warszawa, wszystkie | Szlezyngier + Kowalska | 1: **Janina Marta Szlezyngier (Franciszek, Cecylia Kowalska) + Bolesław Leon Paluchowski, Warszawa-Mokotów św. Michał 1943, akt 278** | `wyniki/S-71wa-szlezyngier-kowalska.json` |
+| 29.12 15:40 | D | mazowieckie, wszystkie | Szlezyngier + Kowalska | 3: **Cecylia z Kowalskich zm. 17.09.1931 Radom NMP akt 161 (rodzice Jakub, Marianna Orlicka)**; **Karol Roman zm. 27.08.1945 Radom św. Jan akt 654**; Antonina zm. 02.10.1912 Radom św. Jan akt 830 | `wyniki/D-07mz-szlezyngier-kowalska.json` |
+| 29.12 15:42 | D | świętokrzyskie, wszystkie | Szlezyngier + Kowalska | 1: **Antoni zm. 31.08.1905, Osiek akt 95, Suchowola** (ur. 16.01.1905) | — |
+| 29.12 15:44 | B | świętokrzyskie, wszystkie | Kowalska Cecylia + Orlicka 1855–1872 | 0 | — |
+| 29.12 15:46 | B | mazowieckie, wszystkie | Kowalska Cecylia + Orlicka 1855–1872 | 1: **Cecylia Waleria ur. 06.11.1866, Zakrzew akt 67, Oblas** | `wyniki/B-07mz-kowalska-cecylia-orlicka-1855-1872.json` |
+| 29.12 15:48 | S | mazowieckie, wszystkie | Szlezyngier + Kowalska | 5: cztery znane (Radom 1916, 1918, 1926, Lekowo 1925) + Szydłowiec 1911 (inna rodzina); ślubu Franciszka i Cecylii brak | — |
+| 29.12 15:50 | S | mazowieckie, wszystkie | Kowalska Cecylia 1883–1893 | 9, żaden z Szlezyngierem ani z rodzicami Jakub/Orlicka; ślubu nie ma w indeksie (Zakrzew za te lata prawdopodobnie nieindeksowany) | — |
+| 29.12 15:52 | B | mazowieckie, wszystkie | Szlezyngier Franciszek 1855–1872 | 0 | — |
+| 29.12 15:54 | B | świętokrzyskie, wszystkie | Szlezengier Franciszek 1850–1872 | 0 | — |
+| 29.12 15:56 | D | mazowieckie, wszystkie | Szlezyngier Franciszek | 7: **Franciszek zm. 20.05.1933 Radom NMP akt 110, syn Józefa i Marianny Stadnickiej** (kandydat; ta sama parafia co zgon Cecylii 1931); reszta to inne rodziny (Solec, Szydłowiec, Radom 1909 Stanisław s. Franciszka i Marianny) | `wyniki/D-07mz-szlezyngier-franciszek.json` |
+| 29.12 15:58 | B | mazowieckie, wszystkie | Szlezyngier + Stadnicka | 0 | — |
+| 29.12 16:00 | B | świętokrzyskie, wszystkie | Szlezengier + Stadnicka | 0 | — |
+| 29.12 16:02 | S | świętokrzyskie, wszystkie | Szlezengier Józef + Stadnicka | 0 | — |

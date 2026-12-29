@@ -1,0 +1,20 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=07mz&rid=7936&search_lastname=Cielniak&search_name=&search_lastname2=&search_name2=&from_date=1907&to_date=1926",
+  "pobrano": "2026-12-29T12:05:00+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "B", "w": "07mz", "rid": 7936, "parafia": "Wierzbica", "search_lastname": "Cielniak", "from_date": 1907, "to_date": 1926 },
+  "status": "wyniki",
+  "liczba_wynikow": 8,
+  "uwaga": "Część aktów jest zindeksowana dwa razy: z księgi parafialnej (Archiwum Parafialne) i z duplikatu (AP Radom). Daty urodzenia z dymków przy wierszach.",
+  "wiersze": [
+    { "rok": 1915, "akt": "45", "imie": "Zofia", "nazwisko": "Cielniak", "ojciec": "Grzegorz", "matka": "Eleonora", "nazwisko_matki": "Mierzwa", "miejscowosc": "Wierzbica", "data_ur": "24.02.1915", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJ91-ZC", "gid": 21482526 },
+    { "rok": 1915, "akt": "45", "imie": "Zofja", "nazwisko": "Cielniak", "ojciec": "Grzegorz", "matka": "Eleonora", "nazwisko_matki": "Mierzwa", "miejscowosc": "Wierzbica", "data_ur": "14.02.1915", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJSM-WD", "gid": 19466835 },
+    { "rok": 1918, "akt": "146", "imie": "Jadwiga", "nazwisko": "Cielniak", "ojciec": "Grzegorz", "matka": "Eleonora", "nazwisko_matki": "Mierzwa", "miejscowosc": "Wierzbica", "data_ur": "01.10.1918", "ksiegi": "Archiwum Parafialne", "skan": null, "gid": 21483096 },
+    { "rok": 1918, "akt": "146", "imie": "Jadwiga", "nazwisko": "Cielniak", "ojciec": "Grzegorz", "matka": "Eleonora", "nazwisko_matki": "Mierzwa", "miejscowosc": "Wierzbica", "data_ur": "01.11.1918", "ksiegi": "Archiwum Państwowe w Radomiu", "skan": "https://metryki.genealodzy.pl/ar4-zs0170d-sy1918-kt1", "gid": 19471398 },
+    { "rok": 1920, "akt": "137", "imie": "Zygmunt", "nazwisko": "Cielniak", "ojciec": "Jan", "matka": "Stanisława", "nazwisko_matki": "Klimer", "miejscowosc": "Wierzbica", "data_ur": "01.09.1920", "ksiegi": "Archiwum Parafialne", "skan": null, "gid": 21483483 },
+    { "rok": 1920, "akt": "137", "imie": "Zygmunt", "nazwisko": "Cielniak", "ojciec": "Jan", "matka": "Stanisława", "nazwisko_matki": "Klimer", "miejscowosc": "Wierzbica", "data_ur": "01.09.1920", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJSM-8R", "gid": 19454204 },
+    { "rok": 1922, "akt": "193", "imie": "Krystyna", "nazwisko": "Cielniak", "ojciec": "Jan", "matka": "Stanisława", "nazwisko_matki": "Klimek", "miejscowosc": "Wierzbica", "data_ur": "30.10.1922", "ksiegi": "Archiwum Parafialne", "skan": null, "gid": 21483976 },
+    { "rok": 1925, "akt": "105", "imie": "Stanisława Zofia", "nazwisko": "Cielniak", "ojciec": "Jan", "matka": "Stanisława", "nazwisko_matki": "Klimer", "miejscowosc": "Szczepanówka", "data_ur": "15.05.1925", "ksiegi": "Archiwum Parafialne", "skan": null, "gid": 21484545 }
+  ]
+}

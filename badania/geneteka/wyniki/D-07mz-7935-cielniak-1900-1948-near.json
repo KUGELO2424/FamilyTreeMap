@@ -1,0 +1,16 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=07mz&rid=7935&search_lastname=Cielniak&search_name=&search_lastname2=&search_name2=&from_date=1900&to_date=1948&near=1",
+  "pobrano": "2026-12-29T12:44:15+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "D", "w": "07mz", "rid": 7935, "parafia": "Wierzbica", "search_lastname": "Cielniak", "from_date": 1900, "to_date": 1948, "near": 1 },
+  "status": "wyniki",
+  "liczba_wynikow": 7,
+  "uwaga": "Zapisane tylko wiersze z Wierzbicy; pozostałe (Kowala, Skaryszew: Janina 1933, Wachnicki 1936, Łoboda 1938) bez widocznego związku.",
+  "wiersze": [
+    { "rok": 1938, "akt": "16", "imie": "Jan", "nazwisko": "Cielniak", "ojciec": "Grzegorz", "matka": "Marianna", "nazwisko_matki": "Wojtala", "parafia": "Wierzbica", "miejscowosc": "Wierzbica", "data_zgonu": "08.04.1938", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJS7-M7" },
+    { "rok": 1939, "akt": "120", "imie": "Grzegorz", "nazwisko": "Cielniak", "ojciec": "Urban", "matka": "Józefa", "nazwisko_matki": "Drożdż", "parafia": "Wierzbica", "miejscowosc": "Wierzbica", "data_zgonu": "15.12.1939", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJS7-LT" },
+    { "rok": 1942, "akt": "80", "imie": "Eleonora", "nazwisko": "Cielniak", "nazwisko_rodowe": "Mierzwa", "ojciec": "Jan", "matka": "Teresa", "nazwisko_matki": "Warszakowska", "parafia": "Wierzbica", "miejscowosc": "Wierzbica", "data_zgonu": "17.07.1942", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJS7-8V" },
+    { "rok": 1945, "akt": "8", "imie": "Bogumił Marek", "nazwisko": "Tyzara", "ojciec": "Stefan", "matka": "Krystyna", "nazwisko_matki": "Cielniak", "parafia": "Wierzbica", "miejscowosc": "Wierzbica", "data_zgonu": "04.02.1945", "uwagi": "Wnuk Jana Cielniaka (syn Krystyny i Stefana Pyzary/Tyzary — różny zapis nazwiska w indeksie).", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJSW-Z2" }
+  ]
+}

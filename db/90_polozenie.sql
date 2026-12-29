@@ -1,4 +1,4 @@
--- Porcja 02: położenie miejsc na mapie.
+-- Porcja 90: położenie miejsc na mapie (po wszystkich porcjach, które dodają miejsca).
 -- WYGENEROWANE przez badania/nominatim.mjs z badania/nominatim/*.json — nie edytuj ręcznie.
 
 update miejsce m set lat = v.lat, lon = v.lon, polozenie_zrodlo = v.zrodlo,
@@ -9,13 +9,15 @@ from (values
   ('wierzbica', 51.24929, 21.07925, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3425064', 'gmina Wierzbica'),
   ('garbatka', 51.49335, 21.63185, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3200392', 'gmina Garbatka-Letnisko'),
   ('wroclaw', 51.10898, 17.03267, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/451516', null),
-  ('koszalin', 54.19092, 16.17707, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/2106899', null)
+  ('koszalin', 54.19092, 16.17707, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/2106899', null),
+  ('szczepanowka', 51.25528, 21.09182, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: node/2415891607', 'gmina Wierzbica'),
+  ('polany', 51.22804, 21.11405, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3424996', 'gmina Wierzbica')
 ) v(id, lat, lon, zrodlo, gmina)
 where m.id = v.id;
 
 do $$ begin
   if exists (select 1 from miejsce where lat is null) then
-    raise exception 'plik 02: są miejsca bez położenia: %',
+    raise exception 'plik 90: są miejsca bez położenia: %',
       (select string_agg(id, ', ') from miejsce where lat is null);
   end if;
 end $$;

@@ -1,0 +1,18 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=07mz&rid=3793&search_lastname=Cielniak&search_name=&search_lastname2=&search_name2=&from_date=1895&to_date=1925&near=1&rpp1=&ordertable=",
+  "pobrano": "2026-12-29T12:37:50+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "S", "w": "07mz", "rid": 3793, "parafia": "Wierzbica", "search_lastname": "Cielniak", "from_date": 1895, "to_date": 1925, "near": 1 },
+  "status": "wyniki",
+  "liczba_wynikow": 1,
+  "wiersze": [
+    {
+      "rok": 1919, "akt": "21", "parafia": "Wierzbica", "miejscowosc": "Szczepanówka", "data_slubu": "23.02.1919",
+      "pan_mlody": { "imie": "Jan", "nazwisko": "Cielniak", "ojciec": "Grzegorz", "matka": "Maryanna", "nazwisko_matki": "Wojtala" },
+      "panna_mloda": { "imie": "Stanisława", "nazwisko": "Klimer", "ojciec": "Feliks", "matka": "Katarzyna", "nazwisko_matki": "Bieniek" },
+      "ksiegi": "Archiwum Parafialne",
+      "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJ9Y-B6"
+    }
+  ]
+}

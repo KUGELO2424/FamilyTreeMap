@@ -4,17 +4,17 @@ Plik dla kolejnej rozmowy z Claude: co zrobione, co dalej, jakie są tropy. Plan
 
 ## Stan na 29.12.2026
 
-**Fazy 0 i 1 zrobione.** Faza 2 (pierwsze wyszukiwania) czeka na sygnał właściciela i na decyzję, kto wykonuje wyszukiwania w Genetece.
+**Fazy 0 i 1 zrobione, faza 2 w toku** (linia Cielniak/Klimer w Wierzbicy sięga już pokolenia ur. ok. 1830–1840).
 
-- Repozytorium git (gałąź `main`); Faza 0 zacommitowana (`ad19def`), Faza 1 jeszcze nie.
+- Repozytorium git (gałąź `main`); Faza 0 to `ad19def`, Faza 1 to `42d534d`; faza 2 jeszcze niezacommitowana.
 - Postgres 17 w Dockerze: kontener `drzewo-db`, port `127.0.0.1:5434`, hasło w `.env` (poza Gitem).
-- Baza: 24 osoby (8 żyjących), 11 małżeństw, 2 dokumenty (relacje rodzinne), 13 otwartych zagadek, 6 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: 1925.
+- Baza: 32 osoby (8 żyjących), 15 małżeństw, 12 dokumentów, 58 dowodów, 16 otwartych zagadek, 8 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: ok. 1861 (Feliks Klimer).
 
 ## Faza 1: co ustaliliśmy
 
 - **Zasady serwisów:** `badania/zasady.md`. Najważniejsze: Geneteka (robots.txt `Crawl-delay: 120`), Metryki i FamilySearch zabraniają masowego pobierania, więc **tylko ręcznie, pojedyncze wyszukiwania**, bez kolejki z automatem. Nie publikujemy indeksów ani skanów. Nominatim skryptem (1/s, cache), archive.org przez API.
 - **Parafie:** `badania/parafie.md` (z linkami) i `badania/parafie.json` → `db/03_parafie.sql` (generator `badania/parafie_sql.mjs`).
-- **Położenie miejsc:** `badania/nominatim.mjs` → `db/02_polozenie.sql`; surowe odpowiedzi w `badania/nominatim/`.
+- **Położenie miejsc:** `badania/nominatim.mjs` → `db/90_polozenie.sql`; surowe odpowiedzi w `badania/nominatim/`.
 - **Blokady:** szukajwarchiwach.gov.pl (Incapsula), metryki.genealodzy.pl (403), FBC (weryfikacja przeglądarki) i katalog FamilySearch (logowanie) nie przepuściły agentów. Te serwisy trzeba otwierać ręcznie w zwykłej przeglądarce.
 
 ### Najważniejsze ustalenia o parafiach
@@ -31,6 +31,23 @@ Plik dla kolejnej rozmowy z Claude: co zrobione, co dalej, jakie są tropy. Plan
 4. Herbarze w domenie publicznej (Polona) i dawna prasa (archive.org): ród Tukalskich-Nielubowiczów. To nie Geneteka, więc może iść równolegle.
 5. Ręcznie (właściciel, zwykła przeglądarka): potwierdzić zespoły AP Radom na szukajwarchiwach.gov.pl. Lista w `badania/parafie.md`, sekcja „Od czego zacząć szukanie”.
 
+## Faza 2: co znaleźliśmy (29.12.2026)
+
+Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każdym `node badania/czekaj.mjs geneteka` (metryki: `czekaj.mjs metryki`, 60 s). Dziennik i `rid` parafii: `badania/geneteka/README.md`; wyniki: `badania/geneteka/wyniki/`; odczyty skanów: `badania/skany/`.
+
+- **Ojciec Stanisławy (ur. 1925) to Jan Cielniak**, syn Grzegorza i Maryanny z d. Wojtala. Ślub ze Stanisławą Klimer 23.02.1919 w Wierzbicy (akt 21), mieszkali w Szczepanówce. Jan zmarł 08.04.1938 (akt 16/1938). Dzieci: Zygmunt (1920), Krystyna (1922), Stanisława Zofia (1925, akt 105, ur. w Szczepanówce).
+- **Rodzice Stanisławy z d. Klimer: Feliks Klimer i Katarzyna Bieniek**, ślub w Wierzbicy 26.09/08.10.1895, akt 44, skan odczytany i przetłumaczony. Feliks: wdowiec, 34 lata, syn zmarłego Romana i Karoliny z Siwierskich. Katarzyna: 24 lata (?), z Polan, córka zmarłego Dominika i Magdaleny z L… (nieczytelne).
+- **Hipotezy:** Karolina Klimer z d. Siwirska, wdowa, w 1893 r. wyszła za Konstantego Jabłońskiego (Kowala-Stępocina); Maryanna Klimer (ślub 1902) to córka Feliksa z pierwszego małżeństwa z Ludwiką Jarząbek; Grzegorz Cielniak (zm. 1939, syn Urbana) to ojciec Jana, ożeniony ponownie z Eleonorą Mierzwą.
+- **Bez wyników:** urodzenia Cielniak 1880–1906 i śluby Cielniak 1860–1894 (Wierzbica + 15 km), ślub Wojtala (tylko Iłża), drugi ślub z Duralskim 1920–1944.
+- **Z drzewo.txt (aktualizacja):** Maria Tukalska-Nielubowicz z d. Milewska, córka Stefana Milewskiego i Jadwigi z d. Firniss; oboje zmarli w Radomiu.
+
+### Następne wyszukiwania
+
+1. Skan aktu zgonu Jana Cielniaka 16/1938 (FamilySearch, wymaga logowania właściciela): wiek, miejsce urodzenia.
+2. Geneteka Wierzbica: zgony Klimer 1895–1948 (Feliks, Katarzyna), urodzenia Klimer i Bieniek 1855–1900 (rodzeństwo, nazwisko Magdaleny).
+3. Linia Szlezyngier (Gródek, Brzeźnica, Radom ewang.): `rid` brać z zakładek parafii.
+4. Milewski / Firniss w Radomiu (zgony, śluby; parafia ewangelicka).
+
 ## Jak pracować z bazą
 
 ```powershell
@@ -39,7 +56,7 @@ npm run db:build   # kopia do kopie/, potem odbudowa z plików + kontrole
 npm run db:psql    # konsola SQL
 ```
 
-- Źródłem prawdy są pliki `db/schema.sql`, `db/NN_*.sql` i `db/kontrole.sql`. Nowe odkrycia trafiają do kolejnego pliku (`02_...sql`), a starych się nie przepisuje.
+- Źródłem prawdy są pliki `db/schema.sql`, `db/NN_*.sql` i `db/kontrole.sql`. Nowe odkrycia trafiają do kolejnego pliku (`05_...sql` itd.); `01_rodzina.sql` poprawiamy tylko wtedy, gdy rodzina zmieni `drzewo.txt`. Położenie miejsc jest w `90_polozenie.sql` (generowany, wykonuje się po wszystkich porcjach).
 - Budowa idzie w jednej transakcji: jeśli kontrole nie przejdą (np. rodzic młodszy od dziecka), baza zostaje bez zmian, a skrypt wypisuje, co jest nie tak.
 - Pythona na tym komputerze nie ma: skrypty piszemy w Node (`.mjs` lub TypeScript przez `tsx`).
 
@@ -53,9 +70,9 @@ npm run db:psql    # konsola SQL
 
 ## Tropy według siły
 
-1. **Cielniak / Klimer**: Stanisława ur. 15.05.1925 w Wierzbicy; jej matka Stanisława z d. Klimer (2. mąż Duralski). Szukać: urodzenie 1925 Wierzbica, ślub Cielniak + Klimer ok. 1910–1925.
+1. **Cielniak / Klimer**: rozpracowane do pokolenia Romana Klimera i Dominika Bieńka (zob. faza 2). Dalej: urodzenie Jana Cielniaka, nazwisko Magdaleny, ślub Romana i Karoliny.
 2. **Szlezyngier / Budzyńska**: Jerzy (Garbatka?), syn Karola i Józefy z d. Budzyńskiej. Rzadkie nazwisko, warianty Schlesinger/Szlezynger. Sprawdzić też parafie ewangelickie.
-3. **Tukalski-Nielubowicz**: Hieronim + Maria (córka Stefana i Jadwigi) → Seweryn ur. 1946 w Koszalinie. Prawdopodobnie przesiedleńcy z Kresów; ród szlachecki, więc warto sprawdzić herbarze.
+3. **Tukalski-Nielubowicz**: Hieronim + Maria z d. Milewska (córka Stefana Milewskiego i Jadwigi z d. Firniss, zmarłych w Radomiu) → Seweryn ur. 1946 w Koszalinie. Prawdopodobnie przesiedleńcy z Kresów; ród szlachecki, więc warto sprawdzić herbarze.
 4. **Kucharski**: Józef + Marianna (nazwisko rodowe nieznane). Bez USC lub rozmowy z Haliną słaby trop.
 5. **Sikora**: Stanisław + Stanisława. Halina żyje i jest najlepszym źródłem.
 

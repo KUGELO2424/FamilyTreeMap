@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Pobiera położenie miejsc z Nominatim (OpenStreetMap) i zapisuje db/02_polozenie.sql.
+// Pobiera położenie miejsc z Nominatim (OpenStreetMap) i zapisuje db/90_polozenie.sql.
 // Zasady Nominatim: najwyżej 1 zapytanie na sekundę, własny User-Agent, atrybucja © OpenStreetMap (ODbL).
 // Surowe odpowiedzi zostają w badania/nominatim/<id>.json — drugi raz już ich nie pobieramy.
 // Użycie: node badania/nominatim.mjs
@@ -20,6 +20,8 @@ const MIEJSCA = {
   garbatka: "Garbatka-Letnisko, powiat kozienicki",
   wroclaw: "Wrocław",
   koszalin: "Koszalin",
+  szczepanowka: "Szczepanówka, gmina Wierzbica",
+  polany: "Polany, gmina Wierzbica",
 };
 
 const UA = "drzewo-genealogiczne-prywatne/0.1 (projekt lokalny, pojedyncze zapytania)";
@@ -55,8 +57,8 @@ for (const [id, q] of Object.entries(MIEJSCA)) {
   );
 }
 
-writeFileSync(join(root, "db", "02_polozenie.sql"),
-`-- Porcja 02: położenie miejsc na mapie.
+writeFileSync(join(root, "db", "90_polozenie.sql"),
+`-- Porcja 90: położenie miejsc na mapie (po wszystkich porcjach, które dodają miejsca).
 -- WYGENEROWANE przez badania/nominatim.mjs z badania/nominatim/*.json — nie edytuj ręcznie.
 
 update miejsce m set lat = v.lat, lon = v.lon, polozenie_zrodlo = v.zrodlo,
@@ -68,9 +70,9 @@ where m.id = v.id;
 
 do $$ begin
   if exists (select 1 from miejsce where lat is null) then
-    raise exception 'plik 02: są miejsca bez położenia: %',
+    raise exception 'plik 90: są miejsca bez położenia: %',
       (select string_agg(id, ', ') from miejsce where lat is null);
   end if;
 end $$;
 `);
-console.log("Zapisano db/02_polozenie.sql");
+console.log("Zapisano db/90_polozenie.sql");

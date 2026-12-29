@@ -1,0 +1,38 @@
+{
+  "zapytanie": "Szczepanówka, gmina Wierzbica",
+  "url": "https://nominatim.openstreetmap.org/search?q=Szczepan%C3%B3wka%2C+gmina+Wierzbica&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T11:51:32.294Z",
+  "wyniki": [
+    {
+      "place_id": 180836211,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2415891607,
+      "lat": "51.2552812",
+      "lon": "21.0918188",
+      "category": "place",
+      "type": "village",
+      "place_rank": 19,
+      "importance": 0.14671906691081096,
+      "addresstype": "village",
+      "name": "Szczepanówka",
+      "display_name": "Szczepanówka, Wierzbica, gmina Wierzbica, powiat radomski, województwo mazowieckie, 26-680, Polska",
+      "address": {
+        "village": "Szczepanówka",
+        "municipality": "gmina Wierzbica",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "26-680",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.2352812",
+        "51.2752812",
+        "21.0718188",
+        "21.1118188"
+      ]
+    }
+  ]
+}

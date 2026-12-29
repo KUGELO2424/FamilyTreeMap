@@ -1,0 +1,10 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=07mz&rid=7936&search_lastname=Cielniak&search_name=&search_lastname2=&search_name2=&from_date=1880&to_date=1906&near=1",
+  "pobrano": "2026-12-29T12:50:15+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "B", "w": "07mz", "rid": 7936, "parafia": "Wierzbica", "search_lastname": "Cielniak", "from_date": 1880, "to_date": 1906, "near": 1 },
+  "status": "brak wyników po poprawnym wyszukiwaniu",
+  "liczba_wynikow": 0,
+  "uwaga": "Brak urodzenia Jana Cielniaka (ur. ok. 1890–1898) w Wierzbicy i okolicy. Albo inna pisownia (Cielniak w XIX w. mogło brzmieć Cieślak/Cielak/Celniak), albo urodzenie poza promieniem 15 km, albo luka w indeksie."
+}

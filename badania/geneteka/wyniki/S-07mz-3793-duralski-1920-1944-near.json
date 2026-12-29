@@ -1,0 +1,10 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=07mz&rid=3793&search_lastname=Duralski&search_name=&search_lastname2=&search_name2=&from_date=1920&to_date=1944&near=1",
+  "pobrano": "2026-12-29T12:41:05+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "S", "w": "07mz", "rid": 3793, "parafia": "Wierzbica", "search_lastname": "Duralski", "from_date": 1920, "to_date": 1944, "near": 1 },
+  "status": "brak trafnych wyników",
+  "liczba_wynikow": 38,
+  "uwaga": "38 wierszy (Geneteka dopasowuje też podobne nazwiska), żaden nie dotyczy Stanisławy Cielniak z d. Klimer. Wierszy nie zapisano. Zapytanie zrobione ok. 45–50 s po poprzednim: naruszenie odstępu 120 s, od tej pory badania/czekaj.mjs przed każdym zapytaniem."
+}

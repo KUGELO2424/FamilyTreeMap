@@ -53,24 +53,24 @@ values
      '{szlezyngier}', 'rodzina', 'Akt urodzenia z 1925 r. ma już ponad 100 lat: powinien być w parafii Wierzbica lub w archiwum.'),
   ('hieronim-tukalski-nielubowicz', 'Hieronim', 'Tukalski-Nielubowicz', null, 'M', null, null, null, true, false,
      '{tukalski}', 'rodzina', 'W drzewo.txt zapisany jako „Hieromin” (literówka potwierdzona).'),
-  ('maria-tukalska-nielubowicz', 'Maria', 'Tukalska-Nielubowicz', null, 'K', null, null, null, true, false,
-     '{tukalski}', 'rodzina', 'Nazwiska rodowego nie znamy; rodzice: Stefan i Jadwiga.'),
+  ('maria-tukalska-nielubowicz', 'Maria', 'Tukalska-Nielubowicz', 'Milewska', 'K', null, null, null, true, false,
+     '{tukalski}', 'rodzina', 'Z domu Milewska (drzewo.txt po aktualizacji 29.12.2026); rodzice: Stefan Milewski i Jadwiga z d. Firniss.'),
 
   -- pokolenie 5 (prapradziadkowie)
   ('karol-szlezyngier', 'Karol', 'Szlezyngier', null, 'M', null, null, null, true, false,
      '{szlezyngier}', 'rodzina', null),
   ('jozefa-szlezyngier', 'Józefa', 'Szlezyngier', 'Budzyńska', 'K', null, null, null, true, false,
      '{szlezyngier}', 'rodzina', null),
-  ('nn-cielniak', 'N.N.', 'Cielniak', null, 'M', null, null, null, true, false,
-     '{szlezyngier}', 'rodzina', 'Ojciec Stanisławy (ur. 1925), pierwszy mąż Stanisławy z d. Klimer. Imienia nie znamy.'),
+  ('jan-cielniak', 'N.N.', 'Cielniak', null, 'M', null, null, null, true, false,
+     '{szlezyngier}', 'rodzina', 'Ojciec Stanisławy (ur. 1925), pierwszy mąż Stanisławy z d. Klimer. Rodzina nie znała imienia; id nadane po znalezieniu aktu ślubu (porcja 04).'),
   ('stanislawa-klimer', 'Stanisława', 'Cielniak', 'Klimer', 'K', null, null, null, true, false,
      '{szlezyngier}', 'rodzina', 'Dwa małżeństwa: najpierw Cielniak, potem Duralski. Po drugim ślubie zapewne Duralska.'),
   ('nn-duralski', 'N.N.', 'Duralski', null, 'M', null, null, null, true, false,
      '{szlezyngier}', 'rodzina', 'Drugi mąż Stanisławy z d. Klimer. Nie jest naszym przodkiem.'),
-  ('stefan-nn', 'Stefan', null, null, 'M', null, null, null, true, false,
-     '{tukalski}', 'rodzina', 'Ojciec Marii Tukalskiej-Nielubowicz. Nazwiska nie znamy.'),
-  ('jadwiga-nn', 'Jadwiga', null, null, 'K', null, null, null, true, false,
-     '{tukalski}', 'rodzina', 'Matka Marii Tukalskiej-Nielubowicz. Nazwiska nie znamy.');
+  ('stefan-milewski', 'Stefan', 'Milewski', null, 'M', null, null, null, true, false,
+     '{tukalski}', 'rodzina', 'Ojciec Marii Tukalskiej-Nielubowicz. Zmarł w Radomiu (w drzewo.txt „zmarła” – literówka). Dat nie znamy.'),
+  ('jadwiga-milewska', 'Jadwiga', 'Milewska', 'Firniss', 'K', null, null, null, true, false,
+     '{tukalski}', 'rodzina', 'Matka Marii Tukalskiej-Nielubowicz. W drzewo.txt „Jadwiga Firniss”: przyjmujemy, że to nazwisko panieńskie (mąż Milewski). Zmarła w Radomiu, dat nie znamy.');
 
 insert into rodzic (dziecko, rodzic, pewnosc, uzasadnienie)
 select d, r, 'rodzina', 'Wg drzewo.txt.'
@@ -95,10 +95,10 @@ from (values
   ('seweryn-tukalski-nielubowicz-1946', 'maria-tukalska-nielubowicz'),
   ('jerzy-szlezyngier', 'karol-szlezyngier'),
   ('jerzy-szlezyngier', 'jozefa-szlezyngier'),
-  ('stanislawa-szlezyngier-1925', 'nn-cielniak'),
+  ('stanislawa-szlezyngier-1925', 'jan-cielniak'),
   ('stanislawa-szlezyngier-1925', 'stanislawa-klimer'),
-  ('maria-tukalska-nielubowicz', 'stefan-nn'),
-  ('maria-tukalska-nielubowicz', 'jadwiga-nn')
+  ('maria-tukalska-nielubowicz', 'stefan-milewski'),
+  ('maria-tukalska-nielubowicz', 'jadwiga-milewska')
 ) v(d, r);
 
 insert into malzenstwo (a, b, kolejnosc_b, pewnosc, uwagi) values
@@ -110,9 +110,9 @@ insert into malzenstwo (a, b, kolejnosc_b, pewnosc, uwagi) values
   ('jerzy-szlezyngier', 'stanislawa-szlezyngier-1925', null, 'rodzina', null),
   ('hieronim-tukalski-nielubowicz', 'maria-tukalska-nielubowicz', null, 'rodzina', null),
   ('karol-szlezyngier', 'jozefa-szlezyngier', null, 'rodzina', null),
-  ('nn-cielniak', 'stanislawa-klimer', 1, 'rodzina', 'Ślub zapewne przed 1925 r. (urodzenie córki).'),
+  ('jan-cielniak', 'stanislawa-klimer', 1, 'rodzina', 'Ślub zapewne przed 1925 r. (urodzenie córki).'),
   ('nn-duralski', 'stanislawa-klimer', 2, 'rodzina', null),
-  ('stefan-nn', 'jadwiga-nn', null, 'rodzina', null);
+  ('stefan-milewski', 'jadwiga-milewska', null, 'rodzina', null);
 
 insert into dokument (klucz, rodzaj, tytul, rok, jezyk, tresc, pobrano, tryb_pozyskania, uwagi) values
   ('rodzina:drzewo.txt:2026-12-29', 'relacja rodzinna',
@@ -140,6 +140,24 @@ from (values
 ) v(osoba, rola, uz)
 join dokument d on d.klucz = 'rodzina:rozmowa:2026-12-29';
 
+-- Aktualizacja drzewo.txt tego samego dnia: nazwiska Milewskich i miejsce zgonu.
+update osoba set zg_miejsce = 'radom' where id in ('stefan-milewski', 'jadwiga-milewska');
+
+insert into dokument (klucz, rodzaj, tytul, rok, jezyk, tresc, pobrano, tryb_pozyskania, uwagi) values
+  ('rodzina:drzewo.txt:2026-12-29:aktualizacja', 'relacja rodzinna',
+   'Uzupełnienie drzewo.txt: rodzina Marii Tukalskiej-Nielubowicz', 2026, 'polski',
+   '{"plik":"drzewo.txt","zmiany":["Maria z domu Milewskich","Jadwiga Firniss zmarła w Radomiu","Stefan Milewski zmarł w Radomiu"]}',
+   '2026-12-29 12:50+01', 'rodzina', 'Dopisane przez Grzegorza w trakcie fazy 2.');
+
+insert into dowod (dokument, osoba, rola, pewnosc, uzasadnienie)
+select d.id, v.osoba, v.rola, 'rodzina', v.uz
+from (values
+  ('maria-tukalska-nielubowicz', 'wymieniony', 'Nazwisko rodowe: Milewska.'),
+  ('stefan-milewski', 'zmarły', 'Nazwisko Milewski; zmarł w Radomiu.'),
+  ('jadwiga-milewska', 'zmarły', 'Jadwiga z d. Firniss; zmarła w Radomiu.')
+) v(osoba, rola, uz)
+join dokument d on d.klucz = 'rodzina:drzewo.txt:2026-12-29:aktualizacja';
+
 -- Zagadki do rozwiązania. Priorytet 1 = to otwiera dalsze pokolenia.
 insert into pytanie (osoba, tresc, jak_sprawdzic, priorytet) values
   ('stanislawa-szlezyngier-1925', 'Jak miał na imię ojciec Stanisławy (ur. 15.05.1925 w Wierzbicy)?',
@@ -158,8 +176,8 @@ insert into pytanie (osoba, tresc, jak_sprawdzic, priorytet) values
    'Zapytać Seweryna; akt ślubu Hieronima i Marii; herbarze (ród Tukalskich-Nielubowiczów); spisy przesiedleńców (PUR).', 1),
   ('seweryn-tukalski-nielubowicz-1946', 'Skąd Tukalscy-Nielubowiczowie przybyli do Koszalina przed 1946 rokiem?',
    'Zapytać Seweryna. Karty ewakuacyjne PUR w archiwum (Koszalin/Szczecin); prawdopodobnie Kresy Wschodnie.', 1),
-  ('maria-tukalska-nielubowicz', 'Jakie nazwisko rodowe miała Maria (córka Stefana i Jadwigi)?',
-   'Zapytać Seweryna; akt ślubu z Hieronimem.', 1),
+  ('jadwiga-milewska', 'Kiedy zmarli Stefan Milewski i Jadwiga z d. Firniss? Skąd pochodziła rodzina Firniss?',
+   'Wyszukiwarki grobów cmentarzy w Radomiu; Firniss to rzadkie nazwisko, prawdopodobnie niemieckie: sprawdzić parafię ewangelicką w Radomiu (Geneteka).', 2),
   ('marianna-kucharska', 'Jakie nazwisko rodowe miała Marianna Kucharska? Kiedy urodzili się ona i Józef?',
    'Zapytać Halinę; odpis zupełny aktu urodzenia Ryszarda (1942) z USC Radom; nagrobek.', 1),
   ('stanislawa-sikora', 'Jakie nazwisko rodowe miała Stanisława Sikora? Skąd pochodzili Sikorowie?',

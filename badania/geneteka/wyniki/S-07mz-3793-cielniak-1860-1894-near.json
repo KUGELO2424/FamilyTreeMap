@@ -1,0 +1,10 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=07mz&rid=3793&search_lastname=Cielniak&search_name=&search_lastname2=&search_name2=&from_date=1860&to_date=1894&near=1",
+  "pobrano": "2026-12-29T12:46:15+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "S", "w": "07mz", "rid": 3793, "parafia": "Wierzbica", "search_lastname": "Cielniak", "from_date": 1860, "to_date": 1894, "near": 1 },
+  "status": "brak wyników po poprawnym wyszukiwaniu",
+  "liczba_wynikow": 0,
+  "uwaga": "Strona załadowała się poprawnie (\"Pozycji 0 z 0\"). Wierzbica ma indeks ślubów 1878–1903, więc brak może oznaczać inną pisownię (Cieniak? Celniak?) albo ślub w parafii spoza promienia 15 km."
+}

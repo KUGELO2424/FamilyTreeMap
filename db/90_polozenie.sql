@@ -13,6 +13,7 @@ from (values
   ('szczepanowka', 51.25528, 21.09182, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: node/2415891607', 'gmina Wierzbica'),
   ('polany', 51.22804, 21.11405, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3424996', 'gmina Wierzbica'),
   ('regimin', 52.94148, 20.55454, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/16350663', 'gmina Regimin'),
+  ('niechodzin', 52.85193, 20.58277, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: node/31603027', 'gmina Ciechanów'),
   ('rytwiany', 50.52887, 21.20582, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6522405', 'gmina Rytwiany'),
   ('tursko-wielkie', 50.46847, 21.39161, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6523055', 'gmina Osiek')
 ) v(id, lat, lon, zrodlo, gmina)

@@ -1,0 +1,19 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=07mz&rid=D&search_lastname=Budzyńska&search_name=Feliksa&search_lastname2=&from_date=1906&to_date=1925&exac=",
+  "czas": "2026-12-29T14:45:25+01:00",
+  "wiersze_istotne": [
+    "1910 | 42 | Stanisław Budzyński | Józef | Feliksa Niewiadomska | Lekowo | Regimin",
+    "1910 | 79 | Stefania Budzyńska | Józef | Feliksa Niewiadomska? | Lekowo | Regimin",
+    "1914 | 87 | Elżbieta Budzyńska | Józef | Feliksa Niewiadomska | Lekowo | Regimin",
+    "1920 | 53 | Feliksa Budzyńska (Niewiadomska) | o. Szymon | m. Marianna | Lekowo | Regimin | 56 l., domo Niewiadomska, pozostawiła męża Józefa",
+    "1925 | 7 | Janina Żylak (Budzyńska) | Józef | Feliksa Niewiadomska | Lekowo | Regimin | 35 l., domo Budzyńska, pozostawiła męża Józefa"
+  ],
+  "wiersze_inne": [
+    "1910 | 96 | Piotr Stanisław Budzyński | Stanisław, Feliksa Prusik | Różan",
+    "1912 | 37 | Franciszka Budzyńska | Stanisław, Feliksa Prusik | Różan, Mrozy",
+    "1913 | 58 | Zofia Koniecka | Wojciech, Feliksa Budzyńska | Lekowo, Pawłowo",
+    "1917 | 214 | Janina Kononowicz | Edward, Feliksa Budzyńska | Kobyłka, Wołomin",
+    "1924 | 59 | Feliksa Budzyńska | Michał, Bronisława Liszewska | Szelków | 9 mies."
+  ],
+  "wniosek": "Feliksa z Niewiadomskich zm. 1920 w Regiminie (akt 53), 56 lat (ur. ok. 1864), córka Szymona i Marianny. Najstarsza córka Janina (ur. ok. 1890) wskazuje na ślub rodziców przed ok. 1890."
+}

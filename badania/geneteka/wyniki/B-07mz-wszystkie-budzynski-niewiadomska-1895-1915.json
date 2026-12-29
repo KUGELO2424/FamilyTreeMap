@@ -1,0 +1,16 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=07mz&rid=B&search_lastname=Budzyński&search_name=&search_lastname2=Niewiadomska&from_date=1895&to_date=1915&exac=",
+  "czas": "2026-12-29T14:43:25+01:00",
+  "wiersze": [
+    "1897 | 6 | Józef Budzyński (Budzeński) | o. Józef | m. Feliksa Niewiadomska | Lekowo | Regimin | urodzony w roku 1896",
+    "1899 | 62 | Marianna Budzyńska (Budzeńska) | Józef | Feliksa Niewiadomska | Lekowo | Regimin",
+    "1901 | 88 | Elżbieta Budzyńska | Józef | Feliksa Niewiadomska | Lekowo | Regimin",
+    "1903 | 152 | Aleksandra Budzyńska | Józef | Feliksa Niewiadomska | Lekowo | Regimin",
+    "1906 | 4 | Józefa Budzyńska | Józef | Feliksa Niewiadomska | Lekowo | Lekowo",
+    "1908 | 47 | Władysława Budzyńska | Józef | Feliksa Niewiadomska | Lekowo | Regimin",
+    "1910 | 47 | Stanisław Budzyński | Józef | Feliksa Niewiadomska | Lekowo | Regimin",
+    "1912 | 57 | Władysław Budzyński | Józef | Feliksa Niewiadomska | Lekowo | Regimin"
+  ],
+  "archiwum": "AP Warszawa Oddział w Mławie; brak linku do skanu w indeksie",
+  "wniosek": "Józefa: akt 4/1906 Lekowo (miejscowość w indeksie: Lekowo; akt ślubu 1925 mówi: urodzona w Regiminie). Siedmioro rodzeństwa 1896–1912."
+}

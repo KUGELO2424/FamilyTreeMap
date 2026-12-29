@@ -8,7 +8,7 @@ Plik dla kolejnej rozmowy z Claude: co zrobione, co dalej, jakie są tropy. Plan
 
 - Repozytorium git (gałąź `main`); Faza 0 to `ad19def`, Faza 1 to `42d534d`; faza 2 w kolejnych commitach.
 - Postgres 17 w Dockerze: kontener `drzewo-db`, port `127.0.0.1:5434`, hasło w `.env` (poza Gitem).
-- Baza: 36 osób (8 żyjących), 17 małżeństw, 21 dokumentów, 86 dowodów, 18 otwartych zagadek, 11 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: ok. 1861 (Feliks Klimer).
+- Baza: 38 osób (8 żyjących), 18 małżeństw, 23 dokumenty, 93 dowody, 19 otwartych zagadek, 11 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: ok. 1861 (Feliks Klimer).
 
 ## Faza 1: co ustaliliśmy
 
@@ -51,6 +51,7 @@ Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każd
 - Brzeźnica, śluby Szlezyngier i Budzyńska: 0 wyników. Radom ewangelicki ma w Genetece tylko zgony 1910–22 i śluby 1920–21; po ślubie katolickim nie jest już priorytetem.
 - **Skan aktu 22/1925 odczytany** (GenBaza, AP Mława; `badania/skany/1925-lekowo-M-22-szlezyngier-budzynska.md`): ślub **24.05.1925**. Karol: 25 lat, **ur. w Tursku Wielkim, parafia Niekrasów** (koło Osieka), mieszkał w Warszawie (par. św. Stanisława), zawód „k… technik (?)”. Józefa: 18 lat, ur. i mieszkała w **Regiminie** przy ojcu **stolarzu** Józefie; matka Feliksa już nie żyła. Pewność całej czwórki rodziców podniesiona do `pewne`.
 - **Akt urodzenia Karola odnaleziony: 102/1899, Niekrasów** (GenBaza, AP Sandomierz; `badania/skany/1899-niekrasow-U-102-karol-roman-szlezyngier.md`): ur. **9.08.1899 w Tursku**, chrzest 16.09.1899. Ojciec Franciszek, 35 lat, **nauczyciel szkoły w Tursku** (ur. ok. 1864), matka Cecylia z Kowalskich, 33 lata (ur. ok. 1866). Geneteka tego aktu nie ma; znaleziony w skorowidzu księgi (poz. 136, „Шлезингеръ”).
+- **Józefa i jej matka w Lekowie** (indeks Geneteki, 29.12): Józefa ur. **1906, akt 4** (przełom 1905/1906). Feliksa z Niewiadomskich zm. **1920 w Regiminie, akt 53, 56 lat** (ur. ok. 1864), córka **Szymona i Marianny**. Józef i Feliksa mieli co najmniej dziesięcioro dzieci ok. 1890–1912. Ślub Franciszka i Cecylii: Staszów i Osiek 1891–1892 bez wyniku, Niekrasów niesprawdzony (Chrome przestał odpowiadać).
 - GenBaza: wbudowana przeglądarka dostaje 403 (Cloudflare); stopka stron prosi agentów o przerwanie. Właściciel zgodził się na pojedyncze strony w swoim Chrome (zasady w `badania/zasady.md`).
 - Inny Karol Szlezyngier (żona Jadwiga Tołoczko) miał córkę Leokadię (ślub w Radomiu 1923); związek nieznany.
 
@@ -59,7 +60,7 @@ Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każd
 1. Skan aktu zgonu Jana Cielniaka 16/1938 (FamilySearch, wymaga logowania właściciela): wiek, miejsce urodzenia.
 2. Skany Wierzbicy na metryki (co 60 s, zaczynając od skorowidza na końcu rocznika): urodzenie Feliksa ok. 1860–1862, Katarzyny ok. 1870–1872 w Polanach (nazwisko Magdaleny), Jana Cielniaka ok. 1888–1898. Te lata nie są w Genetece.
 3. Geneteka: śluby Jarząbek 1878–1903 (pierwsze małżeństwo Feliksa).
-4. Szlezyngier: urodzenie Karola gotowe (102/1899 Niekrasów); dalej ślub Franciszka i Cecylii ok. 1888–1893 i pochodzenie Franciszka (nauczyciel), skorowidze ślubów w GenBazie (AP_Sandomierz) za zgodą właściciela; Lekowo: urodzenie Józefy 1905–1908 i zgon Feliksy; akt urodzenia Zygmunta 107/1893 Staszów na metryki (wiek rodziców); ślub Franciszka i Cecylii ok. 1885–1893, zgony Szlezyngierów w mazowieckim.
+4. Szlezyngier: urodzenie Karola gotowe (102/1899 Niekrasów); dalej ślub Franciszka i Cecylii ok. 1888–1893 i pochodzenie Franciszka (nauczyciel), skorowidze ślubów w GenBazie (AP_Sandomierz) za zgodą właściciela; Niekrasów 1888–1892 i Staszów/Osiek 1888–1890 jeszcze niesprawdzone; Lekowo: ślub Józefa Budzyńskiego i Feliksy Niewiadomskiej ok. 1885–1890 (Geneteka), skan urodzenia Józefy 4/1906; akt urodzenia Zygmunta 107/1893 Staszów na metryki (wiek rodziców); ślub Franciszka i Cecylii ok. 1885–1893, zgony Szlezyngierów w mazowieckim.
 5. Milewski / Firniss w Radomiu (zgony, śluby; parafia ewangelicka).
 
 ## Jak pracować z bazą

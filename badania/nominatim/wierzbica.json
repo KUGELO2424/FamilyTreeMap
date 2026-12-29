@@ -1,0 +1,68 @@
+{
+  "zapytanie": "Wierzbica, powiat radomski",
+  "url": "https://nominatim.openstreetmap.org/search?q=Wierzbica%2C+powiat+radomski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T10:45:24.577Z",
+  "wyniki": [
+    {
+      "place_id": 179452996,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3425064,
+      "lat": "51.2492925",
+      "lon": "21.0792463",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.4217164953504801,
+      "addresstype": "village",
+      "name": "Wierzbica",
+      "display_name": "Wierzbica, gmina Wierzbica, powiat radomski, województwo mazowieckie, 26-680, Polska",
+      "address": {
+        "village": "Wierzbica",
+        "municipality": "gmina Wierzbica",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "26-680",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.2205286",
+        "51.2765426",
+        "21.0280776",
+        "21.1241055"
+      ]
+    },
+    {
+      "place_id": 179817428,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2684752,
+      "lat": "51.2506573",
+      "lon": "21.1073774",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 14,
+      "importance": 0.44813098313920746,
+      "addresstype": "municipality",
+      "name": "gmina Wierzbica",
+      "display_name": "gmina Wierzbica, powiat radomski, województwo mazowieckie, 26-680, Polska",
+      "address": {
+        "municipality": "gmina Wierzbica",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "26-680",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.1958475",
+        "51.3057515",
+        "21.0017600",
+        "21.1987823"
+      ]
+    }
+  ]
+}

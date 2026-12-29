@@ -4,11 +4,32 @@ Plik dla kolejnej rozmowy z Claude: co zrobione, co dalej, jakie są tropy. Plan
 
 ## Stan na 29.12.2026
 
-**Faza 0 (fundament) zrobiona.** Faza 1 jeszcze nie zaczęta: czeka na sygnał właściciela.
+**Fazy 0 i 1 zrobione.** Faza 2 (pierwsze wyszukiwania) czeka na sygnał właściciela i na decyzję, kto wykonuje wyszukiwania w Genetece.
 
-- Repozytorium git (gałąź `main`), na razie bez commitów.
+- Repozytorium git (gałąź `main`); Faza 0 zacommitowana (`ad19def`), Faza 1 jeszcze nie.
 - Postgres 17 w Dockerze: kontener `drzewo-db`, port `127.0.0.1:5434`, hasło w `.env` (poza Gitem).
-- Baza: 24 osoby (8 żyjących), 11 małżeństw, 2 dokumenty (relacje rodzinne), 13 otwartych zagadek. Najstarszy znany rok urodzenia: 1925.
+- Baza: 24 osoby (8 żyjących), 11 małżeństw, 2 dokumenty (relacje rodzinne), 13 otwartych zagadek, 6 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: 1925.
+
+## Faza 1: co ustaliliśmy
+
+- **Zasady serwisów:** `badania/zasady.md`. Najważniejsze: Geneteka (robots.txt `Crawl-delay: 120`), Metryki i FamilySearch zabraniają masowego pobierania, więc **tylko ręcznie, pojedyncze wyszukiwania**, bez kolejki z automatem. Nie publikujemy indeksów ani skanów. Nominatim skryptem (1/s, cache), archive.org przez API.
+- **Parafie:** `badania/parafie.md` (z linkami) i `badania/parafie.json` → `db/03_parafie.sql` (generator `badania/parafie_sql.mjs`).
+- **Położenie miejsc:** `badania/nominatim.mjs` → `db/02_polozenie.sql`; surowe odpowiedzi w `badania/nominatim/`.
+- **Blokady:** szukajwarchiwach.gov.pl (Incapsula), metryki.genealodzy.pl (403), FBC (weryfikacja przeglądarki) i katalog FamilySearch (logowanie) nie przepuściły agentów. Te serwisy trzeba otwierać ręcznie w zwykłej przeglądarce.
+
+### Najważniejsze ustalenia o parafiach
+
+- **Wierzbica:** urodzenia zindeksowane w Genetece za 1907–1926, czyli z rokiem 1925; śluby za 1914–1944. Księgi z lat 1810–1945 w AP Radom (zespół 58/170/0), są skany. → Stanisława ur. 15.05.1925 powinna być w indeksie.
+- **Garbatka:** własna parafia dopiero od 22.02.1932 (wydzielona z Gródka i, według diecezji, z Brzeźnicy). Wcześniej Garbatka należała do **parafii Gródek**. Urodzenie Jerzego ok. 1915–1928 szukać w Gródku i Brzeźnicy. Gródek ma zindeksowane urodzenia tylko za 1916–18 i 1920, Brzeźnica za 1812–1922.
+- **Ewangelicy:** parafia ewangelicko-augsburska w Radomiu (od 1826, AP Radom 58/179/0, filia w Kozienicach?). Nazwisko Schlesinger występuje też wśród Żydów: księgi okręgów bóżniczych Radom i Kozienice też są w AP Radom.
+
+## Faza 2: pierwsze wyszukiwania (kolejność)
+
+1. Geneteka, Wierzbica, urodzenia 1925: nazwisko Cielniak. Cel: imię ojca Stanisławy, potwierdzenie matki z d. Klimer.
+2. Geneteka, Wierzbica i sąsiednie parafie, śluby 1910–1925: para Cielniak + Klimer. Cel: rodzice obojga (pokolenie ur. ok. 1890).
+3. Geneteka, region radomski: Szlezyngier i warianty (Schlesinger, Szlezynger, Szlesinger). Urodzenia 1900–1926 (Gródek, Brzeźnica, Kozienice, Radom ewang.), śluby Szlezyngier + Budzyńska ok. 1895–1925.
+4. Herbarze w domenie publicznej (Polona) i dawna prasa (archive.org): ród Tukalskich-Nielubowiczów. To nie Geneteka, więc może iść równolegle.
+5. Ręcznie (właściciel, zwykła przeglądarka): potwierdzić zespoły AP Radom na szukajwarchiwach.gov.pl. Lista w `badania/parafie.md`, sekcja „Od czego zacząć szukanie”.
 
 ## Jak pracować z bazą
 
@@ -38,8 +59,3 @@ npm run db:psql    # konsola SQL
 4. **Kucharski**: Józef + Marianna (nazwisko rodowe nieznane). Bez USC lub rozmowy z Haliną słaby trop.
 5. **Sikora**: Stanisław + Stanisława. Halina żyje i jest najlepszym źródłem.
 
-## Następny krok (Faza 1)
-
-1. Przeczytać regulaminy i `robots.txt` serwisów (Geneteka, Metryki, szukajwarchiwach, FamilySearch, epaveldas) i zapisać ustalenia w `badania/zasady.md`.
-2. Spisać parafie (Wierzbica, Garbatka i parafie macierzyste, Radom, Kozienice, ewangelickie), lata indeksów w Genetece i miejsca przechowywania ksiąg.
-3. Uzupełnić położenie miejsc (`miejsce.lat/lon`) przez Nominatim: pojedyncze zapytania.

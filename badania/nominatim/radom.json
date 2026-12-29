@@ -1,0 +1,63 @@
+{
+  "zapytanie": "Radom, województwo mazowieckie",
+  "url": "https://nominatim.openstreetmap.org/search?q=Radom%2C+wojew%C3%B3dztwo+mazowieckie&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T10:45:21.277Z",
+  "wyniki": [
+    {
+      "place_id": 180769309,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 1668045,
+      "lat": "51.4167270",
+      "lon": "21.1607392",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.6187454037717062,
+      "addresstype": "administrative",
+      "name": "Radom",
+      "display_name": "Radom, województwo mazowieckie, Polska",
+      "address": {
+        "administrative": "Radom",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.3473507",
+        "51.4858553",
+        "21.0531876",
+        "21.2590745"
+      ]
+    },
+    {
+      "place_id": 180784657,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2420076,
+      "lat": "51.4022557",
+      "lon": "21.1541546",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 12,
+      "importance": 0.6187454037717062,
+      "addresstype": "city",
+      "name": "Radom",
+      "display_name": "Radom, województwo mazowieckie, Polska",
+      "address": {
+        "city": "Radom",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.3473507",
+        "51.4858553",
+        "21.0531876",
+        "21.2590745"
+      ]
+    }
+  ]
+}

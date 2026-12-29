@@ -41,6 +41,7 @@ Ważne ograniczenia prawne:
 ### Faza 2. Rój badawczy
 Każda linia z tabeli dostaje własnego agenta badawczego, a koordynator (ja) scala wyniki, pilnuje reguły „samo nazwisko nie wystarcza” i pisze pliki SQL.
 - Agenci pracują równolegle tylko tam, gdzie to bezpieczne: wyszukiwarki internetowe, herbarze (Polona, biblioteki cyfrowe), inwentarze archiwów, wyszukiwarki grobów, dawna prasa.
+- **Aktualizacja po Fazie 1:** zasady Geneteki, Metryk i FamilySearch (`badania/zasady.md`) nie pozwalają na masowe pobieranie, a Geneteka ma w robots.txt `Crawl-delay: 120`. Zamiast automatu z kolejką: **pojedyncze, ręczne wyszukiwania** w przeglądarce, z wynikami zapisanymi lokalnie.
 - **Geneteka i inne serwisy z limitami idą przez jedną wspólną kolejkę z limiterem**, nie równolegle. Zgodnie z dokumentem rój nie może zwiększać liczby zapytań. Blokada, CAPTCHA, 403 lub 429 oznaczają stop i prośbę do Ciebie.
 - Kolejność według dokumentu: najpierw śluby w linii prostej, potem urodzenia dzieci, potem zgony, rodzeństwo na końcu.
 - Kolejność linii: Cielniak/Klimer i Szlezyngier/Budzyńska (najmocniejsze tropy), potem Tukalski-Nielubowicz, na końcu Kucharski i Sikora (kiedy przyjdą odpisy z USC).

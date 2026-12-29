@@ -21,6 +21,25 @@ create table miejsce (
   uwagi text
 );
 
+-- Parafie i okręgi metrykalne: gdzie są księgi, za jakie lata, co jest w indeksach.
+create table parafia (
+  id text primary key,            -- np. wierzbica-rk, radom-ewang
+  nazwa text not null,
+  wyznanie text not null,
+  miejscowosc text not null,
+  od_roku int,
+  macierzysta text references parafia,
+  archiwum text,
+  zespol text,                    -- np. 58/170/0 (AP Radom)
+  zespol_url text,
+  akta_lata text,
+  skany_online boolean,
+  geneteka jsonb,                 -- {"U": "lata", "M": "lata", "Z": "lata"}
+  pewnosc pewnosc not null,
+  uwagi text,
+  sprawdzono date not null
+);
+
 create table osoba (
   id text primary key,
   imie text not null,             -- 'N.N.' gdy nie znamy imienia

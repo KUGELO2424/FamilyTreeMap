@@ -1,0 +1,38 @@
+{
+  "zapytanie": "Garbatka-Letnisko, powiat kozienicki",
+  "url": "https://nominatim.openstreetmap.org/search?q=Garbatka-Letnisko%2C+powiat+kozienicki&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T10:45:26.312Z",
+  "wyniki": [
+    {
+      "place_id": 180944204,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3200392,
+      "lat": "51.4933539",
+      "lon": "21.6318482",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.3113151607222326,
+      "addresstype": "village",
+      "name": "Garbatka-Letnisko",
+      "display_name": "Garbatka-Letnisko, gmina Garbatka-Letnisko, powiat kozienicki, województwo mazowieckie, 26-930, Polska",
+      "address": {
+        "village": "Garbatka-Letnisko",
+        "municipality": "gmina Garbatka-Letnisko",
+        "county": "powiat kozienicki",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "26-930",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.4743774",
+        "51.5296443",
+        "21.5879808",
+        "21.7228362"
+      ]
+    }
+  ]
+}

@@ -161,5 +161,17 @@ Wniosek: płatnego nekrologu z datą i miejscem pogrzebu nie znaleziono (OCR mo�
 | 29.12 21:44 | Dziennik Warszawski 180/1874 (5d151579-a510-498c-bdb0-8364170af91b), skan 3–4 | kopia BJ: warstwa OCR pusta, skan się nie wczytał (bez 403/429) – nieodczytane |
 | 29.12 21:45 | treść: „"Planty-Murowanej"” | 4 – tylko lata 30. (osadnicy, muzeum w Pińsku 1935) |
 
+### Wiesznia (29.12.2026 21:50–21:59)
+
+| czas | zapytanie / obiekt | wynik |
+|---|---|---|
+| 29.12 21:50 | treść: „"Wiesznia"” | 42 – większość to inne Wiesznie (wilejska, jezioro, Chodźko); nasze: Nad Świsłoczą 1914, Obwieszczenia 82/1925, Warszawianka 113/1927, Monitor Polski 237/1926, 84/1927, 85/1931 (parcelacje, bez nazwisk w wycinku), **Monitor Polski 233/1937** |
+| 29.12 21:51 | treść: „"Tukalscy-Nielubowiczowie"” | 3 – Monitor Polski 233/1937 s. 13 (cb6dd13c-956a-4cc7-8927-08abce4fc4f5), Niesiecki t. 9, Monitor Polski 232/1932 s. 25 (2ccdbb9f-8d28-4612-b330-3601028d968c) |
+| 29.12 21:52–21:53 | Monitor Polski 233/1937, skan 13 + szukanie w obiekcie „Wiesznia” | warstwa OCR się nie wczytała; wycinek: **„902 Tukalscy-Nielubowiczowie Anna i Hieronim-Jan Wiesznia”** |
+| 29.12 21:54 | Obwieszczenia 82/1925, szukanie w obiekcie „Wiesznia” | s. 4, poz. 25: **„Na żądanie Anny Tukalskiej-Nielubowiczowej majątek ziemski Wiesznia”** |
+| 29.12 21:55–21:56 | Obwieszczenia 82/1925, skan 5–6 | skan się nie wczytał (bez 403/429) |
+| 29.12 21:56 | Obwieszczenia 82/1925, szukanie w obiekcie „Benedykcie” | ta sama strona: **„pińskim, powierzchni 1156 dzies. 537 sążni kw., pozostały w spadku po Władysławie i Stanisławie-Benedykcie”** – Wiesznia = majątek linii Stanisława |
+| 29.12 21:57–21:58 | Monitor Polski 232/1932, szukanie w obiekcie + skan 25 (powiększenie) | wiersz tabeli: **„Tukalscy-Nielubowiczowie Anna i Heronim-Jan – Mutwica – Piński – 1209,00”** |
+
 Poza Poloną: radzima.net (folwark Planta Murowana) – właściciel z poł. XIX w. tylko dla kont płatnych; nie korzystano.
 

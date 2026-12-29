@@ -38,6 +38,8 @@ Kolekcja: **Беларусь, Минск Метрические Книги, 1700
 | 29.12 ok. 21:48 | indeks: Нелюбович, daty 1800–1860 | filtr nie działa; najstarsze nasze trafienie – ślub Władysława 1864 |
 | 29.12 ok. 21:48 | katalog: „Пинск костел”, miejsce „Pinsk”; film 007766806 | 0 / 0 / przeglądarka filmu bez opisu ksiąg |
 | 29.12 ok. 21:49 | wiki FS „Belarus, Minsk Church Books – Inventory” (pobieracz) | strona weryfikacji botów (Imperva) – **przerwane**, nie obchodzone |
+| 29.12 21:58 | indeks: Нелюбович + miejsce „Вешня” | brak wpisów z Wieszni; luźne trafienia: inne linie Nielubowiczów (Bolesław, Konstanty, Władysław synowie Józefa), prawosławne zgony z pow. pińskiego 1800–1860 (indeks ma je, katolickich Nielubowiczów nie) |
+| 29.12 21:59 | rekord 6VS2-5L3L i obraz 4, film 007766509 (poz. 14 „Полтава 1879”) | chrzest 1/1879 w Krzemieńczuku: Władysława-Irena-Anela, ur. 2 X 1878, córka **doktora** Władysława i Sabiny z Jagołkowskich Nielubowiczów – **odrzucone**, inny Władysław |
 
 Uwaga: godziny w wierszach z porcji 29–30 (20:55–21:37) były szacowane i są przesunięte – część z nich wypada po rzeczywistym czasie pracy; kolejność wierszy jest prawdziwa. Od porcji 31 godziny podawane z zegara systemowego (ok.).
 

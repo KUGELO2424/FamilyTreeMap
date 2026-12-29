@@ -130,3 +130,26 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 22:17 | S | śląskie, wszystkie | Firniss | 6: m.in. Johann Firniss × Olga Murrmann 1901, Martha × Max Mück 1903 (Królewska Huta) | jw. |
 | 29.12 22:19 | se | podsumowanie | Milewski + Firniss | 0 | — |
 | 29.12 22:21 | D | śląskie, wszystkie | Firniss | 12, Jadwigi brak | jw. |
+| 29.12 22:29 | S | śląskie, wszystkie | Milewski Stefan 1890–1945 | 2; Sosnowiec-Pogoń 57/1922: Stefan × Marianna Dziechciarz (inna żona) – niepowiązany | — |
+| 29.12 22:31 | S | śląskie, wszystkie | Milewski + panna młoda Jadwiga | brak | — |
+| 29.12 22:33 | B | śląskie, wszystkie | Milewska Maria 1895–1930 | 154 luźnych; na 1. stronie brak dziecka Stefana i Jadwigi | — |
+| 29.12 22:35 | B | śląskie, wszystkie | Milewska (dokładnie) 1900–1930 | 52, brak dziecka Stefana | — |
+| 29.12 22:37 | B | mazowieckie, wszystkie | Milewska Maria (dokładnie) 1900–1930 | 495; pierwsze 50 bez ojca Stefana | — |
+| 29.12 22:39 | B | mazowieckie, wszystkie | Milewski Stefan + Jadwiga | 0 | — |
+| 29.12 22:41 | B | śląskie, wszystkie | Milewski Stefan + Jadwiga 1880–1930 | brak danych | — |
+| 29.12 22:44 | B | śląskie, wszystkie | Milewski Stefan 1860–1910 | 7, żaden Stefan Milewski | — |
+| 29.12 22:46 | se | podsumowanie | Firnis | te same liczby co Firniss (opolskie U6 Z1; śląskie U11 Z12 M6) | — |
+| 29.12 22:48 | S | mazowieckie, wszystkie | Kowalski Jakub + Orlicka 1835–1866 | **Lewiczyn 1859/9 (Grotów Dolny): Jakub (Jan, Józefa Rupińska) × Marianna Orlicka (Szymon, Ludwika Krawendowska)** – w indeksie „Kowal” | — |
+| 29.12 22:50 | B | mazowieckie, wszystkie | (puste nazwisko) | zapytanie stracone | — |
+| 29.12 22:52 | B | mazowieckie, wszystkie | Kowal + Orlicka 1859–1885 | 29; dzieci Jakuba i Marianny: Jan Wincenty 1861 Jasieniec 16 (Kociszew), Marcel Rafał 1862 Tczów 144, Bronisława Tekla 1865 Odechów 101, Cecylia Waleria 1866 Zakrzew 67, Józef Wacław 1869 Zakrzew 50 | — |
+| 29.12 22:52–23:01 | skany | metryki, Jasieniec 1861 U, Lewiczyn 1859 M, 1838 U, 1832 M | akty 16, 9, 34, 27 | odczytane: `../skany/1861-jasieniec-U-16-kowalski-orlicka.md` i trzy następne | — |
+| 29.12 22:54 | S | mazowieckie, wszystkie | Kowal Jakub + Orlicka Marianna 1855–1862 | 1 (data 06.11.1859, Grotów Dolny) | — |
+| 29.12 22:58 | S | mazowieckie, wszystkie | Orlicki Szymon + Krawendowska 1820–1845 | brak danych | — |
+| 29.12 23:00 | B | mazowieckie, wszystkie | Kowalski + Rupińska 1825–1860 | Jakub 1838/34 Boruty i rodzeństwo: Józef 1841, Marianna 1850, Antonina 1853, Paweł 1855, Antoni Teofil 1858 | — |
+| 29.12 23:02 | S | mazowieckie, wszystkie | Kowalski Jan + Rupińska Józefa 1828–1840 | **Lewiczyn 1832/27 (Widów)**: rodzice Błażej i Marianna Trynkos; Walenty i Karolina Dadatek | — |
+| 29.12 23:04 | B | mazowieckie, wszystkie | Orlicki + Krawendowska | brak danych | — |
+| 29.12 23:06 | se | podsumowanie | Orlicki + Krawendowska | tylko ślub 1859 w mazowieckim | — |
+| 29.12 23:08 | se | podsumowanie | Cielniak + Wojtala | mazowieckie U2 Z2 M2, Warszawa M1 | — |
+| 29.12 23:09 | S | mazowieckie, wszystkie | Cielniak + Wojtala | 2: **Radom św. Jan 41/1898 (02.02.1898): Grzegorz (Urban, Józefa Drozd) × Maryanna Wojtal (Józef, Agnieszka Piątek)**; Wierzbica 21/1919 (znany) | — |
+| 29.12 23:10 | B | mazowieckie, wszystkie | Cielniak + Wojtala | 2: **Jan ur. 05.11.1898, Radom św. Jan 1266**; Aleksander ur. 12.12.1904 (1570/1904) | — |
+| 29.12 23:13 | D | mazowieckie, wszystkie | Cielniak + Wojtala | 2: Aleksander zm. 02.02.1906 (Radom św. Jan 60); Jan zm. 1938 Wierzbica 16 (znany) | — |

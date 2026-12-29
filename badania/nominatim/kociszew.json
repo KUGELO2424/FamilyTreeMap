@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Kociszew, powiat grójecki",
+  "url": "https://nominatim.openstreetmap.org/search?q=Kociszew%2C+powiat+gr%C3%B3jecki&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T22:16:11.752Z",
+  "wyniki": [
+    {
+      "place_id": 180968507,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6630213,
+      "lat": "51.8554468",
+      "lon": "20.9272530",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.33399297642662173,
+      "addresstype": "village",
+      "name": "Kociszew",
+      "display_name": "Kociszew, gmina Grójec, powiat grójecki, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Kociszew",
+        "municipality": "gmina Grójec",
+        "county": "powiat grójecki",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.8394362",
+        "51.8608363",
+        "20.9125141",
+        "20.9604510"
+      ]
+    }
+  ]
+}

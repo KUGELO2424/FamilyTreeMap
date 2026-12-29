@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Boruty, powiat grójecki",
+  "url": "https://nominatim.openstreetmap.org/search?q=Boruty%2C+powiat+gr%C3%B3jecki&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T22:16:18.436Z",
+  "wyniki": [
+    {
+      "place_id": 180379973,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6634797,
+      "lat": "51.8030423",
+      "lon": "20.8372204",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.32858433646820545,
+      "addresstype": "village",
+      "name": "Boruty",
+      "display_name": "Boruty, gmina Belsk Duży, powiat grójecki, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Boruty",
+        "municipality": "gmina Belsk Duży",
+        "county": "powiat grójecki",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.7892341",
+        "51.8084220",
+        "20.8177583",
+        "20.8472704"
+      ]
+    }
+  ]
+}

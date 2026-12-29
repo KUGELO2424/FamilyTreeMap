@@ -25,6 +25,9 @@ const MIEJSCA = {
   regimin: "Regimin, powiat ciechanowski",
   rytwiany: "Rytwiany, powiat staszowski",
   "tursko-wielkie": "Tursko Wielkie, gmina Osiek",
+  boruty: "Boruty, powiat grójecki",
+  lewiczyn: "Lewiczyn, powiat grójecki",
+  kociszew: "Kociszew, powiat grójecki",
 };
 
 const UA = "drzewo-genealogiczne-prywatne/0.1 (projekt lokalny, pojedyncze zapytania)";

@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Lewiczyn, powiat grójecki",
+  "url": "https://nominatim.openstreetmap.org/search?q=Lewiczyn%2C+powiat+gr%C3%B3jecki&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T22:16:10.138Z",
+  "wyniki": [
+    {
+      "place_id": 180361854,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6634814,
+      "lat": "51.8012746",
+      "lon": "20.8604693",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.3382445921771202,
+      "addresstype": "village",
+      "name": "Lewiczyn",
+      "display_name": "Lewiczyn, gmina Belsk Duży, powiat grójecki, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Lewiczyn",
+        "municipality": "gmina Belsk Duży",
+        "county": "powiat grójecki",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.7738895",
+        "51.8135662",
+        "20.8366595",
+        "20.8801298"
+      ]
+    }
+  ]
+}

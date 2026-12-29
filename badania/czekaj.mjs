@@ -4,12 +4,13 @@
 // Użycie: node badania/czekaj.mjs geneteka   (120 s, robots.txt Crawl-delay)
 //         node badania/czekaj.mjs metryki    (60 s)
 //         node badania/czekaj.mjs genbaza    (60 s; GenBazę przegląda tylko właściciel, zob. zasady.md)
+//         node badania/czekaj.mjs represjonowani / polona / slownik   (60 s, tempo człowieka; zgoda właściciela 29.12.2026)
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const PRZERWA = { geneteka: 120, metryki: 60, genbaza: 60, nominatim: 2 };
+const PRZERWA = { geneteka: 120, metryki: 60, genbaza: 60, nominatim: 2, represjonowani: 60, polona: 60, slownik: 60 };
 const serwis = process.argv[2];
 if (!PRZERWA[serwis]) {
   console.error(`Podaj serwis: ${Object.keys(PRZERWA).join(", ")}`);

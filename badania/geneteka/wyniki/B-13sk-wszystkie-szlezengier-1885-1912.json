@@ -1,0 +1,10 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&search_lastname=Szlezengier&search_lastname2=&from_date=1885&to_date=1912&exac=&rid=B&bdm=B&w=13sk",
+  "pobrano": "2026-12-29T13:27:35+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "B", "w": "13sk", "rid": "B (wszystkie parafie)", "search_lastname": "Szlezengier", "from_date": 1885, "to_date": 1912, "exac": false },
+  "status": "brak trafnych wyników (poza dwojgiem rodzeństwa już zapisanym)",
+  "liczba_wynikow": 18,
+  "uwaga": "Brak urodzenia Karola Romana. Pozostałe rodziny: Jan i Jadwiga Buglewska (Denków), Stanisław i Natalia Macierewicz (Denków), Moskalewicz (Ostrowiec), Wąchock, Kielce. Wierszy nie zapisano."
+}

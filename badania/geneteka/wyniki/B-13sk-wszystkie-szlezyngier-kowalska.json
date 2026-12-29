@@ -1,0 +1,13 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&search_lastname=Szlezyngier&search_lastname2=Kowalska&from_date=&to_date=&exac=&rid=B&bdm=B&w=13sk",
+  "pobrano": "2026-12-29T13:25:35+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "B", "w": "13sk", "rid": "B (wszystkie parafie)", "search_lastname": "Szlezyngier", "search_lastname2": "Kowalska", "exac": false },
+  "status": "wyniki",
+  "liczba_wynikow": 2,
+  "wiersze": [
+    { "rok": 1893, "akt": "107", "imie": "Zygmunt Izydor", "nazwisko": "Szlezengier", "ojciec": "Franciszek", "matka": "Cecylia", "nazwisko_matki": "Kowalska", "parafia": "Staszów", "miejscowosc": "Rytwiany", "data_ur": "05.04.1893", "ksiegi": "AP Kielce Oddział w Sandomierzu", "skan": "https://metryki.genealodzy.pl/metryki.php?op=kt&ar=7&zs=0246d&sy=185&kt=1" },
+    { "rok": 1905, "akt": "5", "imie": "Antoni", "nazwisko": "Szlezengier", "ojciec": "Franciszek", "matka": "Cecylia", "nazwisko_matki": "Kowalska", "parafia": "Osiek", "miejscowosc": "Suchowola", "data_ur": "16.01.1905", "ksiegi": "AP Kielce Oddział w Sandomierzu", "skan": null }
+  ]
+}

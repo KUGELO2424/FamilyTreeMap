@@ -15,6 +15,13 @@ Zasady: `badania/zasady.md`. Tylko pojedyncze wyszukiwania w przeglądarce, **co
 | Parafia | woj. | U (B) | M (S) | Z (D) |
 |---|---|---|---|---|
 | Wierzbica | 07mz | 7936 | 3793 | 7935 |
+| Gródek (Stary Grudek) | 07mz | 5979 | 158 | 7722 |
+| Brzeźnica (pow. kozienicki) | 07mz | 5090 | 3838 | 5105 |
+| Kozienice | 07mz | 4054 | 5212 | 5213 |
+| Radom św. Jan Chrzciciel | 07mz | 1888 | 2078 | 1930 |
+| Radom (ewang.) | 07mz | — | 8666 | 10905 |
+
+Wyszukiwanie w całym województwie: `rid=B|S|D` (litera zamiast numeru) i `bdm` tej samej litery. „Wyszukaj nazwisko w zasobach”: `op=se&search_lastname=..&search_lastname2=..` pokazuje liczby wpisów w każdym województwie.
 
 **Co jest zindeksowane** (strona „Opracowane zasoby”, dymki przy nazwie parafii, 29.12.2026):
 
@@ -39,3 +46,13 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 12:50 | B | Wierzbica | Cielniak 1880–1906, near | 0 wyników | `wyniki/B-07mz-7936-cielniak-1880-1906-near.json` |
 | 29.12 13:02 | D | Wierzbica | Klimer 1860–1948, near | 6 wierszy: zgon Feliksa 20.12.1935 Szczepanówka (akt 80/1935), dzieci Maryanny Klimer i Balany | `wyniki/D-07mz-7935-klimer-1860-1948-near.json` |
 | 29.12 13:04 | B | Wierzbica | Bieniek 1855–1885, near | 12 wierszy spoza Wierzbicy; urodzenia Wierzbicy z tych lat chyba niezindeksowane | `wyniki/B-07mz-7936-bieniek-1855-1885-near.json` |
+| 29.12 13:06 | rejestry | — | Opracowane zasoby, mazowieckie | zakresy indeksu Wierzbicy; `rid` Gródka, Brzeźnicy, Radomia, Kozienic (tabela wyżej) | — |
+| 29.12 13:11 | S | Brzeźnica (rid 3838) | Szlezyngier 1890–1945, near | 0 wyników | `wyniki/S-07mz-3838-szlezyngier-1890-1945-near.json` |
+| 29.12 13:13 | S | Brzeźnica (rid 3838) | Budzyńska Józefa 1890–1935, near | 0 wyników | `wyniki/S-07mz-3838-budzynska-jozefa-1890-1935-near.json` |
+| 29.12 13:15 | formularz | — | Wyszukaj nazwisko w zasobach (sam formularz) | — | — |
+| 29.12 13:17 | występowanie | cała baza | Szlezyngier (niedokładnie) | mazowieckie 57/50/31, świętokrzyskie 52/39/38 (U/Z/M) | `wyniki/SE-szlezyngier-wystepowanie.json` |
+| 29.12 13:19 | S | mazowieckie, wszystkie | Szlezyngier | 31 ślubów: **Karol Roman + Józefa Budzyńska, Lekowo 1925, akt 22**; rodzeństwo w Radomiu | `wyniki/S-07mz-wszystkie-szlezyngier.json` |
+| 29.12 13:21 | B | mazowieckie, wszystkie | Szlezyngier | 57 (oglądane 50, do 1918); brak dzieci Franciszka i Cecylii | `wyniki/B-07mz-wszystkie-szlezyngier.json` |
+| 29.12 13:23 | występowanie | cała baza | Szlezyngier + Kowalska | mazowieckie Z 3, M 5; świętokrzyskie U 2, Z 1 | `wyniki/SE-szlezyngier-kowalska-wystepowanie.json` |
+| 29.12 13:25 | B | świętokrzyskie, wszystkie | Szlezyngier + Kowalska | 2: Zygmunt Izydor 1893 Rytwiany (Staszów), Antoni 1905 Suchowola (Osiek) | `wyniki/B-13sk-wszystkie-szlezyngier-kowalska.json` |
+| 29.12 13:27 | B | świętokrzyskie, wszystkie | Szlezengier 1885–1912 | 18 wierszy, brak Karola Romana | `wyniki/B-13sk-wszystkie-szlezengier-1885-1912.json` |

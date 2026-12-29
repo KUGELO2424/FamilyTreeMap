@@ -1,0 +1,13 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&search_lastname=Szlezyngier&search_lastname2=&from_date=&to_date=&exac=&rid=B&bdm=B&w=07mz",
+  "pobrano": "2026-12-29T13:21:35+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "B", "w": "07mz", "rid": "B (wszystkie parafie)", "search_lastname": "Szlezyngier", "exac": false },
+  "status": "wyniki (pierwsza strona: 50 z 57, lata 1810–1918)",
+  "liczba_wynikow": 57,
+  "uwaga": "Brak urodzeń dzieci Franciszka i Cecylii z Kowalskich w mazowieckim do 1918 r., choć Radom św. Jan ma indeks urodzeń 1878–1921. Rodzina prawdopodobnie przybyła do Radomia skądinąd. Parafie z nazwiskiem: Szydłowiec, Wyszogród, Solec, Sienno, Ciepielów, Iłża, Skaryszew, Jastrząb, Gostynin, Gąbin, Piaseczno (mojż.), Radom. Druga strona (7 wierszy po 1918) nieoglądana.",
+  "wiersze": [
+    { "rok": 1917, "akt": "663", "imie": "Władysław Zygmunt", "nazwisko": "Szlezyngier", "ojciec": "Zygmunt", "matka": "Władysława", "nazwisko_matki": "Starowska", "parafia": "Radom św. Jan Chrzciciel", "data_ur": "13.07.1917", "uwagi": "Bratanek Karola Romana (syn Zygmunta i Władysławy Stawowskiej; w indeksie urodzeń „Starowska”).", "skan": "https://metryki.genealodzy.pl/id2111-sy1917a" }
+  ]
+}

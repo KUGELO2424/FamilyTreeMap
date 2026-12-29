@@ -1,0 +1,67 @@
+{
+  "zapytanie": "Regimin, powiat ciechanowski",
+  "url": "https://nominatim.openstreetmap.org/search?q=Regimin%2C+powiat+ciechanowski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T12:28:05.924Z",
+  "wyniki": [
+    {
+      "place_id": 178513578,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 16350663,
+      "lat": "52.9414800",
+      "lon": "20.5545400",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.32858433646820545,
+      "addresstype": "village",
+      "name": "Regimin",
+      "display_name": "Regimin, gmina Regimin, powiat ciechanowski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Regimin",
+        "municipality": "gmina Regimin",
+        "county": "powiat ciechanowski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.9318911",
+        "52.9545297",
+        "20.5352428",
+        "20.5799750"
+      ]
+    },
+    {
+      "place_id": 178140536,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2707862,
+      "lat": "52.9475697",
+      "lon": "20.5555399",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 14,
+      "importance": 0.44678935115471147,
+      "addresstype": "municipality",
+      "name": "gmina Regimin",
+      "display_name": "gmina Regimin, powiat ciechanowski, województwo mazowieckie, 06-461, Polska",
+      "address": {
+        "municipality": "gmina Regimin",
+        "county": "powiat ciechanowski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "06-461",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.8985956",
+        "52.9959549",
+        "20.4408248",
+        "20.7264894"
+      ]
+    }
+  ]
+}

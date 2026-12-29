@@ -1,0 +1,14 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne): Sprawdź występowanie nazwiska",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=se&lang=pol&search_lastname=Szlezyngier&search_lastname2=&from_date=&to_date=",
+  "pobrano": "2026-12-29T13:17:30+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "op": "se", "search_lastname": "Szlezyngier", "exac": false },
+  "status": "wyniki",
+  "uwaga": "Wyszukiwanie niedokładne: liczby obejmują podobne zapisy nazwiska. Kolumny: urodzenia, zgony, małżeństwa.",
+  "tereny": {
+    "kujawsko-pomorskie": [1, 0, 1], "lubelskie": [4, 0, 4], "łódzkie": [6, 17, 12], "małopolskie": [3, 0, 0],
+    "mazowieckie": [57, 50, 31], "Warszawa": [15, 13, 17], "śląskie": [12, 2, 7], "świętokrzyskie": [52, 39, 38],
+    "Ukraina": [1, 0, 0], "Białoruś": [3, 0, 0], "razem": [154, 121, 110]
+  }
+}

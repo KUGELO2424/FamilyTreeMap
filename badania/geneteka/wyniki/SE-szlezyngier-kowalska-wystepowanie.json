@@ -1,0 +1,10 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne): Sprawdź występowanie nazwiska",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=se&lang=pol&search_lastname=Szlezyngier&search_lastname2=Kowalska&from_date=&to_date=",
+  "pobrano": "2026-12-29T13:23:35+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "op": "se", "search_lastname": "Szlezyngier", "search_lastname2": "Kowalska", "exac": false },
+  "status": "wyniki",
+  "uwaga": "Kolumny: urodzenia, zgony, małżeństwa.",
+  "tereny": { "łódzkie": [0, 0, 1], "mazowieckie": [0, 3, 5], "Warszawa": [0, 0, 1], "świętokrzyskie": [2, 1, 0], "razem": [2, 4, 7] }
+}

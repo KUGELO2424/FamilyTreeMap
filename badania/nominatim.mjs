@@ -22,6 +22,8 @@ const MIEJSCA = {
   koszalin: "Koszalin",
   szczepanowka: "Szczepanówka, gmina Wierzbica",
   polany: "Polany, gmina Wierzbica",
+  regimin: "Regimin, powiat ciechanowski",
+  rytwiany: "Rytwiany, powiat staszowski",
 };
 
 const UA = "drzewo-genealogiczne-prywatne/0.1 (projekt lokalny, pojedyncze zapytania)";

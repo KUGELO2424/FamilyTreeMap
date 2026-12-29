@@ -1,0 +1,10 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=07mz&rid=3838&search_lastname=Budzy%C5%84ska&search_name=J%C3%B3zefa&search_lastname2=&search_name2=&from_date=1890&to_date=1935&near=1",
+  "pobrano": "2026-12-29T13:13:30+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "S", "w": "07mz", "rid": 3838, "parafia": "Brzeźnica", "search_lastname": "Budzyńska", "search_name": "Józefa", "from_date": 1890, "to_date": 1935, "near": 1 },
+  "status": "brak wyników po poprawnym wyszukiwaniu",
+  "liczba_wynikow": 0,
+  "uwaga": "Brak ślubu Józefy Budzyńskiej w Brzeźnicy, Gródku, Kozienicach i okolicy (15 km) w latach 1890–1935."
+}

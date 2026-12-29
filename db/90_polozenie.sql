@@ -11,7 +11,9 @@ from (values
   ('wroclaw', 51.10898, 17.03267, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/451516', null),
   ('koszalin', 54.19092, 16.17707, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/2106899', null),
   ('szczepanowka', 51.25528, 21.09182, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: node/2415891607', 'gmina Wierzbica'),
-  ('polany', 51.22804, 21.11405, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3424996', 'gmina Wierzbica')
+  ('polany', 51.22804, 21.11405, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3424996', 'gmina Wierzbica'),
+  ('regimin', 52.94148, 20.55454, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/16350663', 'gmina Regimin'),
+  ('rytwiany', 50.52887, 21.20582, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6522405', 'gmina Rytwiany')
 ) v(id, lat, lon, zrodlo, gmina)
 where m.id = v.id;
 

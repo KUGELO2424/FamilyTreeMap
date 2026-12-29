@@ -6,9 +6,9 @@ Plik dla kolejnej rozmowy z Claude: co zrobione, co dalej, jakie są tropy. Plan
 
 **Fazy 0 i 1 zrobione, faza 2 w toku** (linia Cielniak/Klimer w Wierzbicy sięga już pokolenia ur. ok. 1830–1840).
 
-- Repozytorium git (gałąź `main`); Faza 0 to `ad19def`, Faza 1 to `42d534d`; faza 2 jeszcze niezacommitowana.
+- Repozytorium git (gałąź `main`); Faza 0 to `ad19def`, Faza 1 to `42d534d`; faza 2 w kolejnych commitach.
 - Postgres 17 w Dockerze: kontener `drzewo-db`, port `127.0.0.1:5434`, hasło w `.env` (poza Gitem).
-- Baza: 32 osoby (8 żyjących), 15 małżeństw, 13 dokumentów, 61 dowodów, 16 otwartych zagadek, 8 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: ok. 1861 (Feliks Klimer).
+- Baza: 36 osób (8 żyjących), 17 małżeństw, 19 dokumentów, 77 dowodów, 18 otwartych zagadek, 10 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: ok. 1861 (Feliks Klimer).
 
 ## Faza 1: co ustaliliśmy
 
@@ -43,12 +43,20 @@ Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każd
 - **Feliks Klimer zmarł 20.12.1935 w Szczepanówce** (akt 80/1935; w indeksie rodzice Roman i Karolina, zgodnie ze skanem z 1895).
 - **Z drzewo.txt (aktualizacja):** Maria Tukalska-Nielubowicz z d. Milewska, córka Stefana Milewskiego i Jadwigi z d. Firniss; oboje zmarli w Radomiu.
 
+### Linia Szlezyngier (29.12.2026, 13:11–13:27)
+
+- **Karol Roman Szlezyngier ożenił się z Józefą Budzyńską w 1925 r. w parafii Lekowo (Regimin, pow. ciechanowski), akt 22** (indeks Geneteki; skan w genbazie, nieoglądany). Ślub katolicki. Rodzice Karola: Franciszek i Cecylia z d. Kowalska. Rodzice Józefy: Józef i Feliksa z d. Niewiadomska. Pewność: prawdopodobne (tylko indeks).
+- **Rodzeństwo Karola** (ci sami rodzice): Zygmunt Izydor (ur. 05.04.1893 w Rytwianach, par. Staszów), Antoni (ur. 16.01.1905 w Suchowoli, par. Osiek), oba wpisy z pisownią Szlezengier; Zygmunt (ślub 1916, Radom św. Jan, akt 125), Cecylia Janina (ślub 12.11.1918, Radom, akt 295), Genowefa Helena (ślub 1926, Radom Opieki NMP, akt 1). Rodzina przyszła do Radomia z okolic Staszowa i Osieka (dziś świętokrzyskie, księgi w AP Kielce, Oddział Sandomierz).
+- **Jerzy** urodził się więc po 1925 r. Indeksy urodzeń Gródka, Brzeźnicy i Radomia kończą się na latach 1920–1922: Geneteka go nie pokaże.
+- Brzeźnica, śluby Szlezyngier i Budzyńska: 0 wyników. Radom ewangelicki ma w Genetece tylko zgony 1910–22 i śluby 1920–21; po ślubie katolickim nie jest już priorytetem.
+- Inny Karol Szlezyngier (żona Jadwiga Tołoczko) miał córkę Leokadię (ślub w Radomiu 1923); związek nieznany.
+
 ### Następne wyszukiwania
 
 1. Skan aktu zgonu Jana Cielniaka 16/1938 (FamilySearch, wymaga logowania właściciela): wiek, miejsce urodzenia.
 2. Skany Wierzbicy na metryki (co 60 s, zaczynając od skorowidza na końcu rocznika): urodzenie Feliksa ok. 1860–1862, Katarzyny ok. 1870–1872 w Polanach (nazwisko Magdaleny), Jana Cielniaka ok. 1888–1898. Te lata nie są w Genetece.
 3. Geneteka: śluby Jarząbek 1878–1903 (pierwsze małżeństwo Feliksa).
-4. Linia Szlezyngier (Gródek, Brzeźnica, Radom ewang.): `rid` brać z zakładek parafii.
+4. Szlezyngier: skan aktu ślubu 22/1925 (genbaza, wiek i miejsce urodzenia Karola i Józefy); akt urodzenia Zygmunta 107/1893 Staszów na metryki (wiek rodziców); Geneteka: urodzenie Karola ok. 1894–1903 (Staszów, Osiek, pisownia Szlezengier), ślub Franciszka i Cecylii ok. 1885–1893, zgony Szlezyngierów w mazowieckim.
 5. Milewski / Firniss w Radomiu (zgony, śluby; parafia ewangelicka).
 
 ## Jak pracować z bazą

@@ -1,0 +1,33 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&search_lastname=Szlezyngier&search_lastname2=&from_date=&to_date=&exac=&rid=S&bdm=S&w=07mz",
+  "pobrano": "2026-12-29T13:19:35+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "S", "w": "07mz", "rid": "S (wszystkie parafie)", "search_lastname": "Szlezyngier", "exac": false },
+  "status": "wyniki",
+  "liczba_wynikow": 31,
+  "uwaga": "31 ślubów w mazowieckim (z podobnymi zapisami nazwiska). Zapisane tylko wiersze rodziny Franciszka i Cecylii z Kowalskich oraz Karola (Radom). Pozostałe: Szydłowiec, Iłża, Solec, Gostynin, Jastrząb, Żyrardów, Klwów, Serock (1812–1940), bez widocznego związku.",
+  "wiersze": [
+    { "rok": 1925, "akt": "22", "parafia": "Lekowo", "miejscowosc": "Regimin",
+      "pan_mlody": { "imie": "Karol Roman", "nazwisko": "Szlezyngier", "ojciec": "Franciszek", "matka": "Cecylia", "nazwisko_matki": "Kowalska" },
+      "panna_mloda": { "imie": "Józefa", "nazwisko": "Budzyńska", "ojciec": "Józef", "matka": "Feliksa", "nazwisko_matki": "Niewiadomska" },
+      "skan": "http://metryki.genbaza.pl/genbaza,list,241192,1" },
+    { "rok": 1916, "akt": "125", "parafia": "Radom św. Jan Chrzciciel",
+      "pan_mlody": { "imie": "Zygmunt", "nazwisko": "Szlezyngier", "ojciec": "Franciszek", "matka": "Cecylia", "nazwisko_matki": "Kowalska" },
+      "panna_mloda": { "imie": "Władysława", "nazwisko": "Stawowska", "ojciec": "Antoni", "matka": "Wiktoria", "nazwisko_matki": "Wójcik" },
+      "skan": "https://metryki.genealodzy.pl/ar4-zs156-sy1916b-kt1" },
+    { "rok": 1918, "akt": "295", "parafia": "Radom św. Jan Chrzciciel", "data_slubu": "12.11.1918",
+      "pan_mlody": { "imie": "Zygmunt", "nazwisko": "Podhajny", "ojciec": "Sylwester", "matka": "Helena", "nazwisko_matki": "Mrowińska" },
+      "panna_mloda": { "imie": "Cecylja Janina", "nazwisko": "Szlezyngier", "ojciec": "Franciszek", "matka": "Cecylja", "nazwisko_matki": "Kowalska" },
+      "skan": null },
+    { "rok": 1926, "akt": "1", "parafia": "Radom Opieki NMP",
+      "pan_mlody": { "imie": "Stanisław", "nazwisko": "Cala", "ojciec": "Izydor", "matka": "Julianna", "nazwisko_matki": "Wywiał" },
+      "panna_mloda": { "imie": "Genowefa Helena", "nazwisko": "Szlezyngier", "ojciec": "Franciszek", "matka": "Cecylia", "nazwisko_matki": "Kowalska" },
+      "skan": "https://www.familysearch.org/ark:/61903/3:1:S3HY-67YS-TGX?i=334&wc=9TM7-C68%3A21713801%2C48550701%2C33405501&cc=1407440" },
+    { "rok": 1923, "akt": "175", "parafia": "Radom św. Jan Chrzciciel", "data_slubu": "06.10.1923",
+      "pan_mlody": { "imie": "Kazimierz Cyprjan", "nazwisko": "Dzierzbicki", "ojciec": "Cyprjan", "matka": "Helena", "nazwisko_matki": "Karczewska" },
+      "panna_mloda": { "imie": "Leokadja Marja", "nazwisko": "Szlezyngier", "ojciec": "Karol", "matka": "Jadwiga", "nazwisko_matki": "Tołoczko" },
+      "uwagi": "Inny Karol (żona Jadwiga Tołoczko), starsze pokolenie; możliwy krewny.",
+      "skan": "https://familysearch.org/ark:/61903/3:1:S3HT-6QH3-49G" }
+  ]
+}

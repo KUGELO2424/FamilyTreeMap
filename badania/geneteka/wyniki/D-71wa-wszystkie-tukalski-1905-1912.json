@@ -1,0 +1,15 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=71wa&rid=D&search_lastname=Tukalski&search_name=&search_lastname2=&search_name2=&from_date=1905&to_date=1912",
+  "pobrano": "2026-12-29T19:57:40+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "D", "teren": "Warszawa", "parafia": "wszystkie", "search_lastname": "Tukalski", "od": 1905, "do": 1912, "exac": false },
+  "status": "5 wierszy, 2 dotyczą rodziny",
+  "wiersze": [
+    { "rok": 1909, "akt": 575, "imie": "Jan Antoni", "nazwisko": "Tukalski-Nielubowicz", "ojciec": "Benedykt", "matka": "Paulina", "nazwisko_matki": "O'Bryn", "parafia": "Warszawa św. Aleksander", "inne_nazwiska": "Mogilnicka", "uwagi": "82 l żona Leokadia Mogilnicka", "archiwum": "Archiwum Archidiecezjalne Warszawskie", "skan": "https://metryki.genealodzy.pl/id3-sy531-kt1", "indeksujacy": "mariamikołaj" },
+    { "rok": 1911, "akt": 187, "imie": "Leokadia", "nazwisko": "Tukalska Nielubowicz", "ojciec": "Jan", "matka": "Julia", "nazwisko_matki": "Wereszczaka", "parafia": "Warszawa św. Aleksander", "inne_nazwiska": "Mogielnicka", "uwagi": "zd Mogielnicka wdowa 71", "archiwum": "Archiwum Archidiecezjalne Warszawskie", "skan": "https://metryki.genealodzy.pl/id3-sy533-kt1", "indeksujacy": "mariamikołaj" },
+    { "rok": 1908, "akt": 2, "imie": "Lubow", "nazwisko": "Tukalewska", "ojciec": "Jakow", "parafia": "Warszawa św. Trójca (ul. Długa) (prawosł.)", "uwagi": "51 lat, zm. 17.01.1908", "nie_dotyczy": true },
+    { "rok": 1908, "akt": 269, "imie": "Konrad", "nazwisko": "Tukałło", "parafia": "Warszawa św. Aleksander", "nie_dotyczy": true },
+    { "rok": 1912, "akt": 157, "imie": "Celina Łucja Feliksa", "nazwisko": "Tukałło", "parafia": "Warszawa Najświętszego Zbawiciela", "nie_dotyczy": true }
+  ]
+}

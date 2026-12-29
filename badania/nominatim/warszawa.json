@@ -1,0 +1,63 @@
+{
+  "zapytanie": "Warszawa",
+  "url": "https://nominatim.openstreetmap.org/search?q=Warszawa&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T19:05:17.111Z",
+  "wyniki": [
+    {
+      "place_id": 177541121,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2907540,
+      "lat": "52.2333742",
+      "lon": "21.0711489",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 14,
+      "importance": 0.7999388071953629,
+      "addresstype": "administrative",
+      "name": "Warszawa",
+      "display_name": "Warszawa, województwo mazowieckie, Polska",
+      "address": {
+        "administrative": "Warszawa",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.0978497",
+        "52.3681531",
+        "20.8516882",
+        "21.2711512"
+      ]
+    },
+    {
+      "place_id": 178021636,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 336075,
+      "lat": "52.2319581",
+      "lon": "21.0067249",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 11,
+      "importance": 0.7999388071953629,
+      "addresstype": "city",
+      "name": "Warszawa",
+      "display_name": "Warszawa, województwo mazowieckie, Polska",
+      "address": {
+        "city": "Warszawa",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.0978497",
+        "52.3681531",
+        "20.8516882",
+        "21.2711512"
+      ]
+    }
+  ]
+}

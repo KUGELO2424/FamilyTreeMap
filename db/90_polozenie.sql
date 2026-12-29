@@ -20,6 +20,8 @@ from (values
   ('pinsk', 52.11139, 26.10253, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/1749248', null),
   ('nienkowicze', 51.87607, 26.07845, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: node/337504176', null),
   ('lukow', 51.92517, 22.37278, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3101313', null),
+  ('warszawa', 52.23337, 21.07115, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/2907540', null),
+  ('petersburg', 59.96067, 30.15866, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/337422', null),
   ('klice', 52.96051, 20.51227, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/16411046', 'gmina Regimin'),
   ('rytwiany', 50.52887, 21.20582, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6522405', 'gmina Rytwiany'),
   ('tursko-wielkie', 50.46847, 21.39161, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6523055', 'gmina Osiek')

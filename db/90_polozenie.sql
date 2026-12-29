@@ -22,6 +22,8 @@ from (values
   ('lukow', 51.92517, 22.37278, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3101313', null),
   ('warszawa', 52.23337, 21.07115, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/2907540', null),
   ('petersburg', 59.96067, 30.15866, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/337422', null),
+  ('lubieszow', 51.76328, 25.50483, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3303332', null),
+  ('pruzany', 52.55819, 24.45671, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6722278', null),
   ('klice', 52.96051, 20.51227, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/16411046', 'gmina Regimin'),
   ('rytwiany', 50.52887, 21.20582, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6522405', 'gmina Rytwiany'),
   ('tursko-wielkie', 50.46847, 21.39161, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6523055', 'gmina Osiek')

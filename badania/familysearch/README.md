@@ -13,14 +13,14 @@ Kolekcja: **Беларусь, Минск Метрические Книги, 1700
 | 29.12 21:05 | obraz 136, film 007766805 (Pińsk, zgony 1911) | akty 26 (Stanisław Benedykt) i 27 (Sylwia Maria) – odczytane |
 | 29.12 21:10 | obraz 119, film 007766801 (Pińsk, chrzty 1878) | akt 103 Kazimierza – odczytany |
 | 29.12 21:15–21:25 | obraz 855, film 007766802 (Pińsk, chrzty 1902) | akt 179 Hieronima-Iwana – odczytany |
+| 29.12 21:15–21:20 | obraz 433, film 007766650 (Lubieszów, śluby 1864) | akt 1/1864 Władysława i Malwiny – odczytany |
+| 29.12 21:21–21:27 | obraz 475, film 007766650 (Pińsk, chrzty 1865) | akt 32/1865 Stanisława Benedykta – odczytany |
+| 29.12 21:28–21:31 | obraz 24, film 007766805 (Pińsk, zgony 1907) | akt 110/1907 Władysława – odczytany |
+| 29.12 21:32–21:37 | rekord 6VSL-DWCY → obraz 459, film 007766645 (Prużana, śluby 1896) | akt 12/1896 Stanisława Benedykta i Anny Korsak – odczytany (bez świadków) |
 
-Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`.
+Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `../skany/1864-1907-familysearch-wladyslaw-stanislaw.md`.
 
 ## Do obejrzenia później (skany jeszcze nieczytane)
 
-- Ślub Władysława i Malwiny 1864: `3:1:3Q9M-CSM4-7S61-3`
-- Urodzenie Stanisława 1865: `3:1:3Q9M-CSM4-7S61-M`
-- Zgon Władysława 1907: `3:1:3Q9M-CSMZ-QZB7`
 - Zgon Leokadii 1911 (wpis miński): `3:1:3Q9M-CSM4-89GB-Y`
 - Urodzenie Ireny 1890 (Aleksander T.-N. i Helena): `3:1:3Q9M-CSM4-8S9S-Y`
-- Ślub Stanisława i Anny Korsak 1896 – obraz nieznany (rekord 6VSL-DWCY bez linku do obrazu).

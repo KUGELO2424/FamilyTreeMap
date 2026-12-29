@@ -24,6 +24,10 @@ Kolekcja: **Беларусь, Минск Метрические Книги, 1700
 | 29.12 ok. 21:12 | indeks: Корсак, matka Цецилия | luźne dopasowania, nic nowego |
 | 29.12 ok. 21:13–21:16 | indeks: Юрковский z ojcem Карл; Мальвина Юрковская; rekord 6VSL-RPSJ → obraz 816, film 007766806 | zgon Malwiny Konstantinowny Jurkowskiej 1913 – inna osoba, odrzucony |
 | 29.12 ok. 21:30–21:33 | obraz 506, film 007766806 (Pińsk, zgony 1911) | akt 44/1911 Leokadii – odczytany: **zostawiła synów Aleksandra i Kazimierza**; pochowana w grobowcu rodzinnym w Nienkowiczach |
+| 29.12 21:31 | indeks: ojciec Александр Тукальский-Нелюбович + matka Елена | 0 |
+| 29.12 21:31 | indeks: matka Млодзяновская (bez nazwiska osoby) | odrzucone – serwis wymaga nazwiska |
+| 29.12 21:32 | indeks: Антоний Нелюбович | 100 – żadne o Tukalskich |
+| 29.12 21:36 | indeks: Тукальский, ojciec Владислав, matka Мальвина | 131 – z dzieci Władysława i Malwiny tylko Stanisław; nic nowego |
 
 Uwaga: godziny w wierszach z porcji 29–30 (20:55–21:37) były szacowane i są przesunięte – część z nich wypada po rzeczywistym czasie pracy; kolejność wierszy jest prawdziwa. Od porcji 31 godziny podawane z zegara systemowego (ok.).
 

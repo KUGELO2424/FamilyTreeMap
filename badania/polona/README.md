@@ -140,3 +140,16 @@ Wniosek: płatnego nekrologu z datą i miejscem pogrzebu nie znaleziono (OCR mo�
 | 29.12 21:19 | treść: „"Planta-Murowana"” | 45 – m.in. Słowo 288/1890, Zbiór Orzeczeń SN 1927 (Cyrlin c. Korol), Obwieszczenia 1924–1933, Głos Poleski 1922–1923 (reforma rolna, las), Skorowidz miejscowości 1924 (folwark Planta Murowana, gm. Pohost Zahorodzki), Spis członków Kresowego Związku Ziemian 1938 (Lipkowski Andrzej) |
 | 29.12 21:21 | Słowo R. 9, nr 288 (27 XII 1890) (d5ae5cf9-161c-4300-9859-ebc9175b3b47), skan 2, OCR | **Bank Wileński wystawia na licytację 19 (31) I 1891: pow. piński – Planta-Murowana 2546 dz., dług 35 712 rs.; Nieńkowicze 1549 dz., dług 21 794 rs.** (bez nazwisk właścicieli) |
 | 29.12 21:23–21:25 | Zbiór Orzeczeń SN, Izba Cywilna 1927, półr. 2 (5c55fc64-07fa-42ab-bed5-54439c0a46df), skany 14–15, OCR | orzeczenie 88 (26 VII 1927, I C 1252/26): Mejer-Berek Cyrlin c. Sergjusz Korol, spadkobierca **Aleksandry Korolowej**, o posiadanie Planty-Murowanej – umowy Cyrlina z Korolową **od 24 II 1914**; Tukalskich nie wymieniono |
+
+### Antoni z Planty-Murowanej (29.12.2026 21:31–21:39)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 29.12 21:31 | treść: „"Antoni Tukalski"” | 1 – Poradnik Językowy 8/1903 |
+| 29.12 21:32 | Poradnik Językowy R. 3, nr 8 (7a1a3cbd-3176-4140-b835-50906026bc6d), skan 10 (s. 130), OCR | list „Wielbłąd czy wielbłąd?” podpisany **Antoni Tukalski-Nielubowicz** (szkoły na Litwie do śmierci Aleksandra I); miejsca brak |
+| 29.12 21:33 | treść: „"Antoniego Tukalskiego"” | 1 – Obwieszczenia 12/1925 (znane) |
+| 29.12 21:34 | treść: „"A. Tukalski"” | 6 – m.in. **Kurjer Warszawski 183/1888 s. 4: przyjezdni „A. Tukalski-Nielubowicz ob. z Mińska”**; **Czas 130/1896 s. 2: „A. Tukalski-Nielubowicz z Królestwa Polskiego gubernia Kaliska”** (lista gości); inicjał niejednoznaczny – nieprzypisane, nieotwarte |
+| 29.12 21:35 | treść: „"Nielubowicz Antoni"” | 5 – Groza 1860 (XVII w.), Dz. Urz. Gub. Lubelskiej 1847, Dz. Urz. Gub. Warszawskiej 1846, Wiek 130/1873 (przyjezdni), **Kościoły i klasztory… brzeskolitewskiego t. 3 (2016)** |
+| 29.12 21:36 | j.w., wyszukiwanie w obiekcie b1057e8a-13f9-4b0c-9287-82824dc14a6b | s. 247 (skan 251) i indeks s. 395 |
+| 29.12 21:37–21:38 | j.w., skany 251–252, OCR | Horodyszcze pod Pińskiem 1899: **„ziemianin Antoni Nielubowicz”** z Józefą Kurzeniecką ratował dawny kościół benedyktynów (pismo do cara); bez przypisu do źródła tej wzmianki |
+

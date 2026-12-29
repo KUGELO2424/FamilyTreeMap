@@ -72,3 +72,20 @@ Do obejrzenia następnym razem: strona 2 wyników „Nienkowicze”, zapytania �
 | 29.12 17:49 | Niesiecki-Bobrowicz t. 9 (9f52151b-c248-4937-8411-dc1953428c12), skan 155 (s. 149) | **Stefan (wołkowyskie) → syn → Bartłomiej → Lenart ∞ Siewkowiczówna → Melchior ∞ Rodziewiczówna → Stanisław → Antoni (kapitan dragonii), Walenty, Roch, Julian**; w Pińskiem wojski, ojciec metropolity Józefa (Anastazego) |
 
 Nieobejrzane: strony 2–13 „Nielubowicz”, 2–3 „Mutwica”, Obwieszczenia Publiczne 84/1926 (Mutwica), Korporant 1925 (która korporacja), Kresowy Związek Ziemian 1938.
+
+### Ciąg dalszy (29.12.2026 17:55–18:20)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 29.12 17:55–18:07 | „Nielubowicz”, strony 2–13 (size=96) | przejrzane wszystkie 1154 trafienia. Nowe: Kuryer Litewski 1817–1832 (Adam – podsędek piński; Benedykt – sędzia exdywizor, 1825 prezydujący); Kłosy 579/1876 („Niełubowicz Władysław, z Mutwicy”); Kuryer Poznański 1884–1885 i Dziennik Poznański 1885–1886 (Stanisław T.-N. w Towarzystwie Naukowym Polaków Politechników w Dreźnie); Kurjer Warszawski 147/1888; Informator 1889/90; Monitor Polski 85/1931 (Heronim i Anna); Gazeta Poleska 13/1936 (konie, Mutwica); Nowy Czas 139/1942; Gazeta Sądowa 1933 (Helena T.-N.); Witold Nielubowicz-Tukalski – ksiądz z Grodna (inna gałąź) |
+| 29.12 18:07 | Kuryer Poznański 172/1885 (62e3aeff-2195-4506-9ff7-ed39f69eef3e), skan 3 | Towarzystwo Naukowe Polaków Politechników w Dreźnie: nowy zarząd – Stanisław Tukalski-Nielubowicz przewodniczący |
+| 29.12 18:08–18:09 | „Mutwica”, strony 2–3 | **Słowo 67/1911, Nowa Gazeta 109/1911, Kurjer Polski 67/1911: zgon Stanisława w pociągu na stacji Łuków, lat 46**; Monitor Polski 233/1937 (Anna i Hieronim – Mutwica); reszta to inne Mutwice (Włodawa, gub. siedlecka, pow. brzeski) |
+| 29.12 18:11 | Słowo 67/1911 (3e76e633-64be-4617-acd4-3f04d756c5db), skan 5 | „Wczoraj w południe na stacji Łuków zmarł nagle Stanisław Tukalski-Nielubowicz, lat 46, właściciel majątku Mutwica, w gub. mińskiej. Zwłoki pozostawiono na stacji.” |
+| 29.12 18:12 | Słowo 271/1911 (99a7e746-…) | Mutwica w gub. siedleckiej – nie nasza |
+| 29.12 18:13 | Obwieszczenia Publiczne 84/1926 (ee76740b-…), skan 25 | Mutwica pod Włodawą (Nazaruk) – nie nasza |
+| 29.12 18:14 | Korporant 6/7 1925 (64f2ca15-67e4-4ddf-b23e-90b7b5e1fcf0), skan 29 | P.S.G.W. w Cieszynie: „Nielubowicz Hier.” – wirylista Komitetu Akademickiego, wiceprezes Sądu Koleżeńskiego i korporacji „Kujawia”, prezes koła Akademickiego Związku Młodzieży Monarchistycznej |
+| 29.12 18:17 | Nowy Czas 139/1942 (1c1382b9-33ae-42a7-b140-7833bf49843f), skan 3 | Powiatowy Komitet Opiekuńczy w Jędrzejowie: referentem organizacyjnym „p. Hieronim Tukalski-Nielubowicz” |
+| 29.12 18:18 | Kurjer Warszawski 147/1888 (be2508ad-f5ad-4c6b-befa-6b86d4375e14), skan 6 | Hotel Brühlowski: „J. Tukalski-Nielubowicz obywatel z Pińska” |
+| 29.12 18:20 | Informator handlowo-przemysłowy 1889/90 (33d70377-42ec-46e0-ae8b-1d7184ff2003), skan 373 | „Tukalski-Nielubowicz I. B., maj. Nienkowicze pow. Piński gub. Mińska” (inicjał odojcowski) |
+
+Nieotwarte (tylko wycinki): Dziennik Poznański 1885–1886, Monitor Polski 85/1931 i 233/1937, Gazeta Poleska 13/1936 i 30/1936, Kłosy 579/1876, Kuryer Litewski (Benedykt, Adam), Gazeta Sądowa 9/1933 (Helena).

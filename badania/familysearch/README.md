@@ -33,6 +33,11 @@ Kolekcja: **Беларусь, Минск Метрические Книги, 1700
 | 29.12 21:41 | wszystkie kolekcje: Antoni Tukalski-Nielubowicz | Antoni Nielubowicz, Pensylwania (Find a Grave, Ellis Island) – odrzucone |
 | 29.12 21:42 | indeks: Нелюбович, ojciec Адам | 3206 (luźne); zgony Юлиян Нелюбович 1882 (6VS2-742L) i Александр Нелюбович 1884, 87 l. (6VS2-3CSN) – bez rodziców w indeksie |
 | 29.12 21:42–21:43 | obraz 444, film 007766648 (Szereszów, zgony 1882) | akt 69/1882: Julian Nielubowicz, mieszczanin, 53 l., zm. 10 VIII 1882 w Szereszowie – **odrzucony** (inna rodzina) |
+| 29.12 21:48 | indeks: Адам Нелюбович, zgon 1835–1841 | 13 – obce (Немерович, Нестерович…); nic |
+| 29.12 21:49 | indeks: nazwisko łacińskie Nielubowicz | 9 – szum transliteracji (Бернох, Берниш…); indeks tylko cyrylicą |
+| 29.12 21:49 | indeks: Нелюбович, daty 1800–1860 | filtr nie działa; najstarsze nasze trafienie – ślub Władysława 1864 |
+| 29.12 21:50–21:51 | katalog: „Пинск костел”, miejsce „Pinsk”; film 007766806 | 0 / 0 / przeglądarka filmu bez opisu ksiąg |
+| 29.12 21:52 | wiki FS „Belarus, Minsk Church Books – Inventory” (pobieracz) | strona weryfikacji botów (Imperva) – **przerwane**, nie obchodzone |
 
 Uwaga: godziny w wierszach z porcji 29–30 (20:55–21:37) były szacowane i są przesunięte – część z nich wypada po rzeczywistym czasie pracy; kolejność wierszy jest prawdziwa. Od porcji 31 godziny podawane z zegara systemowego (ok.).
 

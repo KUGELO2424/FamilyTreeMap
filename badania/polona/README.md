@@ -106,3 +106,12 @@ Wyszukiwanie w metadanych: `https://polona.pl/objects?searchCategory=objectSets&
 | 29.12 19:25 | Słowo 72/1911 (5f0e2c73-…), skan 5, „Lista zmarłych” | „W Pińsku Tukalski-Nielubowicz Stanisław, obywatel ziemski, l. 45” (lista według miejscowości – klepsydra z Pińska) |
 
 Wniosek: płatnego nekrologu z datą i miejscem pogrzebu nie znaleziono (OCR może gubić klepsydry w ozdobnym kroju). Pińsk jako miejsce pogrzebu jest teraz poparty prasą. Niesprawdzone: Słowo 74–78, Kurjer Polski 69–75, Ziemia Lubelska.
+
+### Kazimierz 1905 i Antoni 1925 (29.12.2026 19:29–19:45)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 29.12 19:29 | treść: „"Tukalskiego-Nielubowicza"” (UUID-y) | Kraj 24/1905 7688d658-0691-496d-872a-d5753c68c59f; Obwieszczenia Publiczne 12/1925 2152e8e8-e26f-466f-9aee-4462b8156e90, 104/1925 e43fa6dd-70c5-4089-9d59-85c70dbe1735, 20/1926 a4cbe7cb-…, 78/1927 a9a41e29-cd20-47a1-bc1b-731f1107a09c; Gazeta Sądowa 7/1925 51a85f36-a94d-40c5-bc67-68ab08e21d0a, 52/1925 d599e7bb-e6c7-4516-a215-12724876ee31, 39/1927 3f11bdb5-2916-4d7b-a54b-31cf47d0495e, 31/1930 8a7803e2-c0e2-4bcb-8201-4a089443b4a8 |
+| 29.12 19:33 | Kraj 24/1905, skan 24 („Zaślubiny i zaręczyny”) | **14.06.1905 n. st., kaplica Maltańska w Petersburgu: ślub Kazimierza T.-N., właściciela dóbr Niańkiewicze w Pińskiem, z Edytą Ratyńską, córką Bohdanostwa Ratyńskich z dóbr Sińcze w pow. ihumeńskim** |
+| 29.12 19:36 | Obwieszczenia Publiczne 12/1925, skan 6 | trafienie jest, ale warstwa OCR pusta i skan się nie wczytał (serwer obrazów, bez 403/429) – tekst z wycinka: „2239,80 dzies., nabyty przez Aleksandrę Korol od Antoniego Tukalskiego-Nielubowicza” |
+| 29.12 19:41 | Gazeta Sądowa 7/1925, skan 16 (s. 112) | Wydział Hipoteczny SO w Pińsku (31.01.1925), termin 26.09.1925: „21/979. Majątek ziemski **Planta-Murowana w gm. Pohost-Zahorodzkie**, pow. Pińskim, ok. 2239,90 dzies., nabyty przez Aleksandrę Korol od Antoniego Tukalskiego-Nielubowicza” |

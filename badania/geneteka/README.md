@@ -56,3 +56,4 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 13:23 | występowanie | cała baza | Szlezyngier + Kowalska | mazowieckie Z 3, M 5; świętokrzyskie U 2, Z 1 | `wyniki/SE-szlezyngier-kowalska-wystepowanie.json` |
 | 29.12 13:25 | B | świętokrzyskie, wszystkie | Szlezyngier + Kowalska | 2: Zygmunt Izydor 1893 Rytwiany (Staszów), Antoni 1905 Suchowola (Osiek) | `wyniki/B-13sk-wszystkie-szlezyngier-kowalska.json` |
 | 29.12 13:27 | B | świętokrzyskie, wszystkie | Szlezengier 1885–1912 | 18 wierszy, brak Karola Romana | `wyniki/B-13sk-wszystkie-szlezengier-1885-1912.json` |
+| 29.12 13:39–13:46 | GenBaza (Chrome właściciela) | Lekowo 1925 MZ | robots.txt (przekierowanie), regulamin, rocznik, strony 11 i 13 | akt 22/1925 odczytany | `badania/skany/1925-lekowo-M-22-szlezyngier-budzynska.md` |

@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Tursko Wielkie, gmina Osiek",
+  "url": "https://nominatim.openstreetmap.org/search?q=Tursko+Wielkie%2C+gmina+Osiek&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-29T12:47:41.069Z",
+  "wyniki": [
+    {
+      "place_id": 179496684,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6523055,
+      "lat": "50.4684695",
+      "lon": "21.3916104",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.32316133360556143,
+      "addresstype": "village",
+      "name": "Tursko Wielkie",
+      "display_name": "Tursko Wielkie, gmina Osiek, powiat staszowski, województwo świętokrzyskie, Polska",
+      "address": {
+        "village": "Tursko Wielkie",
+        "municipality": "gmina Osiek",
+        "county": "powiat staszowski",
+        "state": "województwo świętokrzyskie",
+        "ISO3166-2-lvl4": "PL-26",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "50.4541860",
+        "50.4770230",
+        "21.3639717",
+        "21.4054777"
+      ]
+    }
+  ]
+}

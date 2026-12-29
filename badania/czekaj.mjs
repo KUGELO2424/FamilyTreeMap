@@ -3,12 +3,13 @@
 // Czeka, aż od poprzedniego zapytania do tego serwisu minie wymagana przerwa, i zapisuje nowy czas.
 // Użycie: node badania/czekaj.mjs geneteka   (120 s, robots.txt Crawl-delay)
 //         node badania/czekaj.mjs metryki    (60 s)
+//         node badania/czekaj.mjs genbaza    (60 s; GenBazę przegląda tylko właściciel, zob. zasady.md)
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const PRZERWA = { geneteka: 120, metryki: 60, nominatim: 2 };
+const PRZERWA = { geneteka: 120, metryki: 60, genbaza: 60, nominatim: 2 };
 const serwis = process.argv[2];
 if (!PRZERWA[serwis]) {
   console.error(`Podaj serwis: ${Object.keys(PRZERWA).join(", ")}`);

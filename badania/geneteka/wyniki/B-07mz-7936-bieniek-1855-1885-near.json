@@ -1,0 +1,10 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=07mz&rid=7936&search_lastname=Bieniek&search_name=&search_lastname2=&search_name2=&from_date=1855&to_date=1885&near=1",
+  "pobrano": "2026-12-29T13:04:20+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "B", "w": "07mz", "rid": 7936, "parafia": "Wierzbica", "search_lastname": "Bieniek", "from_date": 1855, "to_date": 1885, "near": 1 },
+  "status": "brak trafnych wyników",
+  "liczba_wynikow": 12,
+  "uwaga": "12 wierszy z Iłży, Skaryszewa i Jastrzębia, żaden z Wierzbicy (także pod innymi nazwiskami), więc urodzenia Wierzbicy z tych lat najpewniej nie są zindeksowane. Katarzyna Bieniek ur. 1875 w Iłży (córka Walentego i Rozalii Senderowskiej) to nie nasza Katarzyna (ur. ok. 1871 w Polanach, córka Dominika). Wierszy nie zapisano."
+}

@@ -13,7 +13,7 @@ insert into miejsce (id, nazwa, rodzaj, gmina, powiat, wojewodztwo, parafia, uwa
 update osoba set imie = 'Jan', pewnosc = 'prawdopodobne',
   zg_data = '1938-04-08', zg_rok = 1938, zg_miejsce = 'wierzbica',
   uwagi = 'Syn Grzegorza i Maryanny z d. Wojtala. Ślub ze Stanisławą Klimer 23.02.1919 (akt 21/1919), mieszkał w Szczepanówce. '
-       || 'Zmarł 08.04.1938 w parafii Wierzbica (akt 16/1938). Daty i miejsca urodzenia nie znamy: w Wierzbicy i okolicy brak go w urodzeniach 1880–1906.'
+       || 'Zmarł 08.04.1938 w parafii Wierzbica (akt 16/1938). Daty i miejsca urodzenia nie znamy: urodzenia Wierzbicy z lat 1841–1906 nie są zindeksowane w Genetece.'
 where id = 'jan-cielniak';
 
 update osoba set ur_miejsce = 'szczepanowka', pewnosc = 'prawdopodobne',
@@ -80,7 +80,7 @@ insert into malzenstwo (a, b, data, rok, miejsce, kolejnosc_b, pewnosc, uwagi) v
   ('feliks-klimer', 'katarzyna-bieniek', '1895-10-08', 1895, 'wierzbica', 1, 'pewne',
    'Akt 44/1895, Wierzbica, 26.09/08.10.1895 (kalendarz juliański/gregoriański). Dla Feliksa drugie małżeństwo (był wdowcem).'),
   ('grzegorz-cielniak', 'maryanna-wojtala', null, null, null, null, 'prawdopodobne',
-   'Wiemy z aktów syna. Ślubu nie ma w indeksie Wierzbicy i okolicy 1860–1894.'),
+   'Wiemy z aktów syna. Ślubu nie ma w indeksie Wierzbicy i okolicy 1878–1894 (wcześniejsze lata 1841–1877 niezindeksowane).'),
   ('roman-klimer', 'karolina-siwierska', null, null, null, null, 'pewne', 'Rodzice Feliksa (akt 44/1895).'),
   ('dominik-bieniek', 'magdalena-bieniek', null, null, null, null, 'pewne', 'Rodzice Katarzyny (akt 44/1895).');
 
@@ -183,13 +183,13 @@ where osoba = 'nn-duralski';
 
 insert into pytanie (osoba, tresc, jak_sprawdzic, priorytet) values
   ('jan-cielniak', 'Kiedy i gdzie urodził się Jan Cielniak?',
-   'Skan aktu zgonu 16/1938 (FamilySearch 939V-YJS7-M7) poda wiek i może miejsce urodzenia. W Wierzbicy i okolicy brak go w urodzeniach 1880–1906: sprawdzić warianty nazwiska i dalsze parafie.', 1),
+   'Skan aktu zgonu 16/1938 (FamilySearch 939V-YJS7-M7) poda wiek i może miejsce urodzenia. Urodzenia Wierzbicy 1841–1906 nie są zindeksowane w Genetece: przejrzeć skany ksiąg (metryki, AP Radom 0170d) za lata ok. 1888–1898.', 1),
   ('grzegorz-cielniak', 'Czy Grzegorz, ojciec Jana, to ten sam Grzegorz Cielniak, który miał dzieci z Eleonorą Mierzwą i zmarł w 1939 r. (syn Urbana i Józefy Drożdż)?',
    'Skan aktu zgonu 120/1939 (wiek, żona), akt ślubu Grzegorza z Eleonorą Mierzwą, akt zgonu Maryanny z d. Wojtala.', 1),
   ('maryanna-wojtala', 'Skąd pochodziła Maryanna z d. Wojtala i kiedy zmarła?',
-   'W indeksie ślubów Wierzbicy i okolicy brak jej ślubu z Grzegorzem (1860–1903); w parafii Iłża jest rodzina Wojtal. Zgony Wierzbica 1895–1918.', 2),
+   'W indeksie ślubów Wierzbicy i okolicy (1878–1903) brak jej ślubu z Grzegorzem; w parafii Iłża jest rodzina Wojtal. Zgony Wierzbicy 1841–1914 niezindeksowane: skany.', 2),
   ('magdalena-bieniek', 'Jakie nazwisko rodowe miała Magdalena, matka Katarzyny Bieniek?',
-   'Akty urodzenia rodzeństwa Katarzyny (Bieniek, Polany, ok. 1860–1880) lub akt zgonu Dominika Bieńka.', 2),
+   'Skany urodzeń Wierzbicy ok. 1860–1880 (niezindeksowane): rodzeństwo Katarzyny z Polan; jej własny akt ok. 1870–1872.', 2),
   ('karolina-siwierska', 'Czy Karolina Klimer z d. Siwirska, która w 1893 r. wyszła za Konstantego Jabłońskiego, to matka Feliksa?',
    'Skan aktu 41/1893 Kowala-Stępocina (metryki, zespół 0143d): wiek, miejsce urodzenia, wzmianka o pierwszym mężu Romanie.', 2),
   ('feliks-klimer', 'Kiedy zmarł Feliks Klimer? Kim była jego pierwsza żona?',

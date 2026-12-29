@@ -16,6 +16,14 @@ Zasady: `badania/zasady.md`. Tylko pojedyncze wyszukiwania w przeglądarce, **co
 |---|---|---|---|---|
 | Wierzbica | 07mz | 7936 | 3793 | 7935 |
 
+**Co jest zindeksowane** (strona „Opracowane zasoby”, dymki przy nazwie parafii, 29.12.2026):
+
+| Parafia | U | M | Z |
+|---|---|---|---|
+| Wierzbica | 1810–14, 1816–40, 1907–26 | 1810–14, 1816–40, 1878–1903, 1914–44 | 1810–14, 1816–40, 1915–48 |
+
+Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przeglądać skany (metryki, AP Radom, kod 0170d).
+
 ## Dziennik wyszukiwań
 
 | Czas | Rodzaj | Parafia | Zapytanie | Wynik | Plik |
@@ -29,3 +37,5 @@ Zasady: `badania/zasady.md`. Tylko pojedyncze wyszukiwania w przeglądarce, **co
 | 29.12 12:46 | S | Wierzbica | Cielniak 1860–1894, near | 0 wyników | `wyniki/S-07mz-3793-cielniak-1860-1894-near.json` |
 | 29.12 12:48 | S | Wierzbica | Wojtala 1860–1903, near | 17 wierszy, wszystkie Iłża, nic trafnego | `wyniki/S-07mz-3793-wojtala-1860-1903-near.json` |
 | 29.12 12:50 | B | Wierzbica | Cielniak 1880–1906, near | 0 wyników | `wyniki/B-07mz-7936-cielniak-1880-1906-near.json` |
+| 29.12 13:02 | D | Wierzbica | Klimer 1860–1948, near | 6 wierszy: zgon Feliksa 20.12.1935 Szczepanówka (akt 80/1935), dzieci Maryanny Klimer i Balany | `wyniki/D-07mz-7935-klimer-1860-1948-near.json` |
+| 29.12 13:04 | B | Wierzbica | Bieniek 1855–1885, near | 12 wierszy spoza Wierzbicy; urodzenia Wierzbicy z tych lat chyba niezindeksowane | `wyniki/B-07mz-7936-bieniek-1855-1885-near.json` |

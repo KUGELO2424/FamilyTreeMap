@@ -8,7 +8,7 @@ Plik dla kolejnej rozmowy z Claude: co zrobione, co dalej, jakie są tropy. Plan
 
 - Repozytorium git (gałąź `main`); Faza 0 to `ad19def`, Faza 1 to `42d534d`; faza 2 jeszcze niezacommitowana.
 - Postgres 17 w Dockerze: kontener `drzewo-db`, port `127.0.0.1:5434`, hasło w `.env` (poza Gitem).
-- Baza: 32 osoby (8 żyjących), 15 małżeństw, 12 dokumentów, 58 dowodów, 16 otwartych zagadek, 8 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: ok. 1861 (Feliks Klimer).
+- Baza: 32 osoby (8 żyjących), 15 małżeństw, 13 dokumentów, 61 dowodów, 16 otwartych zagadek, 8 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: ok. 1861 (Feliks Klimer).
 
 ## Faza 1: co ustaliliśmy
 
@@ -38,15 +38,18 @@ Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każd
 - **Ojciec Stanisławy (ur. 1925) to Jan Cielniak**, syn Grzegorza i Maryanny z d. Wojtala. Ślub ze Stanisławą Klimer 23.02.1919 w Wierzbicy (akt 21), mieszkali w Szczepanówce. Jan zmarł 08.04.1938 (akt 16/1938). Dzieci: Zygmunt (1920), Krystyna (1922), Stanisława Zofia (1925, akt 105, ur. w Szczepanówce).
 - **Rodzice Stanisławy z d. Klimer: Feliks Klimer i Katarzyna Bieniek**, ślub w Wierzbicy 26.09/08.10.1895, akt 44, skan odczytany i przetłumaczony. Feliks: wdowiec, 34 lata, syn zmarłego Romana i Karoliny z Siwierskich. Katarzyna: 24 lata (?), z Polan, córka zmarłego Dominika i Magdaleny z L… (nieczytelne).
 - **Hipotezy:** Karolina Klimer z d. Siwirska, wdowa, w 1893 r. wyszła za Konstantego Jabłońskiego (Kowala-Stępocina); Maryanna Klimer (ślub 1902) to córka Feliksa z pierwszego małżeństwa z Ludwiką Jarząbek; Grzegorz Cielniak (zm. 1939, syn Urbana) to ojciec Jana, ożeniony ponownie z Eleonorą Mierzwą.
-- **Bez wyników:** urodzenia Cielniak 1880–1906 i śluby Cielniak 1860–1894 (Wierzbica + 15 km), ślub Wojtala (tylko Iłża), drugi ślub z Duralskim 1920–1944.
+- **Luki w indeksie Wierzbicy:** urodzenia 1841–1906, śluby 1841–1877 i 1904–1913, zgony 1841–1914 nie są w Genetece (tabela w `badania/geneteka/README.md`). Dlatego nie ma urodzeń Jana, Feliksa i Katarzyny: trzeba przeglądać skany.
+- **Bez wyników w zindeksowanych latach:** śluby Cielniak 1878–1894, ślub Wojtala (tylko Iłża), drugi ślub z Duralskim 1920–1944, zgon Katarzyny Klimer 1915–1948.
+- **Feliks Klimer zmarł 20.12.1935 w Szczepanówce** (akt 80/1935; w indeksie rodzice Roman i Karolina, zgodnie ze skanem z 1895).
 - **Z drzewo.txt (aktualizacja):** Maria Tukalska-Nielubowicz z d. Milewska, córka Stefana Milewskiego i Jadwigi z d. Firniss; oboje zmarli w Radomiu.
 
 ### Następne wyszukiwania
 
 1. Skan aktu zgonu Jana Cielniaka 16/1938 (FamilySearch, wymaga logowania właściciela): wiek, miejsce urodzenia.
-2. Geneteka Wierzbica: zgony Klimer 1895–1948 (Feliks, Katarzyna), urodzenia Klimer i Bieniek 1855–1900 (rodzeństwo, nazwisko Magdaleny).
-3. Linia Szlezyngier (Gródek, Brzeźnica, Radom ewang.): `rid` brać z zakładek parafii.
-4. Milewski / Firniss w Radomiu (zgony, śluby; parafia ewangelicka).
+2. Skany Wierzbicy na metryki (co 60 s, zaczynając od skorowidza na końcu rocznika): urodzenie Feliksa ok. 1860–1862, Katarzyny ok. 1870–1872 w Polanach (nazwisko Magdaleny), Jana Cielniaka ok. 1888–1898. Te lata nie są w Genetece.
+3. Geneteka: śluby Jarząbek 1878–1903 (pierwsze małżeństwo Feliksa).
+4. Linia Szlezyngier (Gródek, Brzeźnica, Radom ewang.): `rid` brać z zakładek parafii.
+5. Milewski / Firniss w Radomiu (zgony, śluby; parafia ewangelicka).
 
 ## Jak pracować z bazą
 

@@ -1,0 +1,17 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=07mz&rid=7935&search_lastname=Klimer&search_name=&search_lastname2=&search_name2=&from_date=1860&to_date=1948&near=1",
+  "pobrano": "2026-12-29T13:02:20+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "D", "w": "07mz", "rid": 7935, "parafia": "Wierzbica", "search_lastname": "Klimer", "from_date": 1860, "to_date": 1948, "near": 1 },
+  "status": "wyniki",
+  "liczba_wynikow": 6,
+  "uwaga": "Brak zgonu Katarzyny z d. Bieniek i pierwszej żony Feliksa (Ludwiki z d. Jarząbek) pod nazwiskiem Klimer. Pominięto wiersz z Iłży 1879 (Marianna Klimer, wdowa, 90 lat, Wójtowski Młyn): bez widocznego związku.",
+  "wiersze": [
+    { "rok": 1935, "akt": "80", "imie": "Feliks", "nazwisko": "Klimer", "ojciec": "Roman", "matka": "Karolina", "nazwisko_matki": null, "parafia": "Wierzbica", "miejscowosc": "Szczepanówka", "data_zgonu": "20.12.1935", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJS7-QF" },
+    { "rok": 1915, "akt": "70", "imie": "Wacław", "nazwisko": "Balana", "ojciec": "Wincenty", "matka": "Maryanna", "nazwisko_matki": "Klimer", "parafia": "Wierzbica", "miejscowosc": "Wierzbica", "data_zgonu": "30.07.1915", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJSQ-XN" },
+    { "rok": 1916, "akt": "39", "imie": "Zofja", "nazwisko": "Balana", "ojciec": "Wincenty", "matka": "Maryanna", "nazwisko_matki": "Klimer", "parafia": "Wierzbica", "miejscowosc": "Wierzbica", "data_zgonu": "19.02.1916", "ksiegi": "Archiwum Państwowe w Radomiu", "skan": "https://metryki.genealodzy.pl/ar4-zs0170d-sy1916-kt3" },
+    { "rok": 1917, "akt": "77", "imie": "Wacław", "nazwisko": "Balana", "ojciec": "Wincenty", "matka": "Maryanna", "nazwisko_matki": "Klimer", "parafia": "Wierzbica", "miejscowosc": "Wierzbica", "data_zgonu": "18.09.1917", "ksiegi": "Archiwum Państwowe w Radomiu", "skan": "https://metryki.genealodzy.pl/ar4-zs0170d-sy1917-kt3" },
+    { "rok": 1919, "akt": "42", "imie": "Kazimiera", "nazwisko": "Balana", "ojciec": "Wincenty", "matka": "Maryanna", "nazwisko_matki": "Klimer", "parafia": "Wierzbica", "miejscowosc": "Wierzbica", "data_zgonu": "08.02.1919", "ksiegi": "Archiwum Parafialne", "skan": "https://familysearch.org/ark:/61903/3:1:939V-YJSQ-WQ" }
+  ]
+}

@@ -18,6 +18,7 @@ from (values
   ('oblas', 51.45349, 20.91479, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3426219', 'gmina Przytyk'),
   ('mutwica', 51.84482, 25.99777, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: node/337504473', null),
   ('pinsk', 52.11139, 26.10253, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/1749248', null),
+  ('nienkowicze', 51.87607, 26.07845, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: node/337504176', null),
   ('klice', 52.96051, 20.51227, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/16411046', 'gmina Regimin'),
   ('rytwiany', 50.52887, 21.20582, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6522405', 'gmina Rytwiany'),
   ('tursko-wielkie', 50.46847, 21.39161, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/6523055', 'gmina Osiek')

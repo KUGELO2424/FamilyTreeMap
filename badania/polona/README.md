@@ -36,3 +36,24 @@ dir.icm.edu.pl pokazał 16:59 stronę „Sprawdzamy, czy nie jesteś botem!” (
 | 29.12 17:10–17:12 | t. III (12e99825-a88a-4a3a-b9b8-1a1a9f47462c) „kowicze”, „Jenkowicze”, „Jeńkowicze” | 0 trafień dla obu wariantów |
 | 29.12 17:13–17:14 | t. VII (a5731601-ff6c-4757-8d68-22313c59d649) „Niańkowicze”, „Niankowicze” | 0 (możliwy błąd OCR) |
 | 29.12 17:15–17:16 | t. VI „Moroczno”, „Moroczna” | s. 681–682: Moroczna, wś, pow. piński, 50 w. od Pińska, cerkiew parafialna, własność Skirmunta |
+
+## Wyszukiwanie pełnotekstowe (29.12.2026)
+
+Przeszukaj → „Przeszukaj treść”, czyli `https://polona.pl/objects?searchCategory=text&fulltextQuery=SŁOWO&searchTab=fulltext` (stary adres `searchCategory=fullText&searchLike=` zwraca 0). Strony otwierane pojedynczo, co najmniej 60 s (`node badania/czekaj.mjs polona`).
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 29.12 17:25 | „Nienkowicze” | 38 trafień (obejrzana strona 1, 24 pozycje); najważniejsze niżej |
+| 29.12 17:28–17:33 | Nad Świsłoczą: kalendarz miński 1914 (f2a6669f-c208-41f0-a262-d48acb2e63e3), skany 90 i 123 | s. 72: „K. Tukalski-Nielubowicz p. Pińsk, m. Nieńkowicze”; **s. 105, właściciele ziemscy pow. pińskiego: Tukalska-Nielubowicz Anna – Wiesznia – gm. Witczewicze – 2185 dz.; Tukalski-Nielubowicz Kazimierz – Nieńkowicze – gm. Moroczno – 2120 dz.** |
+| 29.12 17:34 | „"Tukalski-Nielubowicz"” | 67 trafień (wszystkie na jednej stronie, size=96) |
+| 29.12 17:35 | Kurjer Warszawski 270/1909 (ea603603-4a56-4368-b827-71ca39566023), skan 9 | **nekrolog: Jan Tukalski-Nielubowicz, obywatel ziemski gub. mińskiej, zm. 17 (30) IX 1909 w Warszawie, 82 lata, pochowany w grobach rodzinnych** |
+| 29.12 17:36 | Kuryer Poznański 168/1884 (388d75e1-4030-422b-bd0b-8700637e1b30), skan 3 | Towarzystwo Naukowe Polaków Politechników w Dreźnie: Stanisław T.-N. sekretarzem; „kol. Nielubowicz” – odczyt o wpływie światła i ciepła na rośliny |
+| 29.12 17:37 | Monitor Polski 84/1927 (298d07fc-10e5-4e95-8251-19174170d2c4) | warstwa OCR się nie wczytała; wycinek z wyników: „Tukalski-Nielubowicz Heronim Jan i Anna Tukalska-Nielubowiczowa” |
+| 29.12 17:38 | Warszawianka 113/1927 (0b3b1763-b3e3-40a0-ba89-939b0140a645), skan 12 | **licytacje Wileńskiego Banku Ziemskiego (okręg sądowy piński, 10 i 30 VI 1927): „Tukalski-Nielubowicz Heronim Jan i Anna Tukalska-Nielubowiczowa – Mutwica”, „Tukalski-Nielubowicz Władysław – Wiesznia”** |
+
+Pozostałe trafienia, znane tylko z wycinków w wynikach wyszukiwania (stron nie otwierałem):
+
+- Nienkowicze: Słownik geograficzny t. VII s. 105 (wś i folw., gm. Moroczna, 193 mk., cerkiew paraf.); Dziennik Urzędowy Min. Reform Rolnych 1 II 1927 s. 33 (200 ha z majątku Nieńkowicze); Obwieszczenia Publiczne 28 IX 1927 s. 20; Gazeta Sądowa Warszawska 1925, 1927, 1930 (hipoteka „Nieńkowicze lit.”); Biuletyn Ogólny 143/1937 s. 72, Wyzwolenie 6–13 VI 1937 s. 11 (spaliła się wieś, ok. 200 budynków), Gazeta Poleska 6 VI 1937 s. 4 (pomoc pogorzelcom); „Polesie i turysta” 1936 s. 53.
+- Tukalski-Nielubowicz: Informator handlowo-przemysłowy 1889/90 s. 372 („I. B., maj. Nienkowicze pow. Piński”); Kuryer Litewski 1817–1823 (Adam, podsędek ziemski piński, exdywizor) i 1829 (regent Aloizy); Kurjer Warszawski 147/1888 („obywatel z Pińska” – lista przyjezdnych); Czas 130/1896 (przyjezdny z gub. kaliskiej); Dziennik Urzędowy Zarządu Cywilnego Ziem Wschodnich 20/1919 s. 4 (referent); Monitor Polski 85/1931 s. 27 („Heronim i Anna”); Kurjer Wileński 246/1937 s. 4 (brązowy medal); Księga zarodowa bydła czerwonego t. 3 (ok. 1938) s. 132 („Tukalski-Nielubowicz, Mutwica”); Nowy Czas 139/1942 s. 2 (Hieronim lustruje 12 delegatur); Bibliografia Zawartości Czasopism 1971–1974 (artykuły Hieronima, m.in. „Przemiany” 1974 nr 3); Estreicher, Volumina legum, Bartoszewicz, Zdanowicz (Mateusz, sekretarz sejmu 1784); Niesiecki-Bobrowicz t. 9 s. 154 (Melchior T. N. – kontrakt małżeński z Rodziewiczówną); Kamolowa, „Pamiętniki i relacje w zbiorach rękopiśmiennych BN” (1998 s. 460, 2015 s. 510 – rękopisy Hieronima w BN!).
+
+Do obejrzenia następnym razem: strona 2 wyników „Nienkowicze”, zapytania „Nielubowicz” i „Mutwica”, Kamolowa 2015 s. 510 (jakie rękopisy Hieronima ma BN), Niesiecki t. 9 s. 154.

@@ -17,10 +17,17 @@ Kolekcja: **Беларусь, Минск Метрические Книги, 1700
 | 29.12 21:21–21:27 | obraz 475, film 007766650 (Pińsk, chrzty 1865) | akt 32/1865 Stanisława Benedykta – odczytany |
 | 29.12 21:28–21:31 | obraz 24, film 007766805 (Pińsk, zgony 1907) | akt 110/1907 Władysława – odczytany |
 | 29.12 21:32–21:37 | rekord 6VSL-DWCY → obraz 459, film 007766645 (Prużana, śluby 1896) | akt 12/1896 Stanisława Benedykta i Anny Korsak – odczytany (bez świadków) |
+| 29.12 ok. 20:55–21:04 | obraz 644, film 007766801 (Pińsk, chrzty 1891) | akt 19/1891 Ireny – odczytany: ur. w Plancie-Murowanej, chrzestni Iwan Benedyktowicz (Jan Antoni) i Leokadia |
+| 29.12 ok. 21:05–21:07 | indeks: Александр Тукальский; ojciec „Тукальский” (93 trafienia); Александр Нелюбович; Антон Тукальский | brak urodzeń Aleksandra i Antoniego; nowe rekordy tylko już znane |
+| 29.12 ok. 21:08 | indeks: Корсак, ojciec Иван, ur. 1865–1885 | **6VSL-64M1: Janina Korsak, córka Iwana, ślub 5 VI 1897** (Prużana) |
+| 29.12 ok. 21:09–21:12 | obraz 465 i ponownie 459, film 007766645 (Prużana, śluby 1897 i 1896) | akt 10/1897 Janiny – odczytany; poprawka matki Anny: Cecylia z Andrzejkowiczów (?) |
+| 29.12 ok. 21:12 | indeks: Корсак, matka Цецилия | luźne dopasowania, nic nowego |
+| 29.12 ok. 21:13–21:16 | indeks: Юрковский z ojcem Карл; Мальвина Юрковская; rekord 6VSL-RPSJ → obraz 816, film 007766806 | zgon Malwiny Konstantinowny Jurkowskiej 1913 – inna osoba, odrzucony |
 
-Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `../skany/1864-1907-familysearch-wladyslaw-stanislaw.md`.
+Uwaga: godziny w wierszach z porcji 29–30 (20:55–21:37) były szacowane i są przesunięte – część z nich wypada po rzeczywistym czasie pracy; kolejność wierszy jest prawdziwa. Od porcji 31 godziny podawane z zegara systemowego (ok.).
+
+Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `../skany/1864-1907-familysearch-wladyslaw-stanislaw.md`, `../skany/1890-1897-familysearch-irena-korsakowie.md`.
 
 ## Do obejrzenia później (skany jeszcze nieczytane)
 
 - Zgon Leokadii 1911 (wpis miński): `3:1:3Q9M-CSM4-89GB-Y`
-- Urodzenie Ireny 1890 (Aleksander T.-N. i Helena): `3:1:3Q9M-CSM4-8S9S-Y`

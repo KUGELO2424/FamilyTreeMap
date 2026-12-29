@@ -173,3 +173,5 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 23:49 | B | mazowieckie, wszystkie | Klimer + Siwierska | 3: Jan 1853 Iłża (Seredzice Bliższe), Antonina 1856 Iłża, Katarzyna 1864 Odechów (Kowalków) | — |
 | 29.12 23:51 | B | mazowieckie, wszystkie | Klimer Roman 1818–1835 | brak danych | — |
 | 29.12 23:53 | B | mazowieckie, wszystkie | Siwierski + Dębska | 1, nie nasi | — |
+| 29.12 23:55 | S | mazowieckie, wszystkie | Bieniek Dominik + Magdalena 1845–1875 | brak danych | — |
+| 29.12 23:58 | skan | metryki, Wierzbica 1861 U (0170d), skorowidz SkU-01/SkU-02 | Klimer | brak Klimera w skorowidzu (142 akty z 1861) – Feliks urodził się raczej w innym roku lub innej parafii; w skanach Wierzbicy brak lat 1866–1871 | — |

@@ -28,6 +28,11 @@ Kolekcja: **Беларусь, Минск Метрические Книги, 1700
 | 29.12 21:31 | indeks: matka Млодзяновская (bez nazwiska osoby) | odrzucone – serwis wymaga nazwiska |
 | 29.12 21:32 | indeks: Антоний Нелюбович | 100 – żadne o Tukalskich |
 | 29.12 21:36 | indeks: Тукальский, ojciec Владислав, matka Мальвина | 131 – z dzieci Władysława i Malwiny tylko Stanisław; nic nowego |
+| 29.12 21:40 | indeks: Тукальский, ojciec Венедикт, matka Павлина | 130 – z dzieci Benedykta tylko Jan i Władysław; 6VSL-GR4L „Венедикт”, córka Мария 13 l. zm. 26 III 1911 = Stanisław-Benedykt i Sylwia Maria (znane) |
+| 29.12 21:41 | indeks: Антон Тукальский, ojciec Венедикт | 1 – nie nasz (Цырулик) |
+| 29.12 21:41 | wszystkie kolekcje: Antoni Tukalski-Nielubowicz | Antoni Nielubowicz, Pensylwania (Find a Grave, Ellis Island) – odrzucone |
+| 29.12 21:42 | indeks: Нелюбович, ojciec Адам | 3206 (luźne); zgony Юлиян Нелюбович 1882 (6VS2-742L) i Александр Нелюбович 1884, 87 l. (6VS2-3CSN) – bez rodziców w indeksie |
+| 29.12 21:42–21:43 | obraz 444, film 007766648 (Szereszów, zgony 1882) | akt 69/1882: Julian Nielubowicz, mieszczanin, 53 l., zm. 10 VIII 1882 w Szereszowie – **odrzucony** (inna rodzina) |
 
 Uwaga: godziny w wierszach z porcji 29–30 (20:55–21:37) były szacowane i są przesunięte – część z nich wypada po rzeczywistym czasie pracy; kolejność wierszy jest prawdziwa. Od porcji 31 godziny podawane z zegara systemowego (ok.).
 

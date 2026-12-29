@@ -153,3 +153,13 @@ Wniosek: płatnego nekrologu z datą i miejscem pogrzebu nie znaleziono (OCR mo�
 | 29.12 21:36 | j.w., wyszukiwanie w obiekcie b1057e8a-13f9-4b0c-9287-82824dc14a6b | s. 247 (skan 251) i indeks s. 395 |
 | 29.12 21:37–21:38 | j.w., skany 251–252, OCR | Horodyszcze pod Pińskiem 1899: **„ziemianin Antoni Nielubowicz”** z Józefą Kurzeniecką ratował dawny kościół benedyktynów (pismo do cara); bez przypisu do źródła tej wzmianki |
 
+### Antoni a synowie Benedykta (29.12.2026 21:43–21:46)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 29.12 21:43 | treść: „"Antoni Nielubowicz"” | 4 – Kościoły i klasztory t. 3 (znane); **Dziennik Warszawski 23, 90 i 180/1874**: Antoni Nielubowicz nabywcą części nieruchomości (spadkobiercy Wiszniewskich) na licytacji 8 (20) II 1874 – Królestwo, raczej inna rodzina |
+| 29.12 21:44 | Dziennik Warszawski 180/1874 (5d151579-a510-498c-bdb0-8364170af91b), skan 3–4 | kopia BJ: warstwa OCR pusta, skan się nie wczytał (bez 403/429) – nieodczytane |
+| 29.12 21:45 | treść: „"Planty-Murowanej"” | 4 – tylko lata 30. (osadnicy, muzeum w Pińsku 1935) |
+
+Poza Poloną: radzima.net (folwark Planta Murowana) – właściciel z poł. XIX w. tylko dla kont płatnych; nie korzystano.
+

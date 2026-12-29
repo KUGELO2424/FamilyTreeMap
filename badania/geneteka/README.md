@@ -66,3 +66,4 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 14:13–14:24 | GenBaza (Chrome właściciela) | Staszów 1890–1892 (AP_Sandomierz-24) | rocznik, skorowidze ślubów | 1892 (55 par, skany 106–107) i 1891 (61 par, skany 145–146): **brak Szlezyngiera**; 1890: skorowidz ślubów nie znaleziony (skany 137–139 to zgony) | — |
 | 29.12 14:25–14:31 | GenBaza (Chrome właściciela) | Osiek 1891–1892 | rocznik, skorowidze ślubów | 1892 (36 par, skan 041) i 1891 (30 par, skan 047): **brak Szlezyngiera** | — |
 | 29.12 14:32 | GenBaza (Chrome właściciela) | Niekrasów, spis lat | — | karta w Chrome przestała odpowiadać (3 próby), przerwane; Niekrasów 1888–1892 niesprawdzony | — |
+| 29.12 14:37 | GenBaza (Chrome właściciela) | Niekrasów, spis lat | — | Chrome nie odpowiada (także na example.com), problem po stronie przeglądarki; przerwane | — |

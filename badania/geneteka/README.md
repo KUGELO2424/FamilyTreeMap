@@ -122,3 +122,11 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 20:44 | B | Białoruś, wszystkie | Tukalski 1820–1930 | 157 (pierwsza strona: Tukalscy z Zelwy, Słonimia, Różany) – nie nasi | — |
 | 29.12 20:46 | B | Pińsk (rid 12041) | Tukalski 1800–1930 | tylko Sylwia 1898 | — |
 | 29.12 20:48 | S | Pińsk (rid 12041) | Tukalski | ten sam wiersz urodzeń; Pińsk ma w Genetece tylko urodzenia | — |
+| 29.12 22:03–22:08 | S | mazowieckie, wszystkie | Józef Kucharski + Marianna 1925–1945 (3 strony) | 124; pary: Kozienice 17/1929, Stromiec 36/1929, Sanniki 5/1929 – żadna z Radomia | `wyniki/S-07mz-kucharski-sikora-1920-1945-kandydaci.md` |
+| 29.12 22:09 | S | mazowieckie, wszystkie | Stanisław Sikora + Stanisława 1920–1945 (rpp1=100) | strona pusta (zły offset) – zapytanie stracone | — |
+| 29.12 22:11 | S | mazowieckie, wszystkie | Stanisław Sikora + Stanisława 1920–1945 | 31, brak pary | jw. |
+| 29.12 22:13 | se | podsumowanie | Firniss | opolskie U6 Z1; śląskie U11 Z12 M6; mazowieckie 0 | jw. |
+| 29.12 22:15 | A (=U) | śląskie, wszystkie | Firniss | 11 urodzeń: Królewska Huta 1900–1907, Katowice, Gliwice, Zabrze | jw. |
+| 29.12 22:17 | S | śląskie, wszystkie | Firniss | 6: m.in. Johann Firniss × Olga Murrmann 1901, Martha × Max Mück 1903 (Królewska Huta) | jw. |
+| 29.12 22:19 | se | podsumowanie | Milewski + Firniss | 0 | — |
+| 29.12 22:21 | D | śląskie, wszystkie | Firniss | 12, Jadwigi brak | jw. |

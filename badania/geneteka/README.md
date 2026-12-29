@@ -112,3 +112,13 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 18:27–18:39 | skany | metryki, Łuków 1911 Z (zespół 601) | skorowidz SkZ-02/03, akty 85–92, 117–140 | **brak aktu Stanisława** (szczegóły: `../skany/1911-lukow-Z-brak-tukalski.md`) | — |
 | 29.12 19:57 | D | Warszawa, wszystkie | Tukalski 1905–1912 | 5; **1909 akt 575 św. Aleksander: Jan Antoni Tukalski-Nielubowicz, syn Benedykta i Pauliny O'Bryn, 82 l., żona Leokadia Mogilnicka**; **1911 akt 187 św. Aleksander: Leokadia z Mogielnickich (Jan, Julia Wereszczaka), wdowa, 71 l.**; reszta to Tukałło/Tukalewska | `wyniki/D-71wa-wszystkie-tukalski-1905-1912.json` |
 | 29.12 19:58–20:04 | skany | metryki, Warszawa św. Aleksander (zespół 9214d), Z 1909 i 1911 | pliki 574-579 i 184-189 | oba akty odczytane: `../skany/1909-warszawa-Z-575-jan-tukalski.md` | — |
+| 29.12 20:30 | se | podsumowanie | Tukalski + Mogilnicka | tylko Warszawa zgony 2 (znane akty 1909, 1911); ślubu Jana i Leokadii brak | — |
+| 29.12 20:32 | se | podsumowanie | Nielubowicz + Mogilnicka | to samo: Warszawa zgony 2 | — |
+| 29.12 20:34 | B | Warszawa, wszystkie | Tukalski 1850–1900 | 3 (Adam Wiktor 1861, Konstanty Antoni 1882, Baraniecki/Tukałło 1886) – nie nasi | — |
+| 29.12 20:36 | B | Białoruś, wszystkie | Nielubowicz 1840–1900 | 23; **1898 akt 26 Pińsk: Sylwia Maria Tukalska-Nielubowicz, ojciec Stanisław, matka Anna Korsak, szlachta**; pozostałe – inne gałęzie (Słonim, Porozów) | `wyniki/B-22br-wszystkie-nielubowicz-1840-1900.json` |
+| 29.12 20:38 | B | Białoruś, wszystkie | Nielubowicz 1901–1930 | 1 (Czesław 1914, Kamieniec Litewski, rodzice Kazimierz Jan i Wanda Troczewska) – nie nasz | — |
+| 29.12 20:40 | S | Białoruś, wszystkie | Nielubowicz 1820–1930 | 39, żaden Tukalski ani Pińsk | — |
+| 29.12 20:42 | se | podsumowanie | Mogilnicka + Wereszczaka | tylko Warszawa zgony 1 (akt Leokadii) | — |
+| 29.12 20:44 | B | Białoruś, wszystkie | Tukalski 1820–1930 | 157 (pierwsza strona: Tukalscy z Zelwy, Słonimia, Różany) – nie nasi | — |
+| 29.12 20:46 | B | Pińsk (rid 12041) | Tukalski 1800–1930 | tylko Sylwia 1898 | — |
+| 29.12 20:48 | S | Pińsk (rid 12041) | Tukalski | ten sam wiersz urodzeń; Pińsk ma w Genetece tylko urodzenia | — |

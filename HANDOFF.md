@@ -8,7 +8,7 @@ Plik dla kolejnej rozmowy z Claude: co zrobione, co dalej, jakie są tropy. Plan
 
 - Repozytorium git (gałąź `main`); Faza 0 to `ad19def`, Faza 1 to `42d534d`; faza 2 w kolejnych commitach.
 - Postgres 17 w Dockerze: kontener `drzewo-db`, port `127.0.0.1:5434`, hasło w `.env` (poza Gitem).
-- Baza: 67 osób (8 żyjących), 31 małżeństw, 66 dokumentów, 194 dowody, 32 otwarte zagadki, 21 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: 1704 (Antoni Tukalski-Nielubowicz, za artykułem Czeppe z ksiąg Pińska); z dokumentów: 1839 (Szymon Niewiadomski i Marianna Iwińska, parafia Ciechanów).
+- Baza: 71 osób (8 żyjących), 32 małżeństwa, 78 dokumentów, 228 dowodów, 31 otwartych zagadek, 21 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: 1704 (Antoni Tukalski-Nielubowicz, za artykułem Czeppe z ksiąg Pińska); z dokumentów: 1839 (Szymon Niewiadomski i Marianna Iwińska, parafia Ciechanów).
 
 ## Faza 1: co ustaliliśmy
 
@@ -67,43 +67,4 @@ Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każd
 - **Kazimierz 1905 i Antoni 1925 (29.12, 19:29–19:45, Polona)**: „Kraj” 24/1905 – **Kazimierz T.-N., właściciel Nienkowicz, ślub 14.06.1905 w kaplicy Maltańskiej w Petersburgu z Edytą Ratyńską** (córką Bohdana, dobra Sińcze, pow. ihumeński). Gazeta Sądowa 7/1925 (i Obwieszczenia 12/1925) – Antoni T.-N. sprzedał Aleksandrze Korol majątek **Planta-Murowana** (gm. Pohost Zahorodzki, ok. 2240 dzies.). Obu nie dodałem jako osób – brak drugiego szczegółu łączącego z linią Stanisława; zapisane w zagadce 48.
 - **Ojciec Kazimierza (29.12, 19:38–19:54, Polona)**: „Słowo” 151/1905 – Kazimierz był **synem „pp. Janostwa Tukalskich-Nielubowiczów”** (Jan żył w 1905; zgadza się z Janem zm. 1909 i „I. B.” na Nienkowiczach 1889/90). Nienkowicze: parcelacja 200 ha 1927, w 1939 „p. N. Nielubowiczowa”. Obwieszczenia 82/1925 (tylko wycinki): Anna T.-N. żąda regulacji majątku 1156 dzies. po Władysławie i Stanisławie-Benedykcie. Jana i Kazimierza nadal nie ma jako osób – brakuje ogniwa Jan → Benedykt.
 - **Zgon Jana w Warszawie (29.12, 19:57–20:05, Geneteka + metryki)**: akt 575/1909 św. Aleksander – **Jan Antoni T.-N., ur. w Nienkowiczach ok. 1827, syn Benedykta i Pauliny z O'Brynów** (brat Władysława), zm. 17/30 IX 1909 przy Hożej; wdowa **Leokadia z Mogilnickich** (akt 187/1911: córka Jana i Julii z Wereszczaków, ur. ok. 1840 w gub. grodzieńskiej). Dodani do drzewa: Jan, Leokadia, syn Kazimierz z Nienkowicz (matka Leokadia – niepewne) i jego żona Edyta Ratyńska. Zagadka 47 rozwiązana.
-- GenBaza: wbudowana przeglądarka dostaje 403 (Cloudflare); stopka stron prosi agentów o przerwanie. Właściciel zgodził się na pojedyncze strony w swoim Chrome (zasady w `badania/zasady.md`).
-- Inny Karol Szlezyngier (żona Jadwiga Tołoczko) miał córkę Leokadię (ślub w Radomiu 1923); związek nieznany.
-
-### Następne wyszukiwania
-
-1. Skan aktu zgonu Jana Cielniaka 16/1938 (FamilySearch, wymaga logowania właściciela): wiek, miejsce urodzenia.
-2. Skany Wierzbicy na metryki (co 60 s, zaczynając od skorowidza na końcu rocznika): urodzenie Feliksa ok. 1860–1862, Katarzyny ok. 1870–1872 w Polanach (nazwisko Magdaleny), Jana Cielniaka ok. 1888–1898. Te lata nie są w Genetece.
-3. Geneteka: śluby Jarząbek 1878–1903 (pierwsze małżeństwo Feliksa).
-4. Szlezyngier: urodzenie Karola gotowe (102/1899 Niekrasów), Cecylia ur. 1866 Oblas (Zakrzew), zgony Cecylii 1931, Franciszka (prawd.) 1933 i Karola 1945 w Radomiu; indeks Geneteki wyczerpany (29.12). Dalej skany: zgon Franciszka 110/1933 Radom NMP (wiek, miejsce urodzenia), księgi ślubów Zakrzewa ok. 1886–1892 (ślub Franciszka i Cecylii), pochodzenie Franciszka (nauczyciel), skorowidze ślubów w GenBazie (AP_Sandomierz) za zgodą właściciela; Niekrasów 1888–1892 i Staszów/Osiek 1888–1890 jeszcze niesprawdzone; Budzyńscy: skan ślubu 65/1882 Ciechanów (wiek, miejsca urodzenia), indeksy Geneteki wyczerpane (29.12); skany: Ciechanów 1839 (48, 110), 1860 (14), 1866 (58), 1871 (28), 1882 (65), Lekowo 1858–1859 (zgon Józefa st.), skan urodzenia Józefy 4/1906; akt urodzenia Zygmunta 107/1893 Staszów na metryki (wiek rodziców); ślub Franciszka i Cecylii ok. 1885–1893, zgony Szlezyngierów w mazowieckim.
-5. Milewski / Firniss w Radomiu (zgony, śluby; parafia ewangelicka).
-6. Tukalscy-Nielubowiczowie: artykuł Czeppe i pełny tekst Polony („Nienkowicze”, „Tukalski-Nielubowicz”) przejrzane 29.12 (strona 2 wyników „Nienkowicze” i trafienia „Nielubowicz”/„Mutwica” jeszcze nie). Do zrobienia przez właściciela: baza rodro.pl „Polesie” (robots.txt blokuje automaty), maszynopis Hieronima w Bibliotece Kórnickiej (rkp. 13556), księgi Pińska RK (NGAB f. 592, f. 937) na FamilySearch. Akt zgonu Jana T.-N. 1909 w Warszawie (Geneteka). Wcześniej: Geneteka wyczerpana; Indeks Represjonowanych i herbarze (Uruski, Boniecki) sprawdzone 29.12. Słownik geograficzny sprawdzony na Polonie (Mutwica = dobra Nielubowiczów). Dalej: parafia katolicka dla Mutwicy (Pińsk? Pohost Zahorodzki?) albo cerkiew w Morocznej; Niańkowicze jako Jenkowicze; ankieta IR/9394 w Archiwum IPN (wniosek właściciela); biogram Mateusza (PSB, Estreicher); księgi Pińska na FamilySearch (logowanie właściciela); akta Heroldii w NIAB/LVIA.
-
-## Jak pracować z bazą
-
-```powershell
-npm run db:up      # uruchamia kontener
-npm run db:build   # kopia do kopie/, potem odbudowa z plików + kontrole
-npm run db:psql    # konsola SQL
-```
-
-- Źródłem prawdy są pliki `db/schema.sql`, `db/NN_*.sql` i `db/kontrole.sql`. Nowe odkrycia trafiają do kolejnego pliku (`05_...sql` itd.); `01_rodzina.sql` poprawiamy tylko wtedy, gdy rodzina zmieni `drzewo.txt`. Położenie miejsc jest w `90_polozenie.sql` (generowany, wykonuje się po wszystkich porcjach).
-- Budowa idzie w jednej transakcji: jeśli kontrole nie przejdą (np. rodzic młodszy od dziecka), baza zostaje bez zmian, a skrypt wypisuje, co jest nie tak.
-- Pythona na tym komputerze nie ma: skrypty piszemy w Node (`.mjs` lub TypeScript przez `tsx`).
-
-## Ustalenia z właścicielem
-
-- Spośród dziadków i pradziadków żyją: **Halina, Lidia, Seweryn**. Ryszard i starsi nie żyją.
-- Osób żyjących nie wyszukujemy w zewnętrznych serwisach.
-- Domowe dokumenty i groby: pytanie odłożone na później.
-- Odpisy z USC: na razie nie.
-- Logowanie i CAPTCHA w serwisach robi właściciel sam.
-
-## Tropy według siły
-
-1. **Cielniak / Klimer**: rozpracowane do pokolenia Romana Klimera i Dominika Bieńka (zob. faza 2). Dalej: urodzenie Jana Cielniaka, nazwisko Magdaleny, ślub Romana i Karoliny.
-2. **Szlezyngier / Budzyńska**: Jerzy (Garbatka?), syn Karola i Józefy z d. Budzyńskiej. Rzadkie nazwisko, warianty Schlesinger/Szlezynger. Sprawdzić też parafie ewangelickie.
-3. **Tukalski-Nielubowicz**: Hieronim + Maria z d. Milewska (córka Stefana Milewskiego i Jadwigi z d. Firniss, zmarłych w Radomiu) → Seweryn ur. 1946 w Koszalinie. Prawdopodobnie przesiedleńcy z Kresów; ród szlachecki, więc warto sprawdzić herbarze.
-4. **Kucharski**: Józef + Marianna (nazwisko rodowe nieznane). Bez USC lub rozmowy z Haliną słaby trop.
-5. **Sikora**: Stanisław + Stanisława. Halina żyje i jest najlepszym źródłem.
-
+- **FamilySearch Pińsk (29.12, 20:30–21:10, Geneteka + FamilySearch po zalogowaniu właściciela + Polona)**: księgi parafii rzymskokatolickiej w Pińsku (kolekcja 4158550). **Anna, żona Stanisława, to Anna z Korsaków** (córka Iwana), nie „Skorsak”. Stanisław Benedykt ur. 28 III 1865 s. st. (indeks), ślub 30 XI 1896 s. st. (indeks), **zm. 22 II 1911 s. st. w pociągu na stacji Łuków, pochowany 2 IV 1911 w Pińsku (akt 26/1911 – zagadka 49 rozwiązana)**. Nowa córka **Sylwia Maria** (ur. 23 X 1897 Mutwica, zm. 26 III 1911 w Milanówku?, pochowana z ojcem). **Hieronim ur. 30 I 1902 s. st. (12 II n. st.) w Mutwicy – akt 179/1902; drzewo.txt mówi 10.12.1902.** Kazimierz ur. 29 VII 1878 w Nienkowiczach, syn Jana i Leokadii z Mogilnickich (akt 103/1878, chrzestny stryj Władysław). Władysław: ślub z Malwiną, córką Karola Jurkowskiego, 28 IV 1864, zm. 24 VIII 1907 (indeksy). Nowa gałąź: Aleksander T.-N. (obecny przy chrzcie Hieronima), żona Helena z Młodzianowskich (Gazeta Sądowa 9/1933), córka Irena ur. 1890 – związek z linią nieustalony. Ślubu Jana i Leokadii w Genetece brak. Odczyty: `badania/skany/1898-1911-pinsk-familysearch-tukalscy.md`, dziennik: `badania/familysearch/README.md`.

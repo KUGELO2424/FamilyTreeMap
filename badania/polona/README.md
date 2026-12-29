@@ -133,3 +133,7 @@ Wniosek: płatnego nekrologu z datą i miejscem pogrzebu nie znaleziono (OCR mo�
 | 29.12 19:52 | treść: „"Anny Tukalskiej"” | 1 – ten sam wycinek |
 | 29.12 19:53 | treść: „"Nielubowiczowej majątek"” … | 0 |
 | 29.12 19:54 | treść: „"Stanisławie-Benedykcie"” | 2 – Obwieszczenia 82/1925 i **Obwieszczenia 20/1926 s. 10** (nieotwarte) |
+| 29.12 20:49 | treść: „Wieszni Nielubowicz” (dowolne słowo) | 1164 – szum; zanotowane: Księga zarodowa bydła ok. 1938 („Nielubowicz, Mutwica”), Czermiński 1922 s. 218 (Adam Nielubowicz Tukolski, asesor sądu niższego ziemskiego pińskiego; Juljan, deputat wywodowy gub. mińskiej) |
+| 29.12 20:50 | treść: kilka fraz w cudzysłowach | 0 (Polona nie łączy kilku fraz) |
+| 29.12 20:51 | treść: „Nielubowiczowa Nielubowiczowej Nielubowiczówna” | **Gazeta Sądowa 1933 (c50123e5-dd6d-4040-992c-44ddd0d07467), s. 8**: „Helena Tukalska-Nielubowiczowa”, siostra rodzona ubezwłasnowolnionego (nieotwarte); reszta – Kistelska-Nielubowiczowa (lata 50–60, nie nasza) |
+| 29.12 21:04–21:06 | Gazeta Sądowa Warszawska 9/1933, skan 9 (s. 137), warstwa OCR | **Helena Tukalska-Nielubowicz(owa) – siostra rodzona Hipolita-Mariana Młodzianowskiego** (opieka, Sąd Okręgowy w Równem 1931, SN 28 X 1932); potwierdza „Млоддановска” z indeksu FamilySearch = Młodzianowska |

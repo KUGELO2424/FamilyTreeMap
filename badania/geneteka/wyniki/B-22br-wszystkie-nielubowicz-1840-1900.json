@@ -1,0 +1,12 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=22br&rid=B&search_lastname=Nielubowicz&search_name=&search_lastname2=&search_name2=&from_date=1840&to_date=1900",
+  "pobrano": "2026-12-29T20:36:55+01:00",
+  "tryb_pozyskania": "browser",
+  "parametry": { "bdm": "B", "teren": "Białoruś", "parafia": "wszystkie", "search_lastname": "Nielubowicz", "od": 1840, "do": 1900, "exac": false },
+  "status": "23 wiersze, 1 dotyczy rodziny",
+  "wiersze": [
+    { "rok": 1898, "akt": 26, "imie": "Sylwia Maria", "nazwisko": "Tukalska-Nielubowicz", "ojciec": "Stanisław", "matka": "Anna", "nazwisko_matki": "Korsak", "parafia": "Pińsk", "inne_nazwiska": "Nielubowicz-Tukalska", "uwagi": "szlachta", "archiwum": "Narodowe Archiwum Historyczne Białorusi w Mińsku", "skan": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-8S6C?i=788&cat=782578", "indeksujacy": "Rafał_Albiński" },
+    { "uwaga": "pozostałe 22 wiersze: Nielubowiczowie ze Słonima, Porozowa (Dzieszkowce), Łukonicy, Łunnej, Grodna, Iszczołnej (1840–1868) – inne gałęzie, bez związku z Pińskiem" }
+  ]
+}

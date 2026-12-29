@@ -99,3 +99,10 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 15:58 | B | mazowieckie, wszystkie | Szlezyngier + Stadnicka | 0 | — |
 | 29.12 16:00 | B | świętokrzyskie, wszystkie | Szlezengier + Stadnicka | 0 | — |
 | 29.12 16:02 | S | świętokrzyskie, wszystkie | Szlezengier Józef + Stadnicka | 0 | — |
+| 29.12 16:17 | B | Białoruś, wszystkie | Tukalski | 50+ (obcięte, 1731–1823): głównie Zelwa (mieszczanie, „pracowici”), Słonim, Wołkowysk; w Zelwie Mateusz Tukalski + Agata, dzieci 1797–1802 (żył po 1796, więc raczej nie nasz Mateusz); brak Nielubowiczów i okolic Pińska | — |
+| 29.12 16:19 | B | Białoruś, wszystkie | Nielubowicz | 50+ (obcięte, 1743–1839): szlachta z okolic Słonima, Różany, Dereczyna, Porozowa (Mizgiery, Dzieszkowce); żadnego Tukalskiego, nic z Pińska | — |
+| 29.12 16:21 | B | Białoruś, wszystkie | Tukalski + Jurkowska | 0 (parafia Pińsk jest w Genetece) | — |
+| 29.12 16:23 | B | Ukraina, wszystkie | Tukalski | 50+ (obcięte): wyszukiwanie niedokładne łapie „Tukało” z Niżniowa (Galicja, gr.-kat.); nic z Polesia | — |
+| 29.12 16:25 | B | Białoruś, wszystkie | Tukalski 1830–1915, dokładne | 37: tylko Zelwa, Słonim, Różana, Międzyrzecz (rodziny mieszczańskie); żadnego wpisu z Pińska, żadnego Stanisława ok. 1860–1880 z ojcem Władysławem | — |
+| 29.12 16:27 | D | Białoruś, wszystkie | Tukalski 1850–1945, dokładne | 17: tylko Słonim, Zelwa, Międzyrzecz; nic z Pińska | — |
+| 29.12 16:29 | B | Białoruś, wszystkie | Skorsak | 1 (Skorszyn, Wasiliszki 1881 – nie nasz) | — |

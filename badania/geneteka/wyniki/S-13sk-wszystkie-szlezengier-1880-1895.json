@@ -1,0 +1,14 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=13sk&rid=S&search_lastname=Szlezengier&search_name=&search_lastname2=&from_date=1880&to_date=1895&exac=",
+  "czas": "2026-12-29T14:12:45+01:00",
+  "wiersze": [
+    "1880 | 32 | Aleksander Fiutowski (Ignacy, Ludwika Szlezyngier) | Marianna Jankowska (Wojciech, Franciszka Rogala) | Wąchock | 22.09.1880",
+    "1882 | 32 | Franciszek Szlezyngier (Józef, Józefa Sarzyńska) | Józefa Maciąg (Wojciech, Anna) | Wąchock | Starachowice, 07.06.1882",
+    "1885 | 7 | Józef Wyderski (Piotr, Karolina Kociela?) | Józefa Marianna Smolińska (Stanisław, Józefa Szlęzygier) | Starachowice-Wierzbnik | Herkules, 04.02.1885",
+    "1889 | 57 | Antoni Oszuściński (Franciszek, Katarzyna Kobylska) | Helena Kaczmarska (Stanisław, Agnieszka Szlezyngier) | Opatów | Zochcin, 24.11.1889",
+    "1890 | 5 | Jan Łyżwiński (Piotr, Marianna Ferka) | Anna Wypchło / Kamińska (Konstanty, Józefa Szlezyngier) | Wąchock | 28.01.1890, wdowiec, wdowa",
+    "1890 | 31 | Franciszek Szlezyngier (Józef, Józefa Sarzyńska), wdowiec | Florentyna Wójcikowska (Barbara Wójcikowska) | Wąchock | 24.09.1890",
+    "1895 | 37 | Stanisław Żebrowski (Karol, Józefa Gołębiarska) | Waleria Kaczmarska (Stanisław, Agnieszka Szlezyngier) | Opatów | Zochcin, 20.10.1895"
+  ],
+  "wniosek": "Brak ślubu Szlezyngier + Kowalska. Franciszek z Wąchocka (syn Józefa i Józefy Sarzyńskiej) ma żony Józefę Maciąg (1882) i Florentynę Wójcikowską (1890), więc to raczej inna osoba."
+}

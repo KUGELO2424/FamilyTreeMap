@@ -1,0 +1,11 @@
+{
+  "zrodlo": "Geneteka (Polskie Towarzystwo Genealogiczne)",
+  "zapytania": [
+    { "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=13sk&rid=9&search_lastname=&search_name=Karol&from_date=1898&to_date=1901", "pobrano": "2026-12-29T13:52:15+01:00", "wynik": "0 (Geneteka prawdopodobnie nie szuka bez nazwiska)" },
+    { "url": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=13sk&rid=9&search_lastname=Nowak&search_name=&from_date=1895&to_date=1905", "pobrano": "2026-12-29T13:54:15+01:00", "wynik": "14 wierszy z lat 1895–1904: indeks obejmuje 1899–1900" }
+  ],
+  "tryb_pozyskania": "browser",
+  "parafia": "Niekrasów (rid U 9, M 8, Z 12; U 1680-1926, M 1680-1945, Z 1744-1945)",
+  "status": "test zasięgu indeksu",
+  "uwaga": "W latach 1895–1904 indeks urodzeń Niekrasowa jest skrócony: tylko imię i nazwisko dziecka, bez rodziców i linków do skanów. Wcześniejsze wyszukiwanie Szlezengier (podobne nazwiska) w całym świętokrzyskim 1885–1912 nie dało wiersza z Niekrasowa, więc Karola trzeba szukać w skanach (skorowidz 1899 i 1900)."
+}

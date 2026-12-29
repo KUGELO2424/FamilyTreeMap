@@ -84,7 +84,9 @@ where osoba = 'jerzy-szlezyngier';
 
 insert into pytanie (osoba, tresc, jak_sprawdzic, priorytet) values
   ('karol-szlezyngier', 'Akt urodzenia Karola Romana Szlezyngiera (Tursko Wielkie, ok. 1899–1900)',
-   'Księgi parafii Niekrasów za 1899–1900 (AP Kielce, Oddział w Sandomierzu): Geneteka świętokrzyskie, potem skan.', 2),
+   'Geneteka (29.12.2026): indeks urodzeń Niekrasowa (rid 9) obejmuje 1895–1904, ale jest skrócony (bez rodziców) i nie ma w nim nazwiska Szlezyngier ani podobnych; w całym świętokrzyskim 1885–1912 też nie. '
+   || 'Metryki.genealodzy.pl (zespół 0243d) nie mają skanów z 1899–1900. Zostają: GenBaza (AP_Sandomierz-24), szukajwarchiwach.gov.pl, FamilySearch (logowanie właściciela), kancelaria parafii Niekrasów. '
+   || 'Możliwe też, że chrzest był w sąsiedniej parafii (Osiek, Połaniec, Tursko) albo że wiek w akcie ślubu jest przybliżony.', 2),
   ('jozefa-szlezyngier', 'Akt urodzenia Józefy Budzyńskiej (Regimin, ok. 1906–1907) i zgon jej matki Feliksy',
    'Geneteka: parafia Lekowo, urodzenia Budzyńskich 1905–1908, zgony 1907–1925.', 2),
   ('karol-szlezyngier', 'Kiedy Karol i Józefa przenieśli się z Warszawy i Regimina w okolice Garbatki?',

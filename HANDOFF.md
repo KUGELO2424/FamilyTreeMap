@@ -58,7 +58,7 @@ Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każd
 1. Skan aktu zgonu Jana Cielniaka 16/1938 (FamilySearch, wymaga logowania właściciela): wiek, miejsce urodzenia.
 2. Skany Wierzbicy na metryki (co 60 s, zaczynając od skorowidza na końcu rocznika): urodzenie Feliksa ok. 1860–1862, Katarzyny ok. 1870–1872 w Polanach (nazwisko Magdaleny), Jana Cielniaka ok. 1888–1898. Te lata nie są w Genetece.
 3. Geneteka: śluby Jarząbek 1878–1903 (pierwsze małżeństwo Feliksa).
-4. Szlezyngier: Geneteka świętokrzyskie, parafia Niekrasów, urodzenie Karola 1899–1900; Lekowo: urodzenie Józefy 1905–1908 i zgon Feliksy; akt urodzenia Zygmunta 107/1893 Staszów na metryki (wiek rodziców); Geneteka: urodzenie Karola ok. 1894–1903 (Staszów, Osiek, pisownia Szlezengier), ślub Franciszka i Cecylii ok. 1885–1893, zgony Szlezyngierów w mazowieckim.
+4. Szlezyngier: urodzenia Karola 1899–1900 nie ma w indeksie Niekrasowa (skrócony, bez rodziców) ani na metryki (brak skanów 1826–1918); szukać skanów w GenBazie (AP_Sandomierz-24), szukajwarchiwach albo FamilySearch; Lekowo: urodzenie Józefy 1905–1908 i zgon Feliksy; akt urodzenia Zygmunta 107/1893 Staszów na metryki (wiek rodziców); Geneteka: urodzenie Karola ok. 1894–1903 (Staszów, Osiek, pisownia Szlezengier), ślub Franciszka i Cecylii ok. 1885–1893, zgony Szlezyngierów w mazowieckim.
 5. Milewski / Firniss w Radomiu (zgony, śluby; parafia ewangelicka).
 
 ## Jak pracować z bazą

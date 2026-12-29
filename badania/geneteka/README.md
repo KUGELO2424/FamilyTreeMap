@@ -57,3 +57,7 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 13:25 | B | świętokrzyskie, wszystkie | Szlezyngier + Kowalska | 2: Zygmunt Izydor 1893 Rytwiany (Staszów), Antoni 1905 Suchowola (Osiek) | `wyniki/B-13sk-wszystkie-szlezyngier-kowalska.json` |
 | 29.12 13:27 | B | świętokrzyskie, wszystkie | Szlezengier 1885–1912 | 18 wierszy, brak Karola Romana | `wyniki/B-13sk-wszystkie-szlezengier-1885-1912.json` |
 | 29.12 13:39–13:46 | GenBaza (Chrome właściciela) | Lekowo 1925 MZ | robots.txt (przekierowanie), regulamin, rocznik, strony 11 i 13 | akt 22/1925 odczytany | `badania/skany/1925-lekowo-M-22-szlezyngier-budzynska.md` |
+| 29.12 13:50 | rejestry | — | Opracowane zasoby (wszystkie tereny) | Niekrasów: U rid 9, M 8, Z 12; Tursko tylko do 1863 | — |
+| 29.12 13:52 | B | Niekrasów (rid 9) | imię Karol, bez nazwiska, 1898–1901 | 0 (bez nazwiska nie szuka) | `wyniki/B-13sk-9-niekrasow-1895-1905-test.json` |
+| 29.12 13:54 | B | Niekrasów (rid 9) | Nowak 1895–1905 (test zasięgu) | 14, lata 1895–1904: indeks skrócony, bez rodziców | `wyniki/B-13sk-9-niekrasow-1895-1905-test.json` |
+| 29.12 13:54–13:58 | metryki | Niekrasów (zespół 0243d, `id456`) | wyszukiwarka, powiat staszowski, zespół | skany tylko 1810–12, 1817–25, 1919–22; **brak 1899–1900** | — |

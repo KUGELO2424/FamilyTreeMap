@@ -1,0 +1,11 @@
+{
+  "name": "drzewo-kucharskich",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose stop",
+    "db:build": "node db/zbuduj.mjs",
+    "db:psql": "docker exec -it drzewo-db psql -U drzewo -d drzewo"
+  }
+}

@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgres:17
+    container_name: drzewo-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: drzewo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?ustaw POSTGRES_PASSWORD w pliku .env}
+      POSTGRES_DB: drzewo
+      TZ: Europe/Warsaw
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - drzewo-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U drzewo -d drzewo"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  drzewo-db:

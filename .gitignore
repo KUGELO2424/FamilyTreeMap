@@ -1,0 +1,16 @@
+# sekrety
+.env
+.env.*
+!.env.example
+
+# kopie zapasowe bazy (dane osób żyjących, poza repozytorium)
+kopie/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.log
+
+# profile przeglądarki i sesje
+.profil-przegladarki/

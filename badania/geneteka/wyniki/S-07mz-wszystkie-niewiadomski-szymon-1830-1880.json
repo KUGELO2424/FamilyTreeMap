@@ -1,0 +1,12 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=07mz&rid=S&search_lastname=Niewiadomski&search_name=Szymon&search_lastname2=&from_date=1830&to_date=1880&exac=",
+  "czas": "2026-12-29T15:11:35+01:00",
+  "wiersze": [
+    "1833 | 15 | Szymon Niewiadomski (Jacenty, Jadwiga) | Marianna Rutkowska, wdowa | Grójec | 16.10.1833",
+    "1840 | 28 | Michał Ochociński | Elżbieta Wysocka/Niewiadomska (Szymon, Franciszka), wdowa 50 l. | Trębki | Długołęka",
+    "1860 | 14 | Szymon Niewiadomski (Józef, Józefa Olszewska) | Marianna Iwińska (Jan, Franciszka) | Ciechanów | Niechodzin",
+    "1860 | 18 | Kacper Przybysz/Niewiadomski (Szymon, Magdalena) | Apolonia Konwerska | Unieck",
+    "1879 | 21 | Józef Niewiadomski (Szymon, Salomea Bielicka) | Agnieszka Sarnowicz | Cerekiew"
+  ],
+  "wniosek": "Ślub rodziców Feliksy: 1860, akt 14, Ciechanów, Niechodzin. Iwińska = Iwońska (wariant zapisu). Pozostałe wpisy to inne osoby (Grójec, Trębki, Unieck, Cerekiew)."
+}

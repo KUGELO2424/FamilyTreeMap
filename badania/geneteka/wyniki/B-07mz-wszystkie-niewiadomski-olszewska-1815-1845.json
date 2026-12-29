@@ -1,0 +1,10 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=07mz&rid=B&search_lastname=Niewiadomski&search_name=&search_lastname2=Olszewska&from_date=1815&to_date=1845&exac=",
+  "czas": "2026-12-29T15:13:36+01:00",
+  "wiersze": [
+    "1833 | 3 | Franciszek Oliszewski/Olszewski | Stanisław, Dorota Niewiadomska | Słupno | Liszyno",
+    "1839 | 48 | Szymon Józef Niewiadomski | o. Józef | m. Józefa Olszewska | Ciechanów | Ujazdówek | z sumariusza 1835-1842, ur. 24.03.1839",
+    "1845 | 37 | Marianna Olszewska | Kacper, Marianna Niewiadomska | Niegów"
+  ],
+  "wniosek": "Szymon, ojciec Feliksy: ur. 24.03.1839 w Ujazdówku, parafia Ciechanów, akt 48 (z sumariusza). Rodzice zgodni z aktem ślubu 14/1860."
+}

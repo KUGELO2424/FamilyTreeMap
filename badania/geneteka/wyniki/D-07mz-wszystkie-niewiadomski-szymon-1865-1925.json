@@ -1,0 +1,15 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=07mz&rid=D&search_lastname=Niewiadomski&search_name=Szymon&search_lastname2=&from_date=1865&to_date=1925&exac=",
+  "czas": "2026-12-29T15:21:40+01:00",
+  "wiersze": [
+    "1866 | 58 | Szymon Niewiadomski | brak rodziców i wieku | Ciechanów | Niechodzin",
+    "1868 | 18 | Szymon Niewiadomski | 23 l. | Kaski | Budy Stare",
+    "1894 | 20 | Tomasz Niewiadomski | Szymon, Marianna Kowalczyk | Gąbin",
+    "1895 | 68 | Helena Niewiadomska | Szymon, Katarzyna Kochanek | Magnuszew",
+    "1899 | 74 | Leon Niewiadomski | Szymon, Katarzyna Kochanek | Magnuszew",
+    "1899 | 243 | Józefa Szelkowska z d. Niewiadomska | Szymon, Marianna | Ciechanów | Ciechanów",
+    "1904 | 161 | Józef Niewiadomski | Szymon, Salomea Dworska | 70 l. | Cerekiew",
+    "1920 | 53 | Feliksa Budzyńska z d. Niewiadomska | Szymon, Marianna | Lekowo | Regimin (już w bazie)"
+  ],
+  "wniosek": "1866/58 Niechodzin: możliwy zgon Szymona, ojca Feliksy (wieś się zgadza, brak wieku). 1899/243: Józefa Szelkowska, córka Szymona i Marianny, Ciechanów – możliwa siostra Feliksy. Oba niepewne."
+}

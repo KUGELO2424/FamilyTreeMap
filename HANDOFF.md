@@ -8,7 +8,7 @@ Plik dla kolejnej rozmowy z Claude: co zrobione, co dalej, jakie są tropy. Plan
 
 - Repozytorium git (gałąź `main`); Faza 0 to `ad19def`, Faza 1 to `42d534d`; faza 2 w kolejnych commitach.
 - Postgres 17 w Dockerze: kontener `drzewo-db`, port `127.0.0.1:5434`, hasło w `.env` (poza Gitem).
-- Baza: 40 osób (8 żyjących), 19 małżeństw, 26 dokumentów, 105 dowodów, 21 otwartych zagadek, 13 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: 1859 (Józef Budzyński, Klice).
+- Baza: 45 osób (8 żyjących), 22 małżeństwa, 31 dokumentów, 122 dowody, 22 otwarte zagadki, 14 miejsc z położeniem, 27 parafii. Najstarszy znany rok urodzenia: 1839 (Szymon Niewiadomski i Marianna Iwińska, parafia Ciechanów).
 
 ## Faza 1: co ustaliliśmy
 
@@ -55,6 +55,7 @@ Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każd
 - **Ślub Józefa Budzyńskiego i Feliksy Niewiadomskiej: 1882, parafia Ciechanów, Niechodzin, akt 65** (indeks Geneteki). Józef: syn Józefa i Ludwiki z Pawłowskich. Feliksa: córka Szymona i Marianny z Iwońskich. Linia Budzyńskich sięga więc pokolenia ur. ok. 1810–1840.
 - **Feliksa Niewiadomska ur. 1865 w Niechodzinie, parafia Ciechanów, akt 4** (indeks Geneteki; przełom 1864/1865). Rodzice Szymon i Marianna z Iwońskich, zgodni z aktem ślubu i zgonu.
 - **Józef Budzyński ur. 1859 w Klicach, parafia Lekowo, akt 2** (indeks Geneteki), **pogrobowiec**: ojciec Józef zm. ok. 1858. Prawdopodobni starsi bracia Julian (1850) i Jan (1852) z Chotumia, parafia Sulerzyż (ci sami rodzice, niepotwierdzone).
+- **Niewiadomscy i Iwińscy (Geneteka, 29.12, 15:03–15:27)**: Szymon Niewiadomski **ur. 24.03.1839 Ujazdówek** (Ciechanów 48), syn Józefa i Józefy z Olszewskich; Marianna Iwińska **ur. 28.07.1839 Niechodzin** (Ciechanów 110), córka Jana i Franciszki (Dyfer albo Bazylak – rozbieżność indeksów). **Ślub 1860, Ciechanów 14.** Szymon zm. prawdopodobnie 1866 (akt 58, bez wieku); Marianna 2° 1871 Antoni Kaczorowski (akt 28). Bez wyniku: zgon i ślub Józefa Budzyńskiego st., Ludwika po 1858, ślub Józefa Niewiadomskiego i Józefy Olszewskiej, ślub Jana Iwińskiego, zgon Marianny, zgon Józefa Budzyńskiego (ur. 1859) po 1925. Linia Budzyńskich/Niewiadomskich wyczerpana w indeksie Geneteki; dalej tylko skany (Ciechanów, Lekowo, Sulerzyż).
 - GenBaza: wbudowana przeglądarka dostaje 403 (Cloudflare); stopka stron prosi agentów o przerwanie. Właściciel zgodził się na pojedyncze strony w swoim Chrome (zasady w `badania/zasady.md`).
 - Inny Karol Szlezyngier (żona Jadwiga Tołoczko) miał córkę Leokadię (ślub w Radomiu 1923); związek nieznany.
 
@@ -63,7 +64,7 @@ Zasada pracy: jedno wyszukiwanie w Genetece co najmniej co 2 minuty, przed każd
 1. Skan aktu zgonu Jana Cielniaka 16/1938 (FamilySearch, wymaga logowania właściciela): wiek, miejsce urodzenia.
 2. Skany Wierzbicy na metryki (co 60 s, zaczynając od skorowidza na końcu rocznika): urodzenie Feliksa ok. 1860–1862, Katarzyny ok. 1870–1872 w Polanach (nazwisko Magdaleny), Jana Cielniaka ok. 1888–1898. Te lata nie są w Genetece.
 3. Geneteka: śluby Jarząbek 1878–1903 (pierwsze małżeństwo Feliksa).
-4. Szlezyngier: urodzenie Karola gotowe (102/1899 Niekrasów); dalej ślub Franciszka i Cecylii ok. 1888–1893 i pochodzenie Franciszka (nauczyciel), skorowidze ślubów w GenBazie (AP_Sandomierz) za zgodą właściciela; Niekrasów 1888–1892 i Staszów/Osiek 1888–1890 jeszcze niesprawdzone; Budzyńscy: skan ślubu 65/1882 Ciechanów (wiek, miejsca urodzenia), zgon Józefa Budzyńskiego st. ok. 1858 i jego ślub z Ludwiką Pawłowską, ślub Szymona Niewiadomskiego i Marianny Iwońskiej ok. 1840–1864, skan urodzenia Józefy 4/1906; akt urodzenia Zygmunta 107/1893 Staszów na metryki (wiek rodziców); ślub Franciszka i Cecylii ok. 1885–1893, zgony Szlezyngierów w mazowieckim.
+4. Szlezyngier: urodzenie Karola gotowe (102/1899 Niekrasów); dalej ślub Franciszka i Cecylii ok. 1888–1893 i pochodzenie Franciszka (nauczyciel), skorowidze ślubów w GenBazie (AP_Sandomierz) za zgodą właściciela; Niekrasów 1888–1892 i Staszów/Osiek 1888–1890 jeszcze niesprawdzone; Budzyńscy: skan ślubu 65/1882 Ciechanów (wiek, miejsca urodzenia), indeksy Geneteki wyczerpane (29.12); skany: Ciechanów 1839 (48, 110), 1860 (14), 1866 (58), 1871 (28), 1882 (65), Lekowo 1858–1859 (zgon Józefa st.), skan urodzenia Józefy 4/1906; akt urodzenia Zygmunta 107/1893 Staszów na metryki (wiek rodziców); ślub Franciszka i Cecylii ok. 1885–1893, zgony Szlezyngierów w mazowieckim.
 5. Milewski / Firniss w Radomiu (zgony, śluby; parafia ewangelicka).
 
 ## Jak pracować z bazą

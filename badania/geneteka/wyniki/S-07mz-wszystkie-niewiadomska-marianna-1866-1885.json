@@ -1,0 +1,10 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=07mz&rid=S&search_lastname=Niewiadomska&search_name=Marianna&search_lastname2=&from_date=1866&to_date=1885&exac=",
+  "czas": "2026-12-29T15:23:41+01:00",
+  "liczba_wierszy": 50,
+  "uwaga": "Wynik obcięty na 50 wierszach (do 1873); trafienie jest w zakresie.",
+  "wiersze_istotne": [
+    "1871 | 28 | Antoni Kaczorowski (Wojciech, Katarzyna Kordalska) | Marianna Niewiadomska, domo Iwińska (Jan, Franciszka Bazylak) | Ciechanów | Niechodzin"
+  ],
+  "wniosek": "Powtórny ślub Marianny z Iwińskich, wdowy po Szymonie Niewiadomskim. Potwierdza zgon Szymona przed 1871 (pasuje akt 58/1866 Niechodzin). Rozbieżność: matka Marianny tu Franciszka z d. Bazylak, w akcie urodzenia 110/1839 Dyfer – do rozstrzygnięcia na skanie."
+}

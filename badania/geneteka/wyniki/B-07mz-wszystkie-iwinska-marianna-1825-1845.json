@@ -1,0 +1,11 @@
+{
+  "zapytanie": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=07mz&rid=B&search_lastname=Iwińska&search_name=Marianna&search_lastname2=&from_date=1825&to_date=1845&exac=",
+  "czas": "2026-12-29T15:17:38+01:00",
+  "liczba_wierszy": 35,
+  "wiersze_istotne": [
+    "1839 | 110 | Marianna Anna Iwińska | o. Jan | m. Franciszka Dyfer | Ciechanów | Niechodzin | z sumariusza 1835-1842, ur. 28.07.1839",
+    "1841 | 29 | Ludwika Marcjanna Iwieńska | Franciszek, Wiktoria Szmyt | Ciechanów | Niechodzin (inna rodzina Iwińskich w tej samej wsi)"
+  ],
+  "pozostale": "33 wpisy z innych parafii (Grudusk, Rokitno, Płońsk, Kuklin, Baboszewo, Przesmyki itd.), żaden z rodzicami Jan i Franciszka.",
+  "wniosek": "Marianna, matka Feliksy: ur. 28.07.1839 w Niechodzinie, akt 110. Rodzice zgodni z aktem ślubu 14/1860 (Jan, Franciszka); matka z d. Dyfer."
+}

@@ -1,0 +1,101 @@
+{
+  "zapytanie": "Bukówno, gmina Radzanów",
+  "url": "https://nominatim.openstreetmap.org/search?q=Buk%C3%B3wno%2C+gmina+Radzan%C3%B3w&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-30T09:04:40.055Z",
+  "wyniki": [
+    {
+      "place_id": 179005600,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3581402,
+      "lat": "51.5435562",
+      "lon": "20.8415840",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.3095991533582804,
+      "addresstype": "village",
+      "name": "Bukówno",
+      "display_name": "Bukówno, gmina Radzanów, powiat białobrzeski, województwo mazowieckie, 26-807, Polska",
+      "address": {
+        "village": "Bukówno",
+        "municipality": "gmina Radzanów",
+        "county": "powiat białobrzeski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "26-807",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.5303510",
+        "51.5594187",
+        "20.8278217",
+        "20.8694885"
+      ]
+    },
+    {
+      "place_id": 180234756,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 517967711,
+      "lat": "51.5445642",
+      "lon": "20.8597918",
+      "category": "landuse",
+      "type": "residential",
+      "place_rank": 24,
+      "importance": 0.08005168154421298,
+      "addresstype": "residential",
+      "name": "Bukówno",
+      "display_name": "Bukówno, gmina Radzanów, powiat białobrzeski, województwo mazowieckie, Polska",
+      "address": {
+        "residential": "Bukówno",
+        "village": "Bukówno",
+        "municipality": "gmina Radzanów",
+        "county": "powiat białobrzeski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.5434114",
+        "51.5457016",
+        "20.8486123",
+        "20.8652476"
+      ]
+    },
+    {
+      "place_id": 181066833,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 517967710,
+      "lat": "51.5497110",
+      "lon": "20.8447725",
+      "category": "landuse",
+      "type": "residential",
+      "place_rank": 24,
+      "importance": 0.08005168154421298,
+      "addresstype": "residential",
+      "name": "Bukówno",
+      "display_name": "Bukówno, Włodzimierzów, Bukówno, gmina Radzanów, powiat białobrzeski, województwo mazowieckie, Polska",
+      "address": {
+        "residential": "Bukówno",
+        "hamlet": "Włodzimierzów",
+        "village": "Bukówno",
+        "municipality": "gmina Radzanów",
+        "county": "powiat białobrzeski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.5492539",
+        "51.5504066",
+        "20.8431392",
+        "20.8463961"
+      ]
+    }
+  ]
+}

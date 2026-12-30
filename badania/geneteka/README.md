@@ -190,3 +190,5 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 09:20–10:05 | skan | Metryki, Ciepielów (2842d) M 1810b–1818b, skorowidze SkM | Klimer (pan młody) | brak we wszystkich latach 1810–1818 (porcja 48) | — |
 | 30.12 09:50 | skan | Szukajwarchiwach Bukówno 1840–1842 (j. 2925941–2925943), skorowidze ślubów | Wojtala × Gajda | brak; 1842 urodzenia: Jadwiga Wojtalówna (akt 30); 1841 ślub Wojciecha Gajdy, wdowca (porcja 49) | — |
 | 30.12 09:58 | S | mazowieckie | Wojtala + Gajda 1825–1850 | 1: **Bukówno 3/1830 Jan Wojtal (Mateusz, Marta Lipiec) × Petronela Gajda (Jan, Franciszka Baczyńska)** → skan 17, j. 2925931 odczytany (porcja 49) | — |
+| 30.12 10:01 | B | mazowieckie | Wojtal 1800–1820 | 107 (50 pierwszych): **Bukówno 5/1811 Jan, Mateusz, Marta Lipiec, Młodynie** → skany 10–11 j. 2925920 odczytane; też 1811/29 Petronela (Mikołaj, Justyna Urbańska), 1812/3 Paweł (Wawrzyniec, Agata Baczeńska) (porcja 50) | — |
+| 30.12 10:03 | B | mazowieckie | Gajda, Petronela 1800–1820 | 9: **Bukówno 12/1810 Petronela, Jan, Franciszka Baczeńska** → skan 4 j. 2925920 odczytany (porcja 50) | — |

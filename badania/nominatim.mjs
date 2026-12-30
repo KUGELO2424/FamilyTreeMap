@@ -31,6 +31,7 @@ const MIEJSCA = {
   bierwce: "Bierwce, powiat radomski",
   kowalkow: "Kowalków, mazowieckie",
   mlodynie: "Młodynie",
+  bukowno: "Bukówno, gmina Radzanów",
   tymienica: "Tymienica, mazowieckie",
   wierzchowiny: "Wierzchowiny, gmina Jedlińsk",
 };

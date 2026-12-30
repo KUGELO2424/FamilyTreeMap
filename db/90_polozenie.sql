@@ -10,6 +10,7 @@ from (values
   ('bierwce', 51.56622, 21.15932, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3380546', 'gmina Jedlińsk'),
   ('kowalkow', 51.23756, 21.39949, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3639467', 'gmina Kazanów'),
   ('mlodynie', 51.53591, 20.87977, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: relation/3581395 (Młodynie Górne)', 'gmina Radzanów'),
+  ('bukowno', 51.54356, 20.84158, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: relation/3581402', 'gmina Radzanów'),
   ('wierzchowiny', 51.57755, 21.18695, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: relation/3380551', 'gmina Jedlińsk'),
   ('tymienica', 51.26909, 21.68187, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: node/14211669500 (Tymienica, Tymienica Stara)', 'gmina Chotcza'),
   ('radom', 51.41673, 21.16074, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/1668045', null),

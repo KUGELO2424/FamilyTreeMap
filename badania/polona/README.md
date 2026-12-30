@@ -322,3 +322,9 @@ Wynik negatywny: w skorowidzu brak Chrzanowskiego (Хржановский); akt 
 | 20:59 | treść: „Droblinie” | 32. Gazeta Świąteczna 2074/1920 s. 3: „we wsi Droblinie, w parafji Leśnej”; Kraj 29–30/1901, 40/1902, Kurjer Warszawski 280/1902: „przez Białą Siedlecką w Droblinie, W-na Przesmycka”; Słowo 1904 (adres „przez Białą Siedlecką w Droblinie”); Lubelski Dziennik Wojewódzki 1930: gm. Witulin, pow. konstantynowski; Kurjer Warszawski 78/1881: zm. 19 II 1881 w Droblinie Joanna z Cieleckich Madalińska; Uruski t. 5 / Boniecki t. 7: dawni dziedzice (Hincza?) |
 
 Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak. Szukajwarchiwach: wyszukiwarka chwilowo niedostępna („Portlety jest tymczasowo niedostępny”).
+
+### Skaszewo (30.12.2026 21:16)
+
+| Czas | Zapytanie | Wynik |
+|---|---|---|
+| 21:16 | treść: „Skaszewie” | 28, żadne o Chrzanowskich; Pultusker Zeitung 25/1918: „Kozłowo Chądzyński w Skaszewie”; Kurjer Warszawski 49/1866: zm. w Skaszewie Bolesław Łukaszewicz |

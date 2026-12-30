@@ -259,3 +259,7 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 20:53 | S | mazowieckie, wszystkie | Chrzanowski Rafał 1905–1915 | 0 | — |
 | 30.12 20:59 | S | lubelskie, wszystkie | Chrzanowski oraz Tukalska 1905–1915 | 0; parafii Leśna (Podlaska) w Genetece nie ma | — |
 | 30.12 21:01 | S | lubelskie, wszystkie | Tukalska 1900–1925 | 0 | — |
+| 30.12 21:08 | U | mazowieckie, wszystkie | Chrzanowski Rafał 1875–1895 | 0 | — |
+| 30.12 21:10 | M | mazowieckie, wszystkie | Chrzanowski 1870–1925 | 2248 (za szeroko; ustalono id parafii) | — |
+| 30.12 21:12 | U | Szyszki | Chrzanowski 1850–1930 | 38, włościanie ze Skaszewa i Włusek; brak Rafała i Mieczysława | — |
+| 30.12 21:14 | M | Szyszki | Chrzanowski 1850–1935 | 13; brak ślubu 1911 | — |

@@ -201,3 +201,6 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 10:39 | geneteka | S, Kucharski + Kominek, 1900–1945, świętokrzyskie / łódzkie | ślub Józefa z Marianną Kominek | brak (porcja 53) | — |
 | 30.12 10:48 | geneteka | S, Kucharski, Radom Opieki NMP (rid 8418), 1925–1950 | zasięg indeksu | 15 wierszy, ostatni rok 1935 – śluby 1936–41 niezindeksowane (porcja 53) | — |
 | 30.12 10:53 | geneteka | U, Kominek Marianna, 1895–1922, mazowieckie (3 strony) | urodzenie Marianny | kandydatka: Radom św. Jan 1328/1916, Tomaszów, rodzice Jan i Maryanna Zamolska (porcja 53) | — |
+| 30.12 11:04 | geneteka | U, Wojtala, parafia Bukówno (rid 6175), 1800–1900 (2 strony) | rodzeństwo Jana i dzieci Jana | dzieci Mateusza i Marty Lipiec: Jan 1811, Wincenty 1814, Jakub 1816, Antoni 1817, Michał 1819, Marianna 1823; Jana i Petroneli Gajdy: Walenty 1840, Józef 1843, Grzegorz 1847 (porcja 54) | — |
+| 30.12 11:08 | geneteka | Z, Wojtala Mateusz, 1811–1870 | zgon Mateusza | tylko jego dzieci (porcja 54) | — |
+| 30.12 11:12 | geneteka | Z, Wojtala (dokładnie), 1819–1910 (3 strony) | zgony Mateusza, Marty, Jana, Petroneli | Marta Bukówno 4/1849 (skan potwierdza); pozostałych brak (porcja 54) | — |

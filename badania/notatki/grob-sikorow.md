@@ -17,7 +17,7 @@ Napisy na grobie przepisał Grzegorz (30.12.2026). Cmentarza nie podał.
    - Zmarła „wczoraj o godzinie dziesiątej” w Kapturze.
    - Zmarła: **Marianna Sikora z Kaimów, 54 l.**, urodzona w parafii Cerekiew, córka Szczepana i Zofii z Ługowskich, **wdowa po Janie Sikorze**.
    - Wiek 54 lata zgadza się z napisem „5x lat” na nagrobku.
-   - Daty się nie zgadzają. Na kamieniu jest 1.12, a według aktu zgon nastąpił pod koniec grudnia. Na kamieniu może być 31.12 albo 30.12. Trzeba to sprawdzić na miejscu.
+   - **Data:** akt spisano 31.12.1937 (ponowny odczyt: „trzydziestego pierwszego grudnia”, tak samo sąsiednie akty 767–768), zgon „wczoraj o godzinie dziesiątej”, czyli **30.12.1937**. Na kamieniu jest na pewno 1.12.1937 (potwierdził Grzegorz). Przyjmuję datę z aktu, spisanego dzień po śmierci; napis na grobie to najpewniej błąd przy wykuwaniu (np. zgubiona cyfra „3”).
 3. **Geneteka, S, Sikora Jan × Kaim Marianna, 1895–1930:** Cerekiew 37/1910. Pan młody zapisany jako **Jan Sikorski**, syn Mikołaja i Tekli Nowakowskiej. Panna młoda: **Marianna Kaim**, córka Szczepana i Zofii Ługowskiej. Rodzice panny młodej zgadzają się z aktem zgonu.
 4. **Geneteka, U, Sikora z matką Kaim, 1910–1925.** Wszystkie dzieci urodziły się w parafii Radom św. Jan, w Kapturze:
    - Kazimiera, akt 1255/1911;
@@ -37,8 +37,7 @@ Napisy na grobie przepisał Grzegorz (30.12.2026). Cmentarza nie podał.
   - Marianna z Kaimów, ur. 1885;
   - jej rodzice Szczepan Kaim i Zofia Ługowska;
   - Jan Sikora, zm. przed 1937, i jego rodzice z indeksu: Mikołaj Sikorski i Tekla Nowakowska. Pewność: niepewne.
-- Do zrobienia:
-  - przeczytać jeszcze raz datę Marianny na kamieniu;
+- Do zrobienia (data Marianny rozstrzygnięta – patrz punkt 2):
   - ustalić, na którym cmentarzu jest grób;
   - obejrzeć skan aktu urodzenia 51/1913, w tym adnotacje;
   - przejrzeć skan ślubu 37/1910 w Cerekwi, gdzie powinny być wiek i miejsce urodzenia Jana;

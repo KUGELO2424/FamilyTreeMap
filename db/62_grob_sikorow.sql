@@ -106,3 +106,22 @@ update pytanie set jak_sprawdzic = jak_sprawdzic || ' Porcja 62: grób rodzinny 
 where id = 11;
 update pytanie set jak_sprawdzic = jak_sprawdzic || ' Porcja 62: zm. 8.09.2020 (nagrobek z Sikorami: „Ryszard Józef”). Nie wiemy jeszcze, na którym cmentarzu jest grób.'
 where id = 12;
+
+-- Uzupełnienie (30.12.2026, po potwierdzeniu przez Grzegorza: na kamieniu na pewno 1.12.1937)
+-- Ponowny odczyt aktu 769/1937 w większym powiększeniu: spisany „trzydziestego pierwszego grudnia” 1937
+-- (tak samo akty 767 i 768 na tym skanie), zgon „wczoraj o godzinie dziesiątej” → 30.12.1937.
+update dokument set
+  tresc = tresc || '{"data_aktu":"1937-12-31","data_zgonu":"1937-12-30, o godzinie 10 („wczoraj o godzinie dziesiątej”)"}'::jsonb,
+  uwagi = uwagi || ' Data aktu przeczytana ponownie 30.12.2026: „trzydziestego pierwszego grudnia” (sąsiednie akty 767–768 z tego samego dnia).'
+where klucz = 'skan:radom-jan:1937:Z:769';
+
+update dokument set uwagi = 'Odczyt przekazany 30.12.2026; Grzegorz potwierdził, że na kamieniu jest 1.12.1937. Akt zgonu 769/1937 podaje 30.12.1937 – nagrobek prawdopodobnie błędny (pomyłka przy wykuwaniu albo z pamięci rodziny), za datę przyjmujemy akt.'
+where klucz = 'rodzina:grob-sikorow-kucharskich';
+
+update osoba set zg_data = '1937-12-30', zg_okolo = false,
+  uwagi = uwagi || ' Rozstrzygnięcie: akt spisany 31.12.1937, zgon „wczoraj” = 30.12.1937 o 10. Na kamieniu (potwierdzone) 1.12.1937 – przyjmujemy datę z aktu, różnicę zostawiamy w notatce.'
+where id = 'marianna-sikora-kaim';
+
+update pytanie set status = 'rozwiazane',
+  wynik = 'Kamień: 1.12.1937 (potwierdził Grzegorz). Akt 769/1937 (skan, odczyt ponowny): spisany 31.12.1937, zgon „wczoraj o godzinie dziesiątej”, czyli 30.12.1937. Przyjęto datę z aktu, bo spisano go dzień po zgonie; na nagrobku najpewniej błąd (np. pominięta cyfra „3” w 31 albo 30).'
+where id = 56;

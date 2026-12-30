@@ -108,3 +108,5 @@ table { border-collapse: collapse; width: 100%; } td, th { text-align: left; ver
 .podpowiedzi { position: absolute; z-index: 5; top: 100%; left: 0; right: 0; margin: .3rem 0 0; list-style: none; padding: .4rem; max-width: 34rem; }
 .podpowiedzi button { width: 100%; text-align: left; font: inherit; background: none; border: 0; padding: .5rem .7rem; border-radius: .6rem; cursor: pointer; color: var(--tekst); }
 .podpowiedzi button:hover, .podpowiedzi button:focus-visible { background: var(--tlo); }
+.dwie-kolumny { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
+.dwie-kolumny > * { max-width: none; }

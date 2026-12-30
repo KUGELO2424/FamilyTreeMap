@@ -363,3 +363,12 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 | 21:43 | Kalendarzyk 1818 (cdde5a3e), skan 217 | pow. piński: **podsędek Adam, komisarz Sądu Niższego Julian Nielubowicz** |
 | 21:44 | Kalendarzyk 1822 (cf344828), skan 268 | to samo: podsędek Adam, komisarz Julian |
 | 21:45 | Kalendarzyk 1825 (e250c4db), skan 280 | **podsędek Bened. Nielubowicz**, komisarz Julian |
+
+### Ks. Witold Nielubowicz-Tukalski (30.12.2026 21:48–21:52)
+
+| Godz. | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 21:47 | treść: Witold Nielubowicz-Tukalski (bez cudzysłowu) | 277 529 – słowa łączone przez LUB, bezużyteczne |
+| 21:48 | treść: „Witold Nielubowicz” (cudzysłów) | 12: Głos Wileński 12/1928, Dziennik Wileński 152 i 221/1928, Nasz Przyjaciel 1928–1936, Przegląd Wileński 1930, Informator kościoła 1936, Kurjer Wileński 104/1936 |
+| 21:49 | Nasz Przyjaciel 17/1936 (dbce6878), skan 5 | **zm. 14 IV 1936 w Wilnie, 33 l., „pochodził z Grodna, z znanej rodziny”** – wycinek |
+| 21:51 | Kurjer Wileński 104/1936 (7058dd88), skan 2 | nekrolog od szkół w Święcianach, rodziny brak |

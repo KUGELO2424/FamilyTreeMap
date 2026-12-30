@@ -265,3 +265,4 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 21:14 | M | Szyszki | Chrzanowski 1850–1935 | 13; brak ślubu 1911 | — |
 | 30.12 21:18 | U | wielkopolskie, wszystkie | Chrzanowski + (błędnie „Mieczysław” w polu drugiego nazwiska) 1860–1900 | 0 (zapytanie źle zbudowane) | — |
 | 30.12 21:20 | U | wielkopolskie, wszystkie | Chrzanowski Rafał 1860–1895 | 0 | — |
+| 30.12 21:47 | D | Warszawa, wszystkie | Nielubowicz 1912–1945 | 9 – Wacław 1920, Stefan 1923 (św. Barbara, bez rodziców), Kazimierz Jan 1929 (syn Władysława i Sabiny Jahołowskiej), Mirbach 1935, Ochota 1941 itd.; brak Aleksandra T.-N. ani nikogo z linii pińskiej | — |

@@ -202,3 +202,15 @@ Każde zapytanie po `node badania/czekaj.mjs polona` (≥ 60 s).
 | 16:48 | wyszukiwanie „Kalendarzyk polityczny 1792” | eb9b022b (1792), też roczniki 1786–1796 |
 | 16:49 | szukanie w obiekcie 1792 | brak warstwy tekstowej (hasOcrAlto=false) |
 | 16:50–16:52 | skany 250–252 (L6–L7) | woj. brzeskie lit., pow. piński 1792 – brak Tukalskich-Nielubowiczów |
+
+### Dziennik Warszawski 1826 i Orgelbrand (30.12.2026 16:54–17:04)
+
+| Godzina | Zapytanie | Wynik |
+|---|---|---|
+| 16:54 | wyszukiwanie „Dziennik Warszawski 1826” | t. III–VI, m.in. 3b427fce (nr 10 + spis t. III), db4aae2d (nr 13 + spis ogólny t. I–IV) |
+| 16:55–16:57 | 3b427fce: lista skanów, skany 115, 114, 113 | spis t. III: „rękopism Mateusza Nielubowicza (ciąg dalszy) str. 73” |
+| 16:58–17:00 | db4aae2d: lista skanów, skany 132–133 | spis autorów: „Nielubowicz Mateusz … T. II. 218, 296. i T. III. 73.” |
+| 17:01–17:04 | pobranie 2 stron (`polona-tukalscy-4.tsv`) | `polona_1826_db4aae2d_spis_ogolny.jpg`, `polona_1826_3b427fce_spis_t3.jpg` |
+| 17:04 | wyszukiwanie „Encyklopedyja powszechna Orgelbrand T. 19” | 0 wyników |
+
+Poza Poloną: Wikimedia Commons ma skany Orgelbranda 1859–1868 tylko dla t. 1–7; t. XIX nie znaleziono.

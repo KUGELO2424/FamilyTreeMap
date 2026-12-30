@@ -251,3 +251,6 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 15:33 | szukajwarchiwach | lista jednostek zespołu 58/156 (fara Radom), str. 1–2 | śluby/urodzenia 1942 | **fara online kończy się na 1941** (duplikaty ślubów 1941 jedn. 39842702, alegata 1941 39842903); 1942 brak – akt ur. Ryszarda (1942) niedostępny (<100 lat) | — |
 | 30.12 15:35 | geneteka | S, mazowieckie, Majerczak 1925–1950 (str. 1–2, 80 wierszy) | czy Marianna Majerczak wyszła za innego | brak ślubu Marianny Majerczak z kimkolwiek (Radom: Jan 1926, Mieczysław 1935 Opieki NMP; Helena 1936, 1939 jako matka) – kandydatura nie odpada | — |
 | 30.12 15:39 | szukajwarchiwach | fara Radom śluby 1935 (jedn. 26422955), skorowidz skan 174, litera K | ślub Józefa | tylko Kucharski Aleks. Stan. × Wichowska; Józefa brak | — |
+| 30.12 15:48 | D | Warszawa, wszystkie | Tukalski 1912–1945 | 5 – Tukałło, Cywińscy, Sommer, Orda; nic o Tukalskich-Nielubowiczach (Malwina, Kazimierz, Irena) | — |
+| 30.12 15:50 | D | mazowieckie, wszystkie | Nielubowicz 1907–1945 | 0 (szukano Malwiny, Kazimierza, Ireny; Sylwia zm. 1911 w Milanówku?) | — |
+| 30.12 15:52 | D | mazowieckie, wszystkie | Tukalski 1907–1945 | 2 – Karasiński (matka Tokałowska, Radom 1920), Tukałło (Pustelnik 1944); nie nasi | — |

@@ -175,3 +175,14 @@ Wniosek: płatnego nekrologu z datą i miejscem pogrzebu nie znaleziono (OCR mo�
 
 Poza Poloną: radzima.net (folwark Planta Murowana) – właściciel z poł. XIX w. tylko dla kont płatnych; nie korzystano.
 
+
+### Pobranie skanów do serwisu (30.12.2026 15:20–16:18)
+
+Na prośbę rodziny strony z wzmiankami o Tukalskich-Nielubowiczach zapisano w `public/skany/`, żeby były widoczne przy dokumentach. Skrypt `badania/pobieranie/polona.mjs`, lista `badania/pobieranie/polona-tukalscy.tsv`, dziennik `polona-tukalscy.log`.
+
+- Przed każdym obiektem skrypt sprawdza licencję (`/front-office-details`) i bierze tylko „Domena Publiczna”.
+- Jedna strona na obiekt, IIIF `full/2400,` (gdy strona węższa – `full/max`), przerwa 60 s, bez błędów 403/429.
+- Pobrano 29 stron (ok. 45 MB). **Pominięto** książkę z 2016 r. (b1057e8a) – „Zawartość chroniona – licencja otwarta”; dokument zostaje tylko z linkiem.
+- Sprawdzone wzrokowo m.in.: Konstytucje 1784 s. 35 (podpis „MATEUSZ TUKALSKI NIELUBOWICZ, Sekr. Seymowy”), Gazeta Sądowa 1885 s. 3, Goniec Krakowski 1942 nr 139 s. 3 (Hieronim w Polskim Komitecie Opiekuńczym, powiat jędrzejowski).
+
+Metryki (PTG): 2 skany aktów zgonu z Warszawy, parafia św. Aleksandra (Jan 575/1909, Leokadia 187/1911), przez link „Pobierz zdjęcie”, przerwa 60 s; lista `badania/pobieranie/metryki-tukalscy.tsv`.

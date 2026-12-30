@@ -6,6 +6,7 @@ export function zrodloSkanu(url) {
   if (!url) return null;
   if (url.includes('szukajwarchiwach')) return 'Archiwum Państwowe w Radomiu, szukajwarchiwach.gov.pl';
   if (url.includes('genealodzy')) return 'Skanoteka PTG, metryki.genealodzy.pl';
+  if (url.includes('polona.pl')) return 'Biblioteka Narodowa, polona.pl (domena publiczna)';
   return null;
 }
 

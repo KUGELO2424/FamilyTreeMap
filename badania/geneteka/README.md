@@ -240,3 +240,11 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 15:07 | geneteka | U, mazowieckie, Hernik 1860–1900 (str. 1 z 12) | skąd Hernikowie | **parafia Wsola jest w Geneteka (1861–1862, bez numerów aktów), Hernikowie licznie we Wsoli (Lesiów, Wólka Lesiowska, Wielogóra), Jedlni, Błotnicy, Zakrzewie** – zgodne z „parafia Wsola” w akcie zgonu Franciszka | — |
 | 30.12 15:09 | geneteka | U, mazowieckie, Hernik Waleria 1855–1885 | urodzenie Walerii | brak danych | — |
 | 30.12 15:11 | geneteka | U, mazowieckie, Hernik Walerya 1855–1885 | urodzenie Walerii | brak danych | — |
+| 30.12 15:13 | szukajwarchiwach | fara Radom U 1912 (jedn. 2930174), skany 97, 112, 118, 122–129 | urodzenie Marianny 7.04.1912 | akty 622–663 przejrzane: jedyna Marianna ur. 25.03/7.04.1912 to **634/1912 Maryanna Majerczak** (Glinice); 636 Adamczyk (†1997), 653 Maria Stanisława (†30.05.1995), 656 Wójciak (ur. 11.04) – odpadają (porcja 66) | — |
+| 30.12 15:16 | geneteka | U, mazowieckie, Marczak 1900–1920 | odczyt nazwiska | 5128 (rozmyte), bez Radomia na 1. str. | — |
+| 30.12 15:18 | geneteka | U, mazowieckie, Marczak Marianna 1912 | odczyt nazwiska | 73, str. 1 bez Radomia | — |
+| 30.12 15:20 | geneteka | S, mazowieckie, Kucharski × Marczak 1925–1950 | ślub Józefa | brak tej pary | — |
+| 30.12 15:23 | geneteka | U, mazowieckie, Marczak Marianna, ojciec Franciszek, 1912 | odczyt nazwiska | brak Radomia – odczyt „Marczak” błędny | — |
+| 30.12 15:25 | geneteka | U, mazowieckie, Majerczak 1895–1925 (str. 1) | odczyt nazwiska | 379 (rozmyte); Radom 59/1895 Stanisława (Jan, Gałecka) | — |
+| 30.12 15:27 | geneteka | U, mazowieckie, Majerczak, ojciec Franciszek, 1895–1925 | rodzeństwo Marianny | **Radom fara: Stanisława 633/1912 i Maryanna 634/1912 (bliźnięta, Glinice), Jadwiga 1121/1913 (Dzierzków), NN 9/1915, Wacław 821/1916 (matka „Antonina”), Stefania 419/1919 – rodzice Franciszek × Anna Wiśniewska** | — |
+| 30.12 15:29 | geneteka | S, mazowieckie, Kucharski × Majerczak 1925–1950 | ślub Józefa | brak (tylko Majer/Kucharska, Kozienice) | — |

@@ -45,3 +45,18 @@ Nagłówek na marginesie: „Radom 584, Franciszek Kucharski, ur. 1865”.
 | 1914 | M+Z / U | 7019201 / 24512986 |
 | 1916 | U / M / Z | 26420284 / 26420255 / 26420223 |
 | 1935–1939 | M / Z | 1935: 26422955 / 26426357; 1936: 26422936 / 26426344; 1937: 29880453 / 29880461; 1938: 38108152 / 38108171; 1939: 38108168 / 38108175 |
+
+## Akt urodzenia 634/1912 – Maryanna Majerczak (kandydatka na żonę Józefa; porcja 66)
+
+Jednostka 58/156/0/1/112 (id 2930174, 399 skanów), skan 124. Pismo rosyjskie. Odczyt nazwisk potwierdza indeks Geneteka.
+
+> Działo się w Radomiu 26 marca / 8 kwietnia 1912 r. o 7 rano (?). Stawił się Franciszek Majerczak, robotnik z Glinic, lat 41, w obecności Antoniego Wurkiewicza (?) i Jakuba Romańczaka (?), stolarzy z Glinic. Okazał dziecię płci żeńskiej urodzone w Glinicach 25 marca / 7 kwietnia br. o 5 po południu z jego prawowitej żony Anny z Wiśniewskich, lat 31. Na chrzcie, udzielonym przez ks. Sobierajskiego (?), nadano mu imię Marianna. Chrzestnymi byli Jakub Romańczak (?) i Marianna Wiktorkiewicz (?).
+
+Na marginesie nie ma pieczątki USC. Akt 633 dotyczy jej siostry bliźniaczki Stanisławy.
+
+**Dlaczego to kandydatka.** Data urodzenia zgadza się co do dnia z grobem Marianny Kucharskiej (7.04.1912), a Glinice leżą dziś w Radomiu. Przejrzałem akty 622–663, wpisane w dniach od 7/8 do 13 kwietnia, i to jedyna Marianna urodzona 7.04. Inne Marianny z tych dni:
+- 636 Adamczyk, zm. 1997;
+- 653 Maria Stanisława, zm. 30.05.1995;
+- 656 Wójciak, ur. 11.04.
+
+**Czego brakuje do potwierdzenia.** Nie ma pieczątki zgonu z 1995 roku ani dopisku o ślubie z Kucharskim. Ślubu Kucharski × Majerczak nie ma w Geneteka, a w skorowidzach fary 1936–1941 Józefa Kucharskiego też nie ma. Pewność: prawdopodobne.

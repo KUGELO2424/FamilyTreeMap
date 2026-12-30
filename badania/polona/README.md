@@ -346,3 +346,10 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 | 21:27 | treść: Nielubowioza Nielubowiczowi … Tukalskl Tukalskiogo Tukalskioj | 1195 (złączone z „Nielubowicz”), strona 1: Kalendarzyk Wileński 1810 i lista Tow. Myśliwskiego 1915 otwarte (niżej) |
 | 21:33 | Kalendarzyk Wileński 1810 (fcfbdfa1), skan 135 | **„Uczniowie celujący” (s. 100 nn.), szkoła pińska, klasy wyższe: Benedykt Nielubowicz; szkoła lubieszowska: Karol Iurkowski** – skan pobrany |
 | 21:40 | Lista członków Tow. Prawidłowego Myślistwa 1915 (8661c4fd), skan 11 | **nr 204 Nielubowicz–Tukalski Aleksander, Al. Ujazdowska 20** – skan pobrany |
+
+### Kolejne warianty OCR (30.12.2026 21:36–21:47)
+
+| Godz. | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 21:36 | treść: Tokalski Tukalskl Tukaiski Tnkalski Tukalsky Nielubowiez Nieiubowicz Nielnbowicz Nielubowicż | 1248 (złączone z „Nielubowicz”); strona 1 – głównie gałąź grodzieńska (Jan, Ignacy, Julian), metropolita Józef, Orgelbrand („Tnkalski Mateusz”); nic nowego o linii pińskiej |
+| 21:37 | treść: Tukalskl Tukaiski Tnkalski Tukalsklego Tukalskiéj Tukalskoj Tukalskiemu Tukalscy Tukalskim | 92 – nowe: **Nowa Gazeta 448/1909 s. 4 (8e4bc25e): Jan T.-N., lat 82, pogrzeb 4 X w Nieńkowiczach** – wycinek; **Dzień 32/1909 s. 3 (44fa6c7c): Aleksander w Hotelu Rzymskim**; Poradnik Językowy 1/1905 (odpowiedź „Tukalskiemu-Nielubowiczowi” – pewnie Antoniemu, nieotwarte); Witold Nielubowicz-Tukalski, kleryk wileński 1928 (Dziennik Wileński 51 i 251/1928) – pokrewieństwo nieznane |

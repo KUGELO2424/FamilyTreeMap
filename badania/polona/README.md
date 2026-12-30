@@ -353,3 +353,13 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 |---|---|---|
 | 21:36 | treść: Tokalski Tukalskl Tukaiski Tnkalski Tukalsky Nielubowiez Nieiubowicz Nielnbowicz Nielubowicż | 1248 (złączone z „Nielubowicz”); strona 1 – głównie gałąź grodzieńska (Jan, Ignacy, Julian), metropolita Józef, Orgelbrand („Tnkalski Mateusz”); nic nowego o linii pińskiej |
 | 21:37 | treść: Tukalskl Tukaiski Tnkalski Tukalsklego Tukalskiéj Tukalskoj Tukalskiemu Tukalscy Tukalskim | 92 – nowe: **Nowa Gazeta 448/1909 s. 4 (8e4bc25e): Jan T.-N., lat 82, pogrzeb 4 X w Nieńkowiczach** – wycinek; **Dzień 32/1909 s. 3 (44fa6c7c): Aleksander w Hotelu Rzymskim**; Poradnik Językowy 1/1905 (odpowiedź „Tukalskiemu-Nielubowiczowi” – pewnie Antoniemu, nieotwarte); Witold Nielubowicz-Tukalski, kleryk wileński 1928 (Dziennik Wileński 51 i 251/1928) – pokrewieństwo nieznane |
+
+### Kalendarzyki Wileńskie 1818–1825 (30.12.2026 21:42–21:46)
+
+| Godz. | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 21:41 | metadane: „Kalendarzyk Wileńskiego” | 0 (wyszukiwarka metadanych nie znajduje serii) |
+| 21:42 | treść: Nielubowicz, sortowanie od najstarszych | strona 1: Kalendarzyki 1809, 1810, 1818, 1819 (2 egz.), 1822, 1825; Kuryer Litewski 1815–1825 |
+| 21:43 | Kalendarzyk 1818 (cdde5a3e), skan 217 | pow. piński: **podsędek Adam, komisarz Sądu Niższego Julian Nielubowicz** |
+| 21:44 | Kalendarzyk 1822 (cf344828), skan 268 | to samo: podsędek Adam, komisarz Julian |
+| 21:45 | Kalendarzyk 1825 (e250c4db), skan 280 | **podsędek Bened. Nielubowicz**, komisarz Julian |

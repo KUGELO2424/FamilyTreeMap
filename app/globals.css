@@ -94,3 +94,17 @@ table { border-collapse: collapse; width: 100%; } td, th { text-align: left; ver
 .leaflet-container { font: inherit; }
 .leaflet-popup-content { font-size: .95rem; }
 .kropka { display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; background: var(--r); }
+
+/* Plansza „Cała rodzina” */
+.plansza { position: relative; height: min(72vh, 44rem); overflow: hidden; background: var(--karta); border: 2px solid var(--linia); border-radius: 1.2rem; cursor: grab; touch-action: none; user-select: none; }
+.plansza:active { cursor: grabbing; }
+.plansza-tresc { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.plansza-pole { position: absolute; display: flex; }
+.plansza-pole .osoba { width: 100%; height: 100%; }
+.plansza .osoba { -webkit-user-drag: none; }
+.osoba.wybrany { outline: 5px solid var(--slonce); outline-offset: 3px; }
+.kreska { position: absolute; border: 0 solid #9fb3cc; }
+.kreska.przerywana { border-style: dashed; }
+.podpowiedzi { position: absolute; z-index: 5; top: 100%; left: 0; right: 0; margin: .3rem 0 0; list-style: none; padding: .4rem; max-width: 34rem; }
+.podpowiedzi button { width: 100%; text-align: left; font: inherit; background: none; border: 0; padding: .5rem .7rem; border-radius: .6rem; cursor: pointer; color: var(--tekst); }
+.podpowiedzi button:hover, .podpowiedzi button:focus-visible { background: var(--tlo); }

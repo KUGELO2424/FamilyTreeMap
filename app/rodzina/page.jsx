@@ -1,27 +1,28 @@
-import { rodzina } from '@/lib/db';
-import { Kafelek } from '@/components/Klocki';
-import { RODY } from '@/lib/slowa';
+import { rodzina, KORZEN } from '@/lib/db';
+import { rozloz, W, H } from '@/lib/plansza';
+import Plansza from '@/components/Plansza';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Cała rodzina – drzewo rodziny' };
 
-export default async function CalaRodzina() {
+const POLA = ['id', 'imie', 'nazwisko', 'nazwisko_rodowe', 'ur_rok', 'ur_okolo', 'zg_rok', 'zg_okolo', 'zyje', 'rod', 'pewnosc'];
+
+export default async function CalaRodzina({ searchParams }) {
+  const sp = await searchParams;
   const r = await rodzina();
-  const osoby = [...r.osoby.values()].sort((a, b) => (a.ur_rok ?? 9999) - (b.ur_rok ?? 9999));
-  const grupy = [...Object.entries(RODY).map(([k, v]) => [v.nazwa, osoby.filter((o) => o.rod[0] === k)]),
-    ['Bez przypisanego rodu', osoby.filter((o) => !o.rod.length)]].filter(([, l]) => l.length);
+  const uklad = rozloz(r, KORZEN);
+  const osoby = uklad.pola.map((p) => {
+    const o = r.osoby.get(p.id);
+    return { ...Object.fromEntries(POLA.map((k) => [k, o[k]])), x: p.x, y: p.y };
+  });
+  const start = r.osoby.has(sp.kto) ? sp.kto : KORZEN;
   return (
     <>
       <h1>Cała rodzina</h1>
       <p className="podpowiedz">
-        Wszyscy, których znamy: {osoby.length} osób. Plansza do przesuwania i powiększania jest w przygotowaniu, na razie lista według rodów, od najstarszych.
+        Wszyscy, których znamy ({osoby.length} osób), na jednej planszy. Najstarsi u góry. Przeciągnij planszę, żeby ją przesunąć, albo wpisz imię, żeby kogoś znaleźć.
       </p>
-      {grupy.map(([nazwa, lista], i) => (
-        <details key={nazwa} className="karta" open={i === 0} style={{ marginTop: '1rem' }}>
-          <summary>{nazwa} ({lista.length})</summary>
-          <div className="siatka">{lista.map((o) => <Kafelek key={o.id} o={o} />)}</div>
-        </details>
-      ))}
+      <Plansza osoby={osoby} kreski={uklad.kreski} szer={uklad.szer} wys={uklad.wys} w={W} h={H} start={start} wybrany={sp.kto ?? null} />
     </>
   );
 }

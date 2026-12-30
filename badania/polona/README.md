@@ -214,3 +214,16 @@ Każde zapytanie po `node badania/czekaj.mjs polona` (≥ 60 s).
 | 17:04 | wyszukiwanie „Encyklopedyja powszechna Orgelbrand T. 19” | 0 wyników |
 
 Poza Poloną: Wikimedia Commons ma skany Orgelbranda 1859–1868 tylko dla t. 1–7; t. XIX nie znaleziono.
+
+### Kalendarzyki polityczne 1790–1793 (30.12.2026 17:34–18:10)
+
+Brak warstwy tekstowej – działy szukane skan po skanie, jeden skan na minutę (`czekaj polona`).
+
+| Rocznik | Obiekt | Przejrzane skany | Wynik |
+|---|---|---|---|
+| 1792 | eb9b022b | 180, 130, 155, 160, 110, 70, 290, 272, 274, 275, 276, 277 | idx 277: „Sekretarz Komm. Mat: Tukalski Nielubowicz.” (Komisja Skarbowa W. X. Lit., nagłówek idx 275) |
+| 1791 | a4b379cf | 263, 280, 287, 273, 245, 256, ostatni, 268 | idx 268: „Sekretarz Komm. Mat: Tukalski Nielubowicz.” |
+| 1793 | 38c0b732 | 281, 266, 278, 280 | idx 280: „Sekretarz Komm. Mat: Tukalski Nielubowicz.” |
+| 1790 | 419a5566 | 263, 257, 260, 259, 258, 252, 254 | idx 254: sekretarz Fr. Suchodolec; „Na Spławie Jurbor. Mat: Tukalski Nielubowicz.” |
+
+18:07–18:10 pobrano 4 strony (`polona-tukalscy-5.tsv`). Lista treści 3 roczników pobrana jednym skryptem (3 krótkie zapytania API po 1,5 s) – później już tylko co 60 s.

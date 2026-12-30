@@ -335,3 +335,14 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 |---|---|---|
 | 21:17 | treść: "Mieczysław Chrzanowski" | 297. Właściciel Mieczownicy (pow. koniński), radca komitetu TKZ – Gazeta Kaliska 126/1906; Żychliński R. 26 s. 151; Rolnik i Hodowca 48/1890, 18/1904; Gazeta Rolnicza 44 i 48/1901; Gloger, Budownictwo drzewne t. 1 s. 296, t. 2 s. 145. Inni imiennicy: Warszawa, Hoża 39 (lata 20.), Lwów, Kraków |
 | 21:18 | treść: „Mieczownicy” | 379 (głównie „mieczownik”). Wójt gminy Mieczownica Chrzanowski 1842 (Dz. Urz. Gub. Kaliskiej 11/1842); Janusz Chrzanowski – gorzelnia w Mieczownicy, gm. Ostrowite, pow. słupecki (Obwieszczenia Publiczne 53 A/1925) |
+
+### Warianty OCR i Aleksander (30.12.2026 21:23–21:40)
+
+| Godz. | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 21:23 | treść: kilka fraz „Aleksander Tukalski” / „Heleny Tukalskiej” itd. naraz | 0 (zbyt wiele fraz) |
+| 21:24 | treść: „"Aleksander Tukalski"” | 4 – Kurjer Codzienny 32 i 184/1888 (obywatel z Łomży – raczej nie nasz), Rocznik Kolejowy 1931/32 (kolejarz), **Słowo 61/1901 s. 5 (395660db, skan 5): Aleksander T.-N. w radzie nadzorczej spółki W. Wiryon i S-ka, Komisja Poleska Mińskiego Tow. Rolniczego** – wycinek |
+| 21:26 | treść: Nielubowioz Nielubowioza Nielubowiozowa Nielubowiozów (błędy OCR) | 22 – nowe: **Słowo 135/1900 s. 2 (d8ec387b): Kazimierz T.-N. ukończył Cesarską Szkołę Prawa w Petersburgu, wielki złoty medal** – wycinek; Gazeta Narodowa 180/1903 s. 2 („Tokalski-Nielubowicz z Rosyi” wśród przyjezdnych we Lwowie – bez imienia, nie przypisano); Kurjer Polski 42/1909 (Henryk Nielubowicz, Hoża 34 – inna gałąź?) |
+| 21:27 | treść: Nielubowioza Nielubowiczowi … Tukalskl Tukalskiogo Tukalskioj | 1195 (złączone z „Nielubowicz”), strona 1: Kalendarzyk Wileński 1810 i lista Tow. Myśliwskiego 1915 otwarte (niżej) |
+| 21:33 | Kalendarzyk Wileński 1810 (fcfbdfa1), skan 135 | **„Uczniowie celujący” (s. 100 nn.), szkoła pińska, klasy wyższe: Benedykt Nielubowicz; szkoła lubieszowska: Karol Iurkowski** – skan pobrany |
+| 21:40 | Lista członków Tow. Prawidłowego Myślistwa 1915 (8661c4fd), skan 11 | **nr 204 Nielubowicz–Tukalski Aleksander, Al. Ujazdowska 20** – skan pobrany |

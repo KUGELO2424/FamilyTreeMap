@@ -15,7 +15,7 @@ insert into osoba
   (id, imie, nazwisko, nazwisko_rodowe, plec, ur_data, ur_rok, ur_miejsce, ur_miejsce_pewne, zyje, rod, pewnosc, uwagi)
 values
   -- pokolenie 1
-  ('grzegorz-kucharski-1999', 'Grzegorz', 'Kucharski', null, 'M', '1999-11-16', 1999, 'kozienice', true, true,
+  ('grzegorz-kucharski-1999', 'Grzegorz', 'Kucharski', null, 'M', '1999-10-16', 1999, 'kozienice', true, true,
      '{kucharski,sikora,szlezyngier,tukalski}', 'rodzina', 'Autor drzewa.'),
   ('krzysztof-kucharski-1991', 'Krzysztof', 'Kucharski', null, 'M', '1991-10-21', 1991, 'radom', true, true,
      '{kucharski,sikora,szlezyngier,tukalski}', 'rodzina', 'Brat Grzegorza.'),

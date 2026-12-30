@@ -299,3 +299,13 @@ Zachowane w `public/skany` (`polona-tukalscy-10.tsv`): karta tytułowa, s. 11, s
 | 20:31 | treść: „"z Tukalskich" "z Tukalskich-Nielubowiczów" "z Nielubowiczów"” | 0 |
 
 Wniosek: nie znaleziono dalszych losów Ireny (ur. 1890). Zapisano orzeczenie SN 1927 (porcja 79).
+
+### Dzieci Kazimierza; Marta, córka Aleksandra (30.12.2026 20:34–20:44)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 20:34 | treść: „"Edyta Tukalska" "Edyty Tukalskiej" "Edyta Nielubowicz" …” | 0 |
+| 20:35 | treść: „Nielubowiczów Nielubowiczowie Nielubowiczom”, size=96 | 37. Nowe: **Kurjer Warszawski 293/1911 s. 4** – ślub Marty T.-N., córki Aleksandra i Heleny z Młodzianowskich, z Rafałem Chrzanowskim; **Rzeczpospolita 184/1922 s. 5** – ślub w Paryżu Marty z T.-N. Chrzanowskiej z Lucienem Caumeau; Dziennik Poznański 118/1919 (zniszczenie majątków Nielubowiczów w gm. moroczańskiej); Kraj 10/1901 s. 18 („dwóch Nielubowiczów (Aleks. i Stanisł.)” – nieotwarte); Kurjer Wileński 29/1929 (lista rodów) |
+| 20:36–20:41 | KW 1911 (843890b4) skan 4 i Rzeczpospolita 1922 (f460b8ac) skan 5 – OCR i wycinki IIIF (`pct:` region), 60 s odstępu | wycinki `polona_kw1911_293_s4_slub_marty.jpg`, `polona_rzeczpospolita1922_184_s5_slub_marty.jpg` |
+| 20:42 | treść: „Caumeau” | 13; **Kurjer Wileński 202/1926** – „Delegat rządu francuskiego p. Caumeau” przy Liceum Francuskim C. Szydłowskiej w Wilnie (od 1922); reszta: radny paryski Caumeau z lat 1890., Constantine 1934 |
+| 20:44 | KW 202/1926 (f0e7175f) skan 1, OCR | odczytane (bez imienia) |

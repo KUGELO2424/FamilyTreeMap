@@ -254,3 +254,5 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 15:48 | D | Warszawa, wszystkie | Tukalski 1912–1945 | 5 – Tukałło, Cywińscy, Sommer, Orda; nic o Tukalskich-Nielubowiczach (Malwina, Kazimierz, Irena) | — |
 | 30.12 15:50 | D | mazowieckie, wszystkie | Nielubowicz 1907–1945 | 0 (szukano Malwiny, Kazimierza, Ireny; Sylwia zm. 1911 w Milanówku?) | — |
 | 30.12 15:52 | D | mazowieckie, wszystkie | Tukalski 1907–1945 | 2 – Karasiński (matka Tokałowska, Radom 1920), Tukałło (Pustelnik 1944); nie nasi | — |
+| 30.12 20:41 | S | Warszawa, wszystkie | Chrzanowski Rafał 1905–1923 | 0 – ślubu z Martą T.-N. (św. Andrzej 1911) nie ma w indeksie | — |
+| 30.12 20:44 | B | mazowieckie, wszystkie | Tukalska Marta 1880–1895 | 0 | — |

@@ -48,3 +48,8 @@ Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `..
 ## Do obejrzenia później (skany jeszcze nieczytane)
 
 - (wszystkie zanotowane skany przeczytane)
+
+| 30.12 20:33 | indeks: Тукальский + ojciec Казимир | 130 luźnych trafień – dzieci Kazimierza brak (tylko znani: Kazimierz syn Jana 1878 i in.) |
+| 30.12 20:34 | indeks: Нелюбович + ojciec Казимир + matka Эдита | 3197 luźnych – nic o Kazimierzu z Nienkowicz |
+| 30.12 20:35 | indeks: Эдита Ратынская | 33 luźne – Edyty brak |
+| 30.12 20:45 | indeks: Марта Тукальская, ojciec Александр | 0 |

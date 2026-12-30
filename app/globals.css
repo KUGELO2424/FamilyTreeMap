@@ -139,3 +139,8 @@ details.wiecej[open] > summary { display: none; }
   .szukaj input { flex-basis: 10rem; }
   .plansza { height: 60vh; }
 }
+
+/* Wędrówki */
+.rod-karta { border-left: 6px solid var(--r); }
+.rod-karta h3 { display: flex; align-items: center; gap: .5rem; margin-top: 0; }
+.rok-strzalki span { display: inline-block; transform: translate(-50%, -50%); background: #fff; border: 2px solid; border-radius: 99px; padding: 0 .45rem; font: 800 .8rem/1.4 inherit; font-family: inherit; color: var(--tekst); white-space: nowrap; cursor: pointer; }

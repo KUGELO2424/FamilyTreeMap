@@ -256,3 +256,12 @@ Rocznika na 1795 w wynikach Polony brak. Strona z wynikiem w `polona-tukalscy-7.
 | 18:53–18:54 | Pamiętnik UJ 1887 (cad3caaf), skany 523, 524 | s. 511–512: pomoc Naruszewiczowi 1777; przywilej na Pohost 1779 dla Mateusza i Bogumiły z Rodziewiczów, „Kapitanów wojsk W. X. Litt.” |
 | 18:55–18:57 | Bartoszewicz T. 2 (e580675b), API treści, skany 134, 135 | s. 123–124: sekretarz wydziału skarbowego „Mateusz Tukalski Nielubowicz” – sprostowania do pamiętników Ogińskiego |
 | 18:58–19:05 | pobranie 6 stron (`polona-tukalscy-8.tsv`) | 5 pobranych; s. 124 – status 500, ponowiona raz po 60 s – znów błąd; nie ponawiano |
+
+### „Kilka uwag” – Przyjaciel Ludu 1844 (30.12.2026 19:15–19:21), pytanie 66
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 19:15 | treść: „Nielubowicz Kilka uwag Oginski Memoires” | Zdanowicz 1875 i Łukaszewicz 1860/1866 powtarzają atrybucję Nielubowiczowi; Iwaszkiewicz 1912 cytuje „Nielubowicz, Przyjaciel ludu 1844” |
+| 19:16 | treść: „"naocznego i nieodstępnego świadka"” | Przyjaciel Ludu R. 11 nr 1 (e3983d6a), nr 2 (748c4936), nr 3 (d488729d); Jankowski, Powiat oszmiański cz. 2 (1897) s. 208 |
+| 19:17–19:18 | API treści e3983d6a; próba odczytu ALTO (pusta odpowiedź) | – |
+| 19:19–19:21 | pobrane skany 6 i 7 nr 1 | s. 7: autor był prywatnym sekretarzem Ogińskiego od 1788, sekretarzem Komisji Skarbowej został „z końcem roku 1793”, więc to nie Mateusz. Skan 6 (koniec poprzedniego artykułu) usunięty |

@@ -86,3 +86,11 @@ table { border-collapse: collapse; width: 100%; } td, th { text-align: left; ver
 .pusto { text-align: center; padding: 2rem; }
 .lista { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
 @media (prefers-reduced-motion: no-preference) { main { animation: pojaw .25s ease-out; } @keyframes pojaw { from { opacity: 0; } } }
+
+/* Mapa */
+.mapa-ramka { padding: .5rem; }
+.mapa { height: min(70vh, 34rem); border-radius: .9rem; background: var(--tlo); }
+.mapa .leaflet-tile-pane { filter: grayscale(.85) brightness(1.08) contrast(.85); }
+.leaflet-container { font: inherit; }
+.leaflet-popup-content { font-size: .95rem; }
+.kropka { display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; background: var(--r); }

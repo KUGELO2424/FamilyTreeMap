@@ -1,35 +1,98 @@
 import Link from 'next/link';
-import { q } from '@/lib/db';
+import { q, tablica } from '@/lib/db';
+import { Pigulka } from '@/components/Klocki';
+import { RODY, pelneImie } from '@/lib/slowa';
+import Mapa from '@/components/Mapa';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Gdzie żyli – drzewo rodziny' };
 
-export default async function GdzieZyli() {
-  const miejsca = await q(`
-    select m.id, m.nazwa, m.rodzaj, m.gmina, m.powiat, m.kraj, m.lat, m.lon,
-           count(distinct o.id)::int as osob
-      from miejsce m
-      left join osoba o on o.ur_miejsce = m.id or o.zg_miejsce = m.id
-     group by m.id order by osob desc, m.nazwa`);
+const CO = { ur: 'urodzenie', zg: 'śmierć', slub: 'ślub' };
+
+export default async function GdzieZyli({ searchParams }) {
+  const sp = await searchParams;
+  const rod = RODY[sp.rod] ? sp.rod : null;
+
+  // Każde zdarzenie z miejscem: urodzenie, śmierć, ślub.
+  const [miejsca, zdarzenia] = await Promise.all([
+    q(`select id, nazwa, rodzaj, gmina, powiat, kraj, lat, lon from miejsce where lat is not null`),
+    q(`select o.ur_miejsce as miejsce, 'ur' as co, o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, o.ur_rok as rok from osoba o where o.ur_miejsce is not null
+       union all
+       select o.zg_miejsce, 'zg', o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, o.zg_rok from osoba o where o.zg_miejsce is not null
+       union all
+       select m.miejsce, 'slub', o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, m.rok
+         from malzenstwo m join osoba o on o.id in (m.a, m.b) where m.miejsce is not null`),
+  ]);
+
+  const punkty = miejsca.map((m) => {
+    const tu = zdarzenia.filter((z) => z.miejsce === m.id).map((z) => ({ ...z, rod: tablica(z.rod) }));
+    const liczba = {};
+    for (const z of tu) for (const r of z.rod) if (RODY[r]) liczba[r] = (liczba[r] ?? 0) + 1;
+    const rody = Object.keys(liczba).sort((a, b) => liczba[b] - liczba[a]);
+    // Jedna osoba może być w miejscu kilka razy (urodzenie i ślub) – łączymy.
+    const osoby = new Map();
+    for (const z of tu) {
+      const o = osoby.get(z.id) ?? { id: z.id, imie: pelneImie(z), co: [] };
+      o.co.push(z.rok ? `${CO[z.co]} ${z.rok}` : CO[z.co]);
+      osoby.set(z.id, o);
+    }
+    return {
+      id: m.id, nazwa: m.nazwa, lat: Number(m.lat), lon: Number(m.lon),
+      gdzie: [m.gmina && `gm. ${m.gmina}`, m.powiat && `pow. ${m.powiat}`, m.kraj && m.kraj !== 'Polska' && m.kraj].filter(Boolean).join(', '),
+      rody, kolor: rody.length ? RODY[rody[0]].nr : null,
+      osoby: [...osoby.values()],
+    };
+  });
+
+  const widoczne = punkty.filter((p) => !rod || p.rody.includes(rod)).map((p) => (rod ? { ...p, kolor: RODY[rod].nr } : p));
+  const ileRodu = (r) => punkty.filter((p) => p.rody.includes(r)).length;
+
   return (
     <>
       <h1>Gdzie żyli</h1>
-      <p className="podpowiedz">Mapa jest w przygotowaniu. Na razie lista miejsc, w których rodzina się rodziła i umierała. Kliknij nazwę, żeby zobaczyć je na mapie OpenStreetMap.</p>
-      <div className="karta tabela">
-        <table>
-          <thead><tr><th>Miejsce</th><th>Gdzie leży</th><th>Ile osób</th></tr></thead>
-          <tbody>
-            {miejsca.map((m) => (
-              <tr key={m.id}>
-                <td>{m.lat ? <a href={`https://www.openstreetmap.org/?mlat=${m.lat}&mlon=${m.lon}#map=12/${m.lat}/${m.lon}`} target="_blank" rel="noreferrer">{m.nazwa}</a> : m.nazwa}</td>
-                <td>{[m.gmina && `gm. ${m.gmina}`, m.powiat && `pow. ${m.powiat}`, m.kraj !== 'Polska' && m.kraj].filter(Boolean).join(', ')}</td>
-                <td>{m.osob || '–'}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+      <p className="podpowiedz">Każda kropka to miejsce, gdzie ktoś z rodziny się urodził, wziął ślub albo zmarł. Kliknij kropkę, żeby zobaczyć kto.</p>
+
+      <div className="filtry">
+        <p>O kim?</p>
+        <div className="rzad">
+          <Pigulka href="/mapa" wybrana={!rod} liczba={punkty.length}>Cała rodzina</Pigulka>
+          {Object.entries(RODY).map(([k, v]) => (
+            <Pigulka key={k} href={`/mapa?rod=${k}`} wybrana={rod === k} liczba={ileRodu(k)}>
+              <i className={`kropka r${v.nr}`} aria-hidden="true" />{v.nazwa}
+            </Pigulka>
+          ))}
+        </div>
       </div>
-      <p className="podpowiedz"><Link href="/">Wróć do drzewa</Link></p>
+
+      {widoczne.length === 0 ? (
+        <div className="karta pusto">Nic takiego nie mamy. <Link href="/mapa">Pokaż wszystko</Link></div>
+      ) : (
+        <>
+          <Mapa punkty={widoczne} />
+          <p className="podpowiedz">Kolor kropki to ród, który ma tam najwięcej zdarzeń. Szara kropka: miejsce bez przypisanego rodu. Większa kropka: więcej osób.</p>
+
+          <details className="karta" style={{ marginTop: '1rem' }}>
+            <summary>Te same miejsca jako lista ({widoczne.length})</summary>
+            <div className="tabela">
+              <table>
+                <thead><tr><th>Miejsce</th><th>Kto i co</th></tr></thead>
+                <tbody>
+                  {[...widoczne].sort((a, b) => b.osoby.length - a.osoby.length || a.nazwa.localeCompare(b.nazwa, 'pl')).map((p) => (
+                    <tr key={p.id}>
+                      <td><b>{p.nazwa}</b><br /><small>{p.gdzie}</small></td>
+                      <td>
+                        {p.osoby.length === 0 ? '–' : p.osoby.map((o, i) => (
+                          <span key={o.id}>{i > 0 && ', '}<Link href={`/osoba/${o.id}`}>{o.imie}</Link> ({o.co.join(', ')})</span>
+                        ))}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        </>
+      )}
     </>
   );
 }

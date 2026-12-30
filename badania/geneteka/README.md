@@ -263,3 +263,5 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 21:10 | M | mazowieckie, wszystkie | Chrzanowski 1870–1925 | 2248 (za szeroko; ustalono id parafii) | — |
 | 30.12 21:12 | U | Szyszki | Chrzanowski 1850–1930 | 38, włościanie ze Skaszewa i Włusek; brak Rafała i Mieczysława | — |
 | 30.12 21:14 | M | Szyszki | Chrzanowski 1850–1935 | 13; brak ślubu 1911 | — |
+| 30.12 21:18 | U | wielkopolskie, wszystkie | Chrzanowski + (błędnie „Mieczysław” w polu drugiego nazwiska) 1860–1900 | 0 (zapytanie źle zbudowane) | — |
+| 30.12 21:20 | U | wielkopolskie, wszystkie | Chrzanowski Rafał 1860–1895 | 0 | — |

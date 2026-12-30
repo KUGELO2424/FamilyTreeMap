@@ -328,3 +328,10 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 | Czas | Zapytanie | Wynik |
 |---|---|---|
 | 21:16 | treść: „Skaszewie” | 28, żadne o Chrzanowskich; Pultusker Zeitung 25/1918: „Kozłowo Chądzyński w Skaszewie”; Kurjer Warszawski 49/1866: zm. w Skaszewie Bolesław Łukaszewicz |
+
+### Mieczysław Chrzanowski – ojciec Rafała (30.12.2026)
+
+| Czas | Zapytanie | Wynik |
+|---|---|---|
+| 21:17 | treść: "Mieczysław Chrzanowski" | 297. Właściciel Mieczownicy (pow. koniński), radca komitetu TKZ – Gazeta Kaliska 126/1906; Żychliński R. 26 s. 151; Rolnik i Hodowca 48/1890, 18/1904; Gazeta Rolnicza 44 i 48/1901; Gloger, Budownictwo drzewne t. 1 s. 296, t. 2 s. 145. Inni imiennicy: Warszawa, Hoża 39 (lata 20.), Lwów, Kraków |
+| 21:18 | treść: „Mieczownicy” | 379 (głównie „mieczownik”). Wójt gminy Mieczownica Chrzanowski 1842 (Dz. Urz. Gub. Kaliskiej 11/1842); Janusz Chrzanowski – gorzelnia w Mieczownicy, gm. Ostrowite, pow. słupecki (Obwieszczenia Publiczne 53 A/1925) |

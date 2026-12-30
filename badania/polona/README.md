@@ -309,3 +309,8 @@ Wniosek: nie znaleziono dalszych losów Ireny (ur. 1890). Zapisano orzeczenie SN
 | 20:36–20:41 | KW 1911 (843890b4) skan 4 i Rzeczpospolita 1922 (f460b8ac) skan 5 – OCR i wycinki IIIF (`pct:` region), 60 s odstępu | wycinki `polona_kw1911_293_s4_slub_marty.jpg`, `polona_rzeczpospolita1922_184_s5_slub_marty.jpg` |
 | 20:42 | treść: „Caumeau” | 13; **Kurjer Wileński 202/1926** – „Delegat rządu francuskiego p. Caumeau” przy Liceum Francuskim C. Szydłowskiej w Wilnie (od 1922); reszta: radny paryski Caumeau z lat 1890., Constantine 1934 |
 | 20:44 | KW 202/1926 (f0e7175f) skan 1, OCR | odczytane (bez imienia) |
+
+### Metryki PTG – ślub Marty T.-N. 1911, par. św. Andrzeja w Warszawie (30.12.2026 20:46–20:53, odstęp ≥ 60 s)
+
+Zespół 0159d (AP Warszawa), jednostka UMZ-1911, katalog Małżeństwa (`metryki.genealodzy.pl/id381-sy1911-kt2`). Pobrane do brudnopisu (nie do repo) przez link „Pobierz zdjęcie”: SkM-1, SkM-4, SkM-3, akta 250-251, 240-241, 230-231, 242-243.
+Wynik negatywny: w skorowidzu brak Chrzanowskiego (Хржановский); akt 241 to jedyny ślub z 8/21 X 1911 (Szybalski). Akta 230 = 20 IX/3 X, 231 = 25 IX/8 X, 240 = 6/19 X, 242–243 = 9/22 X, 250 = 26 X/8 XI.

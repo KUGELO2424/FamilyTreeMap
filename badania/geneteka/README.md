@@ -237,3 +237,6 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 15:01 | geneteka | U, mazowieckie, Kucharski × Bocheńska 1850–1885 | urodzenie Franciszka | brak danych | — |
 | 30.12 15:03 | geneteka | S, mazowieckie, Kucharski Józef × Bocheńska 1835–1870 | ślub dziadków Józefa | brak danych | — |
 | 30.12 15:05 | geneteka | U, mazowieckie, Kucharski Franciszek 1863–1867 | urodzenie Franciszka | 39 wierszy, żaden z ojcem Józefem – parafia Wsola chyba niezindeksowana | — |
+| 30.12 15:07 | geneteka | U, mazowieckie, Hernik 1860–1900 (str. 1 z 12) | skąd Hernikowie | **parafia Wsola jest w Geneteka (1861–1862, bez numerów aktów), Hernikowie licznie we Wsoli (Lesiów, Wólka Lesiowska, Wielogóra), Jedlni, Błotnicy, Zakrzewie** – zgodne z „parafia Wsola” w akcie zgonu Franciszka | — |
+| 30.12 15:09 | geneteka | U, mazowieckie, Hernik Waleria 1855–1885 | urodzenie Walerii | brak danych | — |
+| 30.12 15:11 | geneteka | U, mazowieckie, Hernik Walerya 1855–1885 | urodzenie Walerii | brak danych | — |

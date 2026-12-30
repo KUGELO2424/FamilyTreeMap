@@ -124,3 +124,8 @@ insert into pytanie (id, osoba, tresc, jak_sprawdzic, priorytet, status) values
    'Akt zgonu 584/1936 podaje parafię urodzenia Wsola (?) i gminę Zakrzew (?) – odczyt niepewny. Sprawdzić, czy Wsola była parafią (inaczej Jedlińsk lub Zakrzew), i przejrzeć skany urodzeń 1864–1866. Ślub z Walerią: Geneteka go nie ma; przejrzeć skorowidze ślubów fary radomskiej 1893–1897 (jednostki 2930136–2930139).', 2, 'otwarte'),
   (61, 'waleria-kucharska-hernik', 'Skąd pochodziła Waleria z Herników i kiedy zmarła?',
    'Żyła w 1936. Kandydatka: Walerya Hernik, córka Ludwika i Tekli Nosowskiej (ślub z Janem Terlickim, Radom 156/1893) – niepołączona. Szukać zgonu Walerii Kucharskiej w Radomiu po 1936.', 3, 'otwarte');
+
+update pytanie set jak_sprawdzic = jak_sprawdzic || ' Geneteka (15:07): parafia Wsola istnieje w indeksie (np. 1861–1862), a nazwisko Hernik jest częste we wsiach parafii Wsola (Lesiów, Wólka Lesiowska, Wielogóra) – odczyt „Wsola” wydaje się trafny. Urodzenia Franciszka 1863–1867 w indeksie brak – sprawdzić, które lata Wsoli są zindeksowane, i ewentualnie skany (Szukajwarchiwach/Metryki).'
+where id = 60;
+update pytanie set jak_sprawdzic = jak_sprawdzic || ' Hernikowie licznie w parafii Wsola (Geneteka 1861–1862) – zapewne stamtąd. Urodzenia Walerii/Waleryi Hernik 1855–1885 w Geneteka brak.'
+where id = 61;

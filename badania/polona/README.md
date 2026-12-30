@@ -245,3 +245,14 @@ Egzemplarz 1788 ma 568 skanów (strony z pustymi odwrociami). Pobrania przez `po
 | 1796 | 90920820 | API treści, 100 | tylko teksty popularne, bez spisu urzędników |
 
 Rocznika na 1795 w wynikach Polony brak. Strona z wynikiem w `polona-tukalscy-7.tsv`.
+
+### Bartoszewicz, Naruszewicz 1824, Pamiętnik Słuchaczy UJ (30.12.2026 18:48–19:05)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 18:48 | metadane: „Bartoszewicz Historja literatury” | 7 egzemplarzy „Historji literatury polskiej” J. Bartoszewicza (T. 2: e580675b, c42edfc3, 00f1ce75) |
+| 18:49 | treść: „Nielubowicz Bartoszewicz” (dowolne ze słów) | m.in. **Naruszewicz, Historya t. 1 cz. 1 (1824) – przedmowa**; **Pamiętnik Słuchaczy UJ 1887 s. 511**; Biuletyn Polskiej Misji Historycznej 8 (2013) s. 137 – list „Nielubowicz-Tukalski an Benedikt Morykoni vom 26. Aug. 1790” (zawartość chroniona, nieotwierana); Gloger o Bartoszewiczu / Przegląd Polski 1871 – metropolita Nielubowicz-Tukalski (XVII w.) |
+| 18:50–18:52 | Naruszewicz 1824 (2afbbc69), API treści, skany 10, 11 | Mateusz „przedtém Metrykant Litewski”, zmarł przed ukończeniem pracy; syn oddał zbiory Czackiemu → Puławy |
+| 18:53–18:54 | Pamiętnik UJ 1887 (cad3caaf), skany 523, 524 | s. 511–512: pomoc Naruszewiczowi 1777; przywilej na Pohost 1779 dla Mateusza i Bogumiły z Rodziewiczów, „Kapitanów wojsk W. X. Litt.” |
+| 18:55–18:57 | Bartoszewicz T. 2 (e580675b), API treści, skany 134, 135 | s. 123–124: sekretarz wydziału skarbowego „Mateusz Tukalski Nielubowicz” – sprostowania do pamiętników Ogińskiego |
+| 18:58–19:05 | pobranie 6 stron (`polona-tukalscy-8.tsv`) | 5 pobranych; s. 124 – status 500, ponowiona raz po 60 s – znów błąd; nie ponawiano |

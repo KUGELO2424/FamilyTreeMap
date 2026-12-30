@@ -6,11 +6,14 @@
 
 Każdy fakt ma swój dokument, a każdy dokument ma stopień pewności.
 
+### [👉 Zobacz stronę: family-tree-map.vercel.app](https://family-tree-map.vercel.app)
+
 ![Najstarszy rok urodzenia](https://img.shields.io/badge/najstarszy_przodek-ok._1704-b5651d)
 ![Osoby](https://img.shields.io/badge/osoby-110-2e7d32)
 ![Dokumenty](https://img.shields.io/badge/dokumenty-132-1565c0)
 ![Skany w repo](https://img.shields.io/badge/skany_w_repo-20_akt%C3%B3w-6a1b9a)
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)
+![Vercel](https://img.shields.io/badge/Vercel-online-000000?logo=vercel)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-336791?logo=postgresql&logoColor=white)
 
 <img src="docs/wedrowki.jpg" alt="Zakładka Wędrówki: mapa przeprowadzek przodków" width="760">
@@ -112,6 +115,18 @@ npm run db:up                 # Postgres 17 na 127.0.0.1:5434
 npm run db:build              # schemat + wszystkie porcje + kontrole
 npm run dev                   # http://localhost:3010
 ```
+
+### Wersja online
+
+Strona działa na **Vercelu**, a dane czyta z darmowej bazy **Neon** (Postgres, Frankfurt). Lokalna baza w Dockerze zostaje miejscem pracy, a Neon jest jej kopią:
+
+```bash
+npm run db:build              # przebuduj lokalnie i sprawdź
+npm run db:neon               # wyślij gotową bazę do Neona (adres: NEON_DATABASE_URL w .env)
+vercel deploy --prod          # albo po prostu git push, gdy repo jest podpięte do Vercela
+```
+
+Na Vercel trafia tylko to, czego potrzebuje strona (zob. `.vercelignore`). Notatki z `badania/skany/` są dołączane, bo strona dokumentu pokazuje pełny odczyt aktu.
 
 ## Struktura repozytorium
 

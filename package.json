@@ -6,6 +6,7 @@
     "db:up": "docker compose up -d --wait",
     "db:down": "docker compose stop",
     "db:build": "node db/zbuduj.mjs",
+    "db:neon": "node db/wyslij-neon.mjs",
     "db:psql": "docker exec -it drzewo-db psql -U drzewo -d drzewo",
     "dev": "next dev -p 3010",
     "build": "next build",

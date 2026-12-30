@@ -15,3 +15,6 @@ out/
 # profile przeglądarki i sesje
 .profil-przegladarki/
 badania/.ostatnie-zapytania.json
+
+.vercel
+.env*

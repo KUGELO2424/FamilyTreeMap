@@ -1,0 +1,8 @@
+# Na Vercel trafia tylko to, czego potrzebuje strona.
+/kopie/
+/docs/
+/skany/
+.profil-przegladarki/
+.env
+.env.*
+*.log

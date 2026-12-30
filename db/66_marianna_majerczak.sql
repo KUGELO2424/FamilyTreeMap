@@ -22,3 +22,6 @@ from dokument d where d.klucz = 'skan:radom-jan:1912:U:634';
 
 update pytanie set jak_sprawdzic = jak_sprawdzic || ' Porcja 66: urodzenia fary 1912 (akty 622–663) – jedyna Marianna ur. 7.04.1912 to Maryanna Majerczak z Glinic (634/1912; ojciec Franciszek, matka Anna Wiśniewska; bliźniaczka Stanisława 633). Ślubu Kucharski × Majerczak brak w Geneteka. Do potwierdzenia: zapytać Halinę o nazwisko „Majerczak”/Glinice; akt ślubu (skorowidz fary 1942, Opieki NMP 1930–41); akt urodzenia Ryszarda 1942.'
 where id = 10;
+
+update pytanie set jak_sprawdzic = jak_sprawdzic || ' Dalej (15:30–15:40): fara św. Jana jest na Szukajwarchiwach tylko do 1941 r. – śluby 1942 i akt ur. Ryszarda (1942) niedostępne online. Skorowidz ślubów fary 1935 bez Józefa. Geneteka: Marianna Majerczak nie wychodzi za nikogo w latach 1925–1950 (nie przeczy kandydaturze). Najpewniej ślub 1942 albo w innej parafii (Opieki NMP 1936–41 bez duplikatów). Potwierdzenie możliwe od rodziny albo z akt USC (nie kontaktujemy się).'
+where id = 10;

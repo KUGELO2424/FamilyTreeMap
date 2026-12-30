@@ -265,3 +265,13 @@ Rocznika na 1795 w wynikach Polony brak. Strona z wynikiem w `polona-tukalscy-7.
 | 19:16 | treść: „"naocznego i nieodstępnego świadka"” | Przyjaciel Ludu R. 11 nr 1 (e3983d6a), nr 2 (748c4936), nr 3 (d488729d); Jankowski, Powiat oszmiański cz. 2 (1897) s. 208 |
 | 19:17–19:18 | API treści e3983d6a; próba odczytu ALTO (pusta odpowiedź) | – |
 | 19:19–19:21 | pobrane skany 6 i 7 nr 1 | s. 7: autor był prywatnym sekretarzem Ogińskiego od 1788, sekretarzem Komisji Skarbowej został „z końcem roku 1793”, więc to nie Mateusz. Skan 6 (koniec poprzedniego artykułu) usunięty |
+
+### Diariusz sejmu 1793, Kasa Obozowa, sejm 1784 (30.12.2026 19:31–19:41)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 19:31 | treść: „"Nielubowicza" diaryusz grodzieński 1793” | 6 wyników: Iłowajski 1872 (a78fe393), Korzon t. 3 1884 (204535f5), Orgelbrand t. 5 1861 (a3c231e2), Polska Zbrojna 1927 i Dziennik Poznański 1886 (oba już w bazie) |
+| 19:32–19:34 | API treści a78fe393, 204535f5, a3c231e2 | indeksy 15, 81, 919 (918 to duplikat) |
+| 19:35–19:41 | pobranie 3 stron (`polona-tukalscy-9.tsv`) | Iłowajski s. 8 – dopisek „praca Macieja Nielubowicza, komisarza skarbu litewskiego”; Korzon s. 74 – regent Kasy Obozowej 1792; Orgelbrand t. 5 s. 452 – sekretarz sejmu 1784 |
+
+Poza Poloną: szukajwarchiwach (przeglądarka) – „Diariusz sejmu 1793 Grodno”, „Archiwum z Suchej”, „Zbiór z Suchej diariusz” – brak jednostki AGAD 55/70. Strona edycji BK PAN (bkpan.poznan.pl/projekty-zakonczone/ELITY/SEJM1793) – 404. Artykuł H. Olszewskiego, CPH 52 (2000) – edycja wydana na CD-ROM-ie Biblioteki Kórnickiej, bez słowa o Nielubowiczu.

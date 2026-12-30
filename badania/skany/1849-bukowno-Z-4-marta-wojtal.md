@@ -21,3 +21,7 @@
 - Wiek 80 lat (ur. ok. 1769) nie zgadza się z wiekiem z aktu urodzenia Jana z 1811 r. (27 lat, ur. ok. 1784). Wiek w akcie zgonu zwykle jest zawyżony; zostawiam ur. ok. 1784.
 - Mateusz zmarł przed 22.01.1849. W indeksie zgonów Bukówna 1819–1910 go nie ma.
 - Szczepan Lipiec był może bratem albo bratankiem Marty.
+
+## Kopia w repo
+
+30.12.2026, za zgodą właściciela: public/skany/bukowno_1849_Z_4.jpg. Wcześniejsze „nic nie pobrano” dotyczy stanu sprzed tej daty.

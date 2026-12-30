@@ -22,3 +22,7 @@
 - Józef Wojtal(a), ojciec Maryanny (ur. 1869 w Młodyniach), miał w 1869 r. ok. 26 lat → ur. ok. 1843; ten akt: Młodynie 8 I 1843. Ta sama wieś, imię i rok – **prawdopodobnie ten sam Józef**.
 - Matka Petronela z Gajdów (20 l. w 1843 → ur. ok. 1823). W 1869 r. przy urodzeniu Maryanny zgłaszała Petronela Wojtalowa, 52 l. (→ ok. 1817) – rozbieżność wieku typowa; zapewne ta sama osoba (babka Maryanny).
 - W skorowidzu nazwisko zapisane „Wojtalak (?)”, w akcie „Wojtala”.
+
+## Kopia w repo
+
+30.12.2026, za zgodą właściciela: public/skany/bukowno_1843_U_2.jpg. Wcześniejsze „nic nie pobrano” dotyczy stanu sprzed tej daty.

@@ -38,3 +38,7 @@
 - Sebastian ur. ok. 1745. Agnieszka żyła 27.12.1810 (Sebastian „żonaty”), a nie żyła już 23.01.1822. Jej zgonu nie ma w indeksie pod nazwiskiem Lipiec, może jest pod innym zapisem. Jej nazwiska rodowego nie podaje żaden z aktów.
 - Franciszek Lipiec, „brat” Michała, to drugi brat Marty. Zgłaszał zgon Mateusza w 1824 r., był świadkiem na ślubie Jana w 1830 r., miał 50 l. w 1830 r. (ur. ok. 1780). Tomasz Bąk, „bliski krewny” w 1810 r., i Paweł Kwaczyński, żonaty z Franciszką Lipiec (indeks), mogą być szwagrami. Niepowiązani.
 - Indeks: w 1827 r. Szczepan Lipiec, syn Franciszka i Heleny z Krzosków, żeni się z Zuzanną Gajdą, córką Jana i Franciszki z Baczyńskich, czyli siostrą Petroneli. Jeśli jego ojciec to brat Marty, to Szczepan, który w 1849 r. zgłaszał zgon Marty, jest jej bratankiem. Tylko z indeksu, niepowiązane.
+
+## Kopia w repo
+
+30.12.2026, za zgodą właściciela: public/skany/bukowno_1810_Z_19.jpg. Wcześniejsze „nic nie pobrano” dotyczy stanu sprzed tej daty.

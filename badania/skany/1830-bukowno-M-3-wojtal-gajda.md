@@ -22,3 +22,7 @@
 - Ślub 13 lat przed urodzeniem Józefa – Józef nie był pierwszym dzieckiem; starsze rodzeństwo (np. Walenty, chrzestny 1869) do odszukania w urodzeniach Bukówna 1830–1842.
 - Nowi przodkowie: Mateusz Wojtal (zm. przed 1830), Marta z Lipców (2° Sobkowiczowa ?), Jan Gajda (żył 1830), Franciszka z Baczyńskich.
 - Poboczne: w 1841 w Bukównie ślub Wojciecha Gajdy, wdowca, z Maryanną Krosłową (?), wdową – możliwy krewny; niepowiązany.
+
+## Kopia w repo
+
+30.12.2026, za zgodą właściciela: public/skany/bukowno_1830_M_3.jpg. Wcześniejsze „nic nie pobrano” dotyczy stanu sprzed tej daty.

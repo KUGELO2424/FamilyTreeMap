@@ -29,3 +29,7 @@
 - Wiek 46 lat daje urodzenie ok. 1778 r. Z aktu urodzenia Jana (1811, „30 l.”) wychodzi ok. 1781 r. Zostaję przy „ok. 1778–1781”.
 - Michał Woytal, krewny w 1824 r., to zapewne ten sam Michał Wojtal, ok. 50 l., który w 1849 r. zgłosił zgon Marty. Był więc urodzony ok. 1799, a nie jest synem Mateusza (syn Michał urodził się w 1819 r.). Może brat albo bratanek. Niepowiązany.
 - Marta owdowiała w wieku ok. 40 lat. Po półtora roku, 28.06.1826, wyszła za Jana Sobkowicza (zob. `1826-bukowno-M-11-sobkowicz-wojtal.md`).
+
+## Kopia w repo
+
+30.12.2026, za zgodą właściciela: public/skany/bukowno_1824_Z_14.jpg. Wcześniejsze „nic nie pobrano” dotyczy stanu sprzed tej daty.

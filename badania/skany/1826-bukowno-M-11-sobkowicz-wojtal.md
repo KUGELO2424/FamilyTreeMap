@@ -23,3 +23,7 @@
 - Nowe imiona: rodzice Marty to **Sebastian Lipiec i Agnieszka** (oboje nie żyli w 1826). Nazwisko rodowe Agnieszki nieznane.
 - Wiek 42 l. → ur. ok. 1784, zgodnie z aktem z 1811 r. (27 l.). Wiek 80 l. w akcie zgonu z 1849 r. jest zawyżony.
 - W 1830 r. akt ślubu Jana nazywa Martę „powtórnego małżeństwa Sobkowiczową”, a w 1849 r. umiera jako „Wojtalowa, wdowa”. Zgon Jana Sobkowicza (1830–1849) nie szukany.
+
+## Kopia w repo
+
+30.12.2026, za zgodą właściciela: public/skany/bukowno_1826_M_11.jpg. Wcześniejsze „nic nie pobrano” dotyczy stanu sprzed tej daty.

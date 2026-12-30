@@ -33,3 +33,7 @@
 - Wiek „20” w akcie Józefa 1843 był błędny (powinno być ok. 32).
 - Pokolenie wyżej: Mateusz Wojtal ur. ok. 1781, Marta Lipiec ur. ok. 1784, Jan Gajda ur. ok. 1778, Franciszka Baczeńska ur. ok. 1780.
 - Poboczne z Geneteki: 1812 Bukówno 3 – Paweł Wojtal, syn Wawrzyńca i Agaty Baczeńskiej (Bukówno); 1811 Bukówno 29 – Petronela Wojtal, córka Mikołaja i Justyny Urbańskiej. Kolejne gałęzie Wojtalów i Baczeńskich w parafii – niepowiązane.
+
+## Kopia w repo
+
+30.12.2026, za zgodą właściciela: public/skany/bukowno_1810_U_12.jpg, bukowno_1811_U_5a.jpg, bukowno_1811_U_5b.jpg. Wcześniejsze „nic nie pobrano” dotyczy stanu sprzed tej daty.

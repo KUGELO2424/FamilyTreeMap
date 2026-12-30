@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { q, tablica } from '@/lib/db';
 import { Pigulka, Znaczek } from '@/components/Klocki';
+import { Miniatura } from '@/components/Skany';
 import { GRUPY_DOKUMENTOW, RODY, grupaDokumentu } from '@/lib/slowa';
 
 export const dynamic = 'force-dynamic';
@@ -11,7 +12,7 @@ const PORCJA = 12;
 export default async function Dokumenty({ searchParams }) {
   const sp = await searchParams;
   const wszystkie = await q(`
-    select d.id, d.tytul, d.rodzaj, d.rok, d.parafia, d.miejscowosc, d.jezyk, d.url,
+    select d.id, d.tytul, d.rodzaj, d.rok, d.parafia, d.miejscowosc, d.jezyk, d.url, d.obrazy,
            coalesce(array_agg(distinct r) filter (where r is not null), '{}') as rody,
            coalesce(array_agg(distinct o.imie || ' ' || coalesce(o.nazwisko, '')) filter (where o.id is not null), '{}') as osoby,
            (array_agg(dw.pewnosc order by dw.pewnosc))[1] as pewnosc
@@ -25,15 +26,16 @@ export default async function Dokumenty({ searchParams }) {
 
   const grupa = GRUPY_DOKUMENTOW[sp.grupa] ? sp.grupa : null;
   const rod = RODY[sp.rod] ? sp.rod : null;
+  const tylkoSkany = sp.skan === '1';
   const szukaj = (sp.q ?? '').trim();
   const ile = Math.max(parseInt(sp.ile) || PORCJA, PORCJA);
 
-  const pasuje = (d, { g = grupa, r = rod } = {}) =>
-    (!g || d.grupa === g) && (!r || d.rody.includes(r)) &&
+  const pasuje = (d, { g = grupa, r = rod, s = tylkoSkany } = {}) =>
+    (!g || d.grupa === g) && (!r || d.rody.includes(r)) && (!s || d.obrazy?.length > 0) &&
     (!szukaj || `${d.tytul} ${d.parafia ?? ''} ${d.miejscowosc ?? ''} ${d.osoby.join(' ')} ${d.rok ?? ''}`.toLowerCase().includes(szukaj.toLowerCase()));
 
   const adres = (zmiany) => {
-    const p = { ...(grupa && { grupa }), ...(rod && { rod }), ...(szukaj && { q: szukaj }), ...zmiany };
+    const p = { ...(grupa && { grupa }), ...(rod && { rod }), ...(tylkoSkany && { skan: '1' }), ...(szukaj && { q: szukaj }), ...zmiany };
     for (const k of Object.keys(p)) if (p[k] == null) delete p[k];
     const s = new URLSearchParams(p).toString();
     return '/dokumenty' + (s ? '?' + s : '');
@@ -50,6 +52,7 @@ export default async function Dokumenty({ searchParams }) {
       <form className="szukaj" action="/dokumenty">
         {grupa && <input type="hidden" name="grupa" value={grupa} />}
         {rod && <input type="hidden" name="rod" value={rod} />}
+        {tylkoSkany && <input type="hidden" name="skan" value="1" />}
         <label htmlFor="q" className="sr" style={{ position: 'absolute', left: '-9999px' }}>Szukaj</label>
         <input id="q" name="q" defaultValue={szukaj} placeholder="Szukaj: nazwisko, wieś, rok…" />
         <button className="guzik">Szukaj</button>
@@ -62,6 +65,11 @@ export default async function Dokumenty({ searchParams }) {
           {Object.entries(GRUPY_DOKUMENTOW).map(([k, n]) => (
             <Pigulka key={k} href={adres({ grupa: k })} wybrana={grupa === k} liczba={wszystkie.filter((d) => pasuje(d, { g: k })).length}>{n}</Pigulka>
           ))}
+        </div>
+        <p>Ze skanem?</p>
+        <div className="rzad">
+          <Pigulka href={adres({ skan: null })} wybrana={!tylkoSkany} liczba={wszystkie.filter((d) => pasuje(d, { s: false })).length}>Wszystkie</Pigulka>
+          <Pigulka href={adres({ skan: '1' })} wybrana={tylkoSkany} liczba={wszystkie.filter((d) => pasuje(d, { s: true })).length}>Tylko ze skanem</Pigulka>
         </div>
         <p>O kim?</p>
         <div className="rzad">
@@ -80,6 +88,7 @@ export default async function Dokumenty({ searchParams }) {
             {widoczne.map((d) => (
               <li key={d.id}>
                 <Link href={`/dokumenty/${d.id}`} className="karta kafel-dokumentu">
+                  {d.obrazy?.length > 0 && <Miniatura src={d.obrazy[0]} alt="" />}
                   <small className="drobny">{d.rodzaj}{d.rok ? ` · ${d.rok}` : ''}</small>
                   <b style={{ display: 'block', margin: '.2rem 0 .4rem' }}>{d.tytul}</b>
                   {d.osoby.length > 0 && <small>O kim: {d.osoby.slice(0, 4).join(', ')}{d.osoby.length > 4 ? ` i ${d.osoby.length - 4} innych` : ''}</small>}

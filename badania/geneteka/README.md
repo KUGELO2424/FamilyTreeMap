@@ -198,3 +198,6 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 10:17 | Z | mazowieckie | Kucharski + Kominek 1890–1980 | 1: akt 16/1940 | — |
 | 30.12 10:19 | S | mazowieckie | Kominek Marianna 1915–1945 | 66, bez Kucharskiego (1. strona) | — |
 | 30.12 10:40 | skan | FamilySearch Radom Opieki NMP 1923, zdj. 424 | ślub 176/1923 Józef Jan Kucharski × Marianna Wachnicka | odczytany: 26.12.1923; on 23 l., ur. Warszawa (św. Trójca), syn Jana i Anieli Idzikowskiej; ona 24 l., par. Cerekiew (?) (porcja 52) | — |
+| 30.12 10:39 | geneteka | S, Kucharski + Kominek, 1900–1945, świętokrzyskie / łódzkie | ślub Józefa z Marianną Kominek | brak (porcja 53) | — |
+| 30.12 10:48 | geneteka | S, Kucharski, Radom Opieki NMP (rid 8418), 1925–1950 | zasięg indeksu | 15 wierszy, ostatni rok 1935 – śluby 1936–41 niezindeksowane (porcja 53) | — |
+| 30.12 10:53 | geneteka | U, Kominek Marianna, 1895–1922, mazowieckie (3 strony) | urodzenie Marianny | kandydatka: Radom św. Jan 1328/1916, Tomaszów, rodzice Jan i Maryanna Zamolska (porcja 53) | — |

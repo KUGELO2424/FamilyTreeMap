@@ -286,3 +286,16 @@ Poza Poloną: szukajwarchiwach (przeglądarka) – „Diariusz sejmu 1793 Grodno
 | 19:51–20:12 | pobrania próbne skanów 4–7, 10–12, 14, 16, 18–21, 585–586, 606–608 (do scratchpada), 60 s odstępu | karta tytułowa = skan 5; **s. 11 (skan 19): mianowanie „Panie Nielubowiczu Sekretarzem Seymowym Koła Rycerskiego”**; s. 557 (skan 585): sekretarz czyta turnus, ostatni całuje rękę króla |
 
 Zachowane w `public/skany` (`polona-tukalscy-10.tsv`): karta tytułowa, s. 11, s. 557.
+
+### Stryjeczna siostra Hieronima – pytanie 68 (30.12.2026 20:25–20:32)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 20:25 | treść: „Nielubowiczówną” | 11 trafień. **Polesie i turysta (Pińsk 1936, f58b5b59) s. 50:** „zebrała Mery Nielubowiczówna” (uczennica gimnazjum w Pińsku, nie nasza Irena). Aleksandra Nielubowiczówna, sklep w Kryszyłowiczach (Obwieszczenia 24A/1928). Reszta to inne gałęzie lub czytelnicy pism dziecięcych. |
+| 20:26 | treść: „"Irena Tukalska" "Ireny Tukalskiej" "Irena Nielubowicz" "Ireny Nielubowiczówny"” | 0 |
+| 20:27 | treść: „Mery Nielubowiczówna” | to samo co wyżej |
+| 20:28 | metadane obiektu f58b5b59 | wyd. Koło Krajoznawcze Uczniów Gimnazjum Państw. w Pińsku, 1936 |
+| 20:29 | treść: „Tukalska-Nielubowiczówna Tukalskiej-Nielubowiczówny …” | 51. **Zbiór Orzeczeń SN 1927/2 (5c55fc64), nr 112, skany 49–51:** sprawa Marii Leszczyńskiej z Heleną Tukalską-Nielubowicz o opiekę nad Hipolitem-Marianem Młodzianowskim (Równe 1924, Lublin 1925, SN 5 X 1927) |
+| 20:31 | treść: „"z Tukalskich" "z Tukalskich-Nielubowiczów" "z Nielubowiczów"” | 0 |
+
+Wniosek: nie znaleziono dalszych losów Ireny (ur. 1890). Zapisano orzeczenie SN 1927 (porcja 79).

@@ -227,3 +227,12 @@ Brak warstwy tekstowej – działy szukane skan po skanie, jeden skan na minutę
 | 1790 | 419a5566 | 263, 257, 260, 259, 258, 252, 254 | idx 254: sekretarz Fr. Suchodolec; „Na Spławie Jurbor. Mat: Tukalski Nielubowicz.” |
 
 18:07–18:10 pobrano 4 strony (`polona-tukalscy-5.tsv`). Lista treści 3 roczników pobrana jednym skryptem (3 krótkie zapytania API po 1,5 s) – później już tylko co 60 s.
+
+### Kalendarzyki polityczne 1788–1789 (30.12.2026 18:11–18:35)
+
+| Rocznik | Obiekt | Przejrzane skany | Wynik |
+|---|---|---|---|
+| 1789 | 7232f1d7 | API treści, 232, 244, 254, 250, 252 | idx 252: „Na Spławie Jurbor. Mat: Tukalski Nielubowicz.” |
+| 1788 | 946118ae | wyszukiwanie metadanych, API treści, 505, 470, 471, 489, 479, 480, 482 (karta zawiesiła się), potem skryptem 484, 486, 483, 481 | idx 481: „Na Spła. Jurbor. Joach. Klikowicz.” – Mateusza brak |
+
+Egzemplarz 1788 ma 568 skanów (strony z pustymi odwrociami). Pobrania przez `polona.mjs` co 60 s; strony z wynikiem w `polona-tukalscy-6.tsv`.

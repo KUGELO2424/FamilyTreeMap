@@ -275,3 +275,14 @@ Rocznika na 1795 w wynikach Polony brak. Strona z wynikiem w `polona-tukalscy-7.
 | 19:35–19:41 | pobranie 3 stron (`polona-tukalscy-9.tsv`) | Iłowajski s. 8 – dopisek „praca Macieja Nielubowicza, komisarza skarbu litewskiego”; Korzon s. 74 – regent Kasy Obozowej 1792; Orgelbrand t. 5 s. 452 – sekretarz sejmu 1784 |
 
 Poza Poloną: szukajwarchiwach (przeglądarka) – „Diariusz sejmu 1793 Grodno”, „Archiwum z Suchej”, „Zbiór z Suchej diariusz” – brak jednostki AGAD 55/70. Strona edycji BK PAN (bkpan.poznan.pl/projekty-zakonczone/ELITY/SEJM1793) – 404. Artykuł H. Olszewskiego, CPH 52 (2000) – edycja wydana na CD-ROM-ie Biblioteki Kórnickiej, bez słowa o Nielubowiczu.
+
+### Dyaryusz sejmu grodzieńskiego 1784 (30.12.2026 19:48–20:12)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 19:48 | `objects?searchCategory=metadata&query=Tukalski` | błąd 400 (zły parametr) |
+| 19:49 | `objects?searchCategory=objectSets&searchLike=Tukalski` | 7 obiektów: Dyaryusz 1784 (wyd. 1785) – 3d7ef997 (BN), 45d566a7 (BN), a7c59e33 (BJ); Konstytucje 1784 – 4 egzemplarze |
+| 19:50 | API treści 3d7ef997 | 609 skanów, brak OCR; strony 1–557 = skany 9–585, potem nienumerowane |
+| 19:51–20:12 | pobrania próbne skanów 4–7, 10–12, 14, 16, 18–21, 585–586, 606–608 (do scratchpada), 60 s odstępu | karta tytułowa = skan 5; **s. 11 (skan 19): mianowanie „Panie Nielubowiczu Sekretarzem Seymowym Koła Rycerskiego”**; s. 557 (skan 585): sekretarz czyta turnus, ostatni całuje rękę króla |
+
+Zachowane w `public/skany` (`polona-tukalscy-10.tsv`): karta tytułowa, s. 11, s. 557.

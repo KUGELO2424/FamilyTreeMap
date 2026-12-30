@@ -53,6 +53,8 @@ main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
 .pigulka { display: inline-flex; gap: .45rem; align-items: center; padding: .4rem .9rem; border-radius: 99px; background: var(--karta); box-shadow: inset 0 0 0 2px var(--linia); color: var(--tekst); text-decoration: none; font-weight: 800; }
 .pigulka span { background: var(--tlo); border-radius: 99px; padding: 0 .5rem; font-size: .85rem; }
 .pigulka.wybrana { background: var(--akcent); color: #fff; box-shadow: none; } .pigulka.wybrana span { background: #fff3; }
+.pigulka[class*=" r"] { box-shadow: inset 0 0 0 2px var(--r); }
+.pigulka.wybrana[class*=" r"] { background: var(--r); box-shadow: none; } .pigulka.wybrana .kropka { background: #fff; }
 .szukaj { display: flex; gap: .5rem; flex-wrap: wrap; } .szukaj input { flex: 1 1 14rem; font: inherit; padding: .7rem 1.1rem; border-radius: 99px; border: 2px solid var(--linia); }
 
 /* Zwijana grupa */
@@ -89,7 +91,13 @@ table { border-collapse: collapse; width: 100%; } td, th { text-align: left; ver
 
 /* Mapa */
 .mapa-ramka { padding: .5rem; }
-.mapa { height: min(70vh, 34rem); border-radius: .9rem; background: var(--tlo); }
+.os-czasu { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; padding: .4rem .4rem .8rem; }
+.os-czasu input[type=range] { flex: 1 1 16rem; min-width: 12rem; height: 2.2rem; accent-color: var(--akcent); order: 3; }
+.os-czasu .os-rok { font-weight: 900; font-size: 1.25rem; min-width: 9rem; }
+.os-czasu .drobny { order: 4; }
+.os-czasu .drobny:first-of-type { order: 2; }
+.os-czasu .podpowiedz { order: 5; }
+.mapa { height: max(24rem, min(75vh, 48rem)); border-radius: .9rem; background: var(--tlo); }
 .mapa .leaflet-tile-pane { filter: grayscale(.85) brightness(1.08) contrast(.85); }
 .leaflet-container { font: inherit; }
 .leaflet-popup-content { font-size: .95rem; }
@@ -105,6 +113,17 @@ table { border-collapse: collapse; width: 100%; } td, th { text-align: left; ver
 .osoba.wybrany { outline: 5px solid var(--slonce); outline-offset: 3px; }
 .kreska { position: absolute; border: 0 solid #9fb3cc; }
 .kreska.przerywana { border-style: dashed; }
+.kreska[class*=" r"] { border-color: var(--r); opacity: .75; }
+.kreska { transition: border-width .12s; }
+.kreska.jasna { opacity: 1; z-index: 2; border-color: var(--r, #1b2b44); filter: saturate(1.4); }
+.plansza-pole { z-index: 1; border-radius: 1rem; }
+.plansza-pole.bliski { box-shadow: 0 0 0 4px var(--slonce); }
+.plansza-pole.pod-mysza { box-shadow: 0 0 0 5px var(--akcent); }
+.plansza-pas { position: absolute; top: 0; background: var(--rt); border-left: 3px dashed var(--r); border-right: 3px dashed var(--r); opacity: .55; }
+.plansza-pas span { position: absolute; top: 24px; left: 0; right: 0; text-align: center; font-size: 2.6rem; font-weight: 900; color: var(--r); }
+.plansza.duza { height: max(30rem, calc(100vh - 14rem)); }
+.szeroko { width: min(calc(100vw - 2rem), 120rem); margin-left: calc((100% - min(calc(100vw - 2rem), 120rem)) / 2); }
+@media (prefers-reduced-motion: reduce) { .kreska { transition: none; } }
 .podpowiedzi { position: absolute; z-index: 5; top: 100%; left: 0; right: 0; margin: .3rem 0 0; list-style: none; padding: .4rem; max-width: 34rem; }
 .podpowiedzi button { width: 100%; text-align: left; font: inherit; background: none; border: 0; padding: .5rem .7rem; border-radius: .6rem; cursor: pointer; color: var(--tekst); }
 .podpowiedzi button:hover, .podpowiedzi button:focus-visible { background: var(--tlo); }
@@ -137,7 +156,7 @@ details.wiecej[open] > summary { display: none; }
   .guzik { min-height: 2.8rem; padding: .65rem 1.1rem; }
   .guzik.maly { min-height: 2.4rem; padding: .4rem .9rem; }
   .szukaj input { flex-basis: 10rem; }
-  .plansza { height: 60vh; }
+  .plansza, .plansza.duza { height: 65vh; }
 }
 
 /* Wędrówki */
@@ -152,3 +171,12 @@ details.wiecej[open] > summary { display: none; }
 figure.skan { margin: 0 0 1rem; padding: .5rem; }
 figure.skan img { display: block; width: 100%; height: auto; border-radius: .8rem; }
 figure.skan figcaption { margin: .5rem .3rem 0; color: var(--cichy); font-size: .9rem; }
+.paski-rodow { display: flex; gap: 3px; margin: -.2rem 0 .5rem; }
+.paski-rodow i { flex: 1; height: 6px; border-radius: 3px; background: var(--r); }
+.zagadka { border-top: 2px solid var(--linia); padding: .6rem 0 0 .8rem; border-left: 5px solid var(--r, transparent); }
+/* Kafelki na planszy: długie imiona z „z d. …” zawijają się (do 3 linii) i nie wychodzą poza ramkę. */
+.plansza-pole .osoba { padding: .4rem .6rem .4rem .45rem; gap: .5rem; overflow: hidden; }
+.plansza-pole .osoba > span:last-child { min-width: 0; }
+.plansza-pole .osoba b { font-size: .92rem; line-height: 1.15; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.plansza-pole .osoba small { font-size: .78rem; }
+.plansza-pole .kolko { width: 2.3rem; height: 2.3rem; font-size: .9rem; }

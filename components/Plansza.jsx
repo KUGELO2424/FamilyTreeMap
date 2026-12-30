@@ -6,11 +6,19 @@ import { lata, pelneImie } from '@/lib/slowa';
 const MIN = 0.06, MAX = 1.6;
 const bez = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l');
 
-export default function Plansza({ osoby, kreski, szer, wys, w, h, start, wybrany: wybranyStart }) {
+export default function Plansza({ osoby, kreski, pasy = [], szer, wys, w, h, start, wybrany: wybranyStart }) {
   const okno = useRef(null);
   const [widok, setWidok] = useState(null); // { x, y, s }
   const [wybrany, setWybrany] = useState(wybranyStart);
   const [szukaj, setSzukaj] = useState('');
+  // Osoba pod myszką (albo z fokusem klawiatury): jej kreski świecą, reszta przygasa.
+  const [nad, setNad] = useState(null);
+  const bliscy = useMemo(() => {
+    if (!nad) return null;
+    const b = new Set([nad]);
+    for (const k of kreski) if (k.ids?.includes(nad)) for (const x of k.ids) b.add(x);
+    return b;
+  }, [nad, kreski]);
   const ciag = useRef(null);
   const palce = useRef(new Map());
   const przeciagnieto = useRef(false);
@@ -96,6 +104,7 @@ export default function Plansza({ osoby, kreski, szer, wys, w, h, start, wybrany
   // Gdy klawiszem Tab przejdziemy na osobę poza widokiem, plansza sama do niej podjeżdża.
   const fokus = (e) => {
     const id = e.target.closest('[data-id]')?.dataset.id;
+    setNad(id ?? null);
     if (!id || !widok) return;
     const o = gdzie.get(id);
     const [vw, vh] = rozmiar();
@@ -141,22 +150,32 @@ export default function Plansza({ osoby, kreski, szer, wys, w, h, start, wybrany
         <button type="button" className="guzik jasny maly" onClick={() => pokaz(start, 0.85)}>Wróć na początek</button>
       </div>
 
-      <div ref={okno} className="plansza" tabIndex={0} aria-label="Plansza z całą rodziną. Strzałki przesuwają, plus i minus powiększają."
+      <div ref={okno} className="plansza duza" tabIndex={0} aria-label="Plansza z całą rodziną. Strzałki przesuwają, plus i minus powiększają."
         onPointerDown={wcisniety} onPointerMove={ruch} onPointerUp={puszczony} onPointerCancel={puszczony}
         onClickCapture={(e) => { if (przeciagnieto.current) { e.preventDefault(); e.stopPropagation(); przeciagnieto.current = false; } }}
         onKeyDown={klawisz} onFocus={fokus}>
         <div className="plansza-tresc" style={{ width: szer, height: wys, transform: widok ? `translate(${widok.x}px, ${widok.y}px) scale(${widok.s})` : undefined, visibility: widok ? 'visible' : 'hidden' }}>
-          {kreski.map((k, i) => (
-            <div key={i} className={`kreska ${k.przerywana ? 'przerywana' : ''}`} style={{ left: k.x, top: k.y, width: k.w || undefined, height: k.h || undefined, ...(k.w ? { borderTopWidth: 3 } : { borderLeftWidth: 3 }) }} />
+          {pasy.map((p) => (
+            <div key={p.rod} className={`plansza-pas r${p.nr}`} style={{ left: p.x, width: p.w, height: wys }}>
+              <span>{p.nazwa}</span>
+            </div>
           ))}
+          {kreski.map((k, i) => {
+            const jasna = nad && k.ids?.includes(nad);
+            return (
+              <div key={i} className={`kreska ${k.kolor !== null && k.kolor !== undefined ? `r${k.kolor}` : ''} ${k.przerywana ? 'przerywana' : ''} ${jasna ? 'jasna' : ''}`}
+                style={{ left: k.x, top: k.y, width: k.w || undefined, height: k.h || undefined, ...(k.w ? { borderTopWidth: jasna ? 6 : 3 } : { borderLeftWidth: jasna ? 6 : 3 }) }} />
+            );
+          })}
           {osoby.map((o) => (
-            <div key={o.id} data-id={o.id} className="plansza-pole" style={{ left: o.x, top: o.y, width: w, height: h }}>
+            <div key={o.id} data-id={o.id} className={`plansza-pole ${bliscy?.has(o.id) ? (o.id === nad ? 'pod-mysza' : 'bliski') : ''}`} style={{ left: o.x, top: o.y, width: w, height: h }}
+              onPointerEnter={(e) => { if (e.pointerType === 'mouse') setNad(o.id); }} onPointerLeave={() => setNad((n) => (n === o.id ? null : n))}>
               <Kafelek o={o} klasa={o.id === wybrany ? 'wybrany' : ''} />
             </div>
           ))}
         </div>
       </div>
-      <p className="podpowiedz">Przerywana kreska: tego pokrewieństwa nie jesteśmy pewni. Kliknij osobę, żeby otworzyć jej stronę.</p>
+      <p className="podpowiedz">Kolor kreski to gałąź rodziny. Najedź myszką na osobę: jej kreski pogrubią się, a rodzice, małżonkowie i dzieci dostaną kolorową obwódkę. Przerywana kreska: tego pokrewieństwa nie jesteśmy pewni. Kliknij osobę, żeby otworzyć jej stronę.</p>
     </>
   );
 }

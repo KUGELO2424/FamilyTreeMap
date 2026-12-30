@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { q, tablica } from '@/lib/db';
-import { Pigulka, Znaczek } from '@/components/Klocki';
+import { FiltrRodow, Pigulka, Znaczek } from '@/components/Klocki';
 import { Miniatura } from '@/components/Skany';
 import { GRUPY_DOKUMENTOW, RODY, grupaDokumentu } from '@/lib/slowa';
 
@@ -71,13 +71,7 @@ export default async function Dokumenty({ searchParams }) {
           <Pigulka href={adres({ skan: null })} wybrana={!tylkoSkany} liczba={wszystkie.filter((d) => pasuje(d, { s: false })).length}>Wszystkie</Pigulka>
           <Pigulka href={adres({ skan: '1' })} wybrana={tylkoSkany} liczba={wszystkie.filter((d) => pasuje(d, { s: true })).length}>Tylko ze skanem</Pigulka>
         </div>
-        <p>O kim?</p>
-        <div className="rzad">
-          <Pigulka href={adres({ rod: null })} wybrana={!rod} liczba={wszystkie.filter((d) => pasuje(d, { r: null })).length}>Cała rodzina</Pigulka>
-          {Object.entries(RODY).map(([k, v]) => (
-            <Pigulka key={k} href={adres({ rod: k })} wybrana={rod === k} liczba={wszystkie.filter((d) => pasuje(d, { r: k })).length}>{v.nazwa}</Pigulka>
-          ))}
-        </div>
+        <FiltrRodow pytanie="O której gałęzi?" wszystkie="Cała rodzina" wybrany={rod} adres={(k) => adres({ rod: k })} liczba={(k) => wszystkie.filter((d) => pasuje(d, { r: k })).length} />
       </div>
 
       {wynik.length === 0 ? (
@@ -88,6 +82,11 @@ export default async function Dokumenty({ searchParams }) {
             {widoczne.map((d) => (
               <li key={d.id}>
                 <Link href={`/dokumenty/${d.id}`} className="karta kafel-dokumentu">
+                  {d.rody.length > 0 && (
+                    <span className="paski-rodow" aria-label={`Gałęzie: ${Object.keys(RODY).filter((k) => d.rody.includes(k)).map((k) => RODY[k].nazwa).join(', ')}`}>
+                      {Object.keys(RODY).filter((k) => d.rody.includes(k)).map((k) => <i key={k} className={`r${RODY[k].nr}`} />)}
+                    </span>
+                  )}
                   {d.obrazy?.length > 0 && <Miniatura src={d.obrazy[0]} alt="" />}
                   <small className="drobny">{d.rodzaj}{d.rok ? ` · ${d.rok}` : ''}</small>
                   <b style={{ display: 'block', margin: '.2rem 0 .4rem' }}>{d.tytul}</b>

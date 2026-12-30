@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { q, rodzina, KORZEN } from '@/lib/db';
-import { Pigulka } from '@/components/Klocki';
+import { FiltrRodow } from '@/components/Klocki';
 import { RODY } from '@/lib/slowa';
 import { wedrowki } from '@/lib/wedrowki';
 import MapaWedrowek from '@/components/MapaWedrowek';
@@ -39,15 +39,7 @@ export default async function Wedrowki({ searchParams }) {
       <p className="podpowiedz">Strzałki pokazują, skąd dokąd przenosili się nasi przodkowie w linii prostej. Rok przy strzałce to pierwszy ślad w nowym miejscu. Kropkowana strzałka znaczy „jeszcze nie na pewno”.</p>
 
       <div className="filtry">
-        <p>Który ród?</p>
-        <div className="rzad">
-          <Pigulka href="/wedrowki" wybrana={!rod} liczba={wszystkie.length}>Wszystkie</Pigulka>
-          {Object.entries(RODY).map(([k, v]) => (
-            <Pigulka key={k} href={`/wedrowki?rod=${k}`} wybrana={rod === k} liczba={ileRodu(k)}>
-              <i className={`kropka r${v.nr}`} aria-hidden="true" />{v.nazwa}
-            </Pigulka>
-          ))}
-        </div>
+        <FiltrRodow wybrany={rod} adres={(k) => (k ? `/wedrowki?rod=${k}` : '/wedrowki')} liczba={(k) => (k ? ileRodu(k) : wszystkie.length)} />
       </div>
 
       {widoczne.length === 0 ? (

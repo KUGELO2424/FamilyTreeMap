@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { PEWNOSC, inicjaly, kolorRodu, lata, pelneImie } from '@/lib/slowa';
+import { PEWNOSC, RODY, inicjaly, kolorRodu, koloryRodow, lata, pelneImie } from '@/lib/slowa';
 
 export function Znaczek({ p }) {
   const z = PEWNOSC[p];
@@ -9,20 +9,43 @@ export function Znaczek({ p }) {
 
 export function Kafelek({ o, klasa = '' }) {
   const k = kolorRodu(o);
+  const wiele = koloryRodow(o);
+  // Osoba z kilku gałęzi: kółko podzielone na ich kolory.
+  const tecza = wiele.length > 1
+    ? { background: `conic-gradient(${wiele.map((n, i) => `var(--r${n}t) ${(i / wiele.length) * 100}% ${((i + 1) / wiele.length) * 100}%`).join(', ')})`, borderColor: 'var(--tekst)' }
+    : undefined;
   const niepewna = ['niepewne', 'legenda'].includes(o.pewnosc);
   return (
-    <Link href={`/osoba/${o.id}`} className={`osoba ${k !== null ? 'r' + k : ''} ${niepewna ? 'niepewna' : ''} ${klasa}`}>
-      <span className="kolko" aria-hidden="true">{inicjaly(o)}</span>
+    <Link href={`/osoba/${o.id}`} title={pelneImie(o)} className={`osoba ${k !== null ? 'r' + k : ''} ${niepewna ? 'niepewna' : ''} ${klasa}`}>
+      <span className="kolko" aria-hidden="true" style={tecza}>{inicjaly(o)}</span>
       <span><b>{pelneImie(o)}</b><small>{lata(o)}{niepewna ? ' · niepewne' : ''}</small></span>
     </Link>
   );
 }
 
-export function Pigulka({ href, wybrana, liczba, children }) {
+export function Pigulka({ href, wybrana, liczba, kolor, children }) {
   return (
-    <Link href={href} className={`pigulka ${wybrana ? 'wybrana' : ''}`} aria-current={wybrana ? 'true' : undefined} scroll={false}>
+    <Link href={href} className={`pigulka ${wybrana ? 'wybrana' : ''} ${kolor !== undefined ? `r${kolor}` : ''}`} aria-current={wybrana ? 'true' : undefined} scroll={false}>
       {children}{liczba !== undefined && <span>{liczba}</span>}
     </Link>
+  );
+}
+
+// Filtr czterech gałęzi – wszędzie ten sam, każda gałąź w swoim stałym kolorze.
+// adres(klucz | null) → link; liczba(klucz | null) → ile pozycji.
+export function FiltrRodow({ wybrany, adres, liczba, pytanie = 'Która gałąź?', wszystkie = 'Wszystkie' }) {
+  return (
+    <>
+      <p>{pytanie}</p>
+      <div className="rzad">
+        <Pigulka href={adres(null)} wybrana={!wybrany} liczba={liczba?.(null)}>{wszystkie}</Pigulka>
+        {Object.entries(RODY).map(([k, v]) => (
+          <Pigulka key={k} href={adres(k)} wybrana={wybrany === k} liczba={liczba?.(k)} kolor={v.nr}>
+            <i className={`kropka r${v.nr}`} aria-hidden="true" />{v.nazwa}
+          </Pigulka>
+        ))}
+      </div>
+    </>
   );
 }
 

@@ -17,7 +17,7 @@ export default function Mapa({ punkty }) {
     import('leaflet').then(({ default: L }) => {
       if (anulowano || !el.current) return;
       const spokojnie = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      mapa = L.map(el.current, { scrollWheelZoom: false, zoomAnimation: !spokojnie, fadeAnimation: !spokojnie });
+      mapa = L.map(el.current, { scrollWheelZoom: true, wheelPxPerZoomLevel: 90, zoomAnimation: !spokojnie, fadeAnimation: !spokojnie });
       // Podkład OSM przygaszony w CSS (.mapa .leaflet-tile-pane): widać nasze kropki, a nie drogi.
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 18,
@@ -52,7 +52,7 @@ export default function Mapa({ punkty }) {
   return (
     <div className="karta mapa-ramka">
       <div ref={el} className="mapa" role="region" aria-label="Mapa miejsc rodziny. Pod mapą jest ta sama lista do przeczytania." />
-      <p className="podpowiedz" style={{ margin: '.5rem 0 0' }}>Powiększasz guzikami + i − w rogu mapy albo dwuklikiem.{dalej > 0 && ` Jeszcze ${dalej} ${dalej === 1 ? 'miejsce leży' : dalej < 5 ? 'miejsca leżą' : 'miejsc leży'} dalej – pomniejsz mapę, żeby je zobaczyć.`}</p>
+      <p className="podpowiedz" style={{ margin: '.5rem 0 0' }}>Powiększasz kółkiem myszy, guzikami + i − w rogu mapy albo dwuklikiem.{dalej > 0 && ` Jeszcze ${dalej} ${dalej === 1 ? 'miejsce leży' : dalej < 5 ? 'miejsca leżą' : 'miejsc leży'} dalej – pomniejsz mapę, żeby je zobaczyć.`}</p>
     </div>
   );
 }

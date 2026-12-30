@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { q, tablica } from '@/lib/db';
-import { Pigulka } from '@/components/Klocki';
+import { FiltrRodow } from '@/components/Klocki';
 import { RODY, pelneImie } from '@/lib/slowa';
 import Mapa from '@/components/Mapa';
 
@@ -53,15 +53,7 @@ export default async function GdzieZyli({ searchParams }) {
       <p className="podpowiedz">Każda kropka to miejsce, gdzie ktoś z rodziny się urodził, wziął ślub albo zmarł. Kliknij kropkę, żeby zobaczyć kto.</p>
 
       <div className="filtry">
-        <p>O kim?</p>
-        <div className="rzad">
-          <Pigulka href="/mapa" wybrana={!rod} liczba={punkty.length}>Cała rodzina</Pigulka>
-          {Object.entries(RODY).map(([k, v]) => (
-            <Pigulka key={k} href={`/mapa?rod=${k}`} wybrana={rod === k} liczba={ileRodu(k)}>
-              <i className={`kropka r${v.nr}`} aria-hidden="true" />{v.nazwa}
-            </Pigulka>
-          ))}
-        </div>
+        <FiltrRodow wybrany={rod} adres={(k) => (k ? `/mapa?rod=${k}` : '/mapa')} liczba={(k) => (k ? ileRodu(k) : punkty.length)} wszystkie="Cała rodzina" />
       </div>
 
       {widoczne.length === 0 ? (

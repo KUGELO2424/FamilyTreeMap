@@ -74,11 +74,14 @@ Ma być jasno, ciepło i prosto, tak żeby poradziła sobie i babcia, i dziecko.
 | Strona | Co na niej jest |
 |---|---|
 | Drzewo | Osoby w kolumnach, od lewej do prawej coraz dawniej. Na start widać trzy pokolenia, dalsze otwiera „Pokaż rodziców” |
-| Cała rodzina | Wszyscy na jednej planszy. Można ją przesuwać, powiększać i wyszukać na niej osobę |
-| Gdzie żyli | Mapa o przygaszonych kolorach, żeby było widać nasze miejsca, a nie drogi |
-| Ciekawostki | Krótkie historie w dwóch kolumnach, pogrupowane tematami |
-| Dokumenty | Galeria skanów z filtrami i wyszukiwarką |
-| Zagadki | Lista tego, czego jeszcze nie wiemy, i jak to sprawdzić |
+| Cała rodzina | Wszyscy na jednej szerokiej planszy. Każda gałąź ma stały pas i kolor (od lewej: Kucharscy, Sikorowie, Tukalscy-Nielubowiczowie, Szlezyngierowie). Osoby z dwóch gałęzi stoją między pasami. Po najechaniu myszą na osobę świecą jej kreski. Filtr pokazuje jedną gałąź. Można przesuwać, powiększać i wyszukać osobę |
+| Gdzie żyli | Mapa o przygaszonych kolorach, żeby było widać nasze miejsca, a nie drogi. Kółko myszy powiększa |
+| Wędrówki | Strzałki przeprowadzek z suwakiem osi czasu i guzikiem „Odtwórz”: przeprowadzki z ostatnich 30 lat jaskrawo, starsze blado |
+| Ciekawostki | Krótkie historie w dwóch kolumnach, pogrupowane tematami, z filtrem gałęzi |
+| Dokumenty | Galeria skanów z filtrami i wyszukiwarką. Kolorowe paski na kafelku mówią, których gałęzi dotyczy dokument |
+| Zagadki | Lista tego, czego jeszcze nie wiemy, i jak to sprawdzić, z filtrem gałęzi |
+
+**Kolory gałęzi są stałe na wszystkich stronach:** Kucharscy niebieski (`--r0`), Sikorowie fioletowy (`--r1`), Szlezyngierowie zielony (`--r2`), Tukalscy-Nielubowiczowie pomarańczowy (`--r3`). Kolejność w filtrach i na planszy ustala `RODY` w `lib/slowa.js`. Osoba z kilku gałęzi ma kółko podzielone na ich kolory. Wspólny filtr to `FiltrRodow` w `components/Klocki.jsx`.
 
 ## Zasady, których się trzymamy
 

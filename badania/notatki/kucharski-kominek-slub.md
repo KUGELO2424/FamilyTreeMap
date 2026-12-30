@@ -28,3 +28,16 @@ Rodzina Jana Kominka i Marianny Zamolskiej w Tomaszowie (parafia św. Jana): Wer
 - Ślub Józefa z Marianną Kominek najpewniej odbył się w Radomiu ok. 1936–1939 (Opieki NMP albo św. Jana – fara 1938 i 1941 sprawdzone bez wyniku, 1936, 1937, 1939, 1940 fary niesprawdzone).
 - Najmocniejsza kandydatka na matkę Ryszarda: **Maryanna Kominek, ur. 1916 Tomaszów, córka Jana i Marianny Zamolskiej** – tylko zgodność imienia, nazwiska, okolicy i wieku; niepotwierdzone (pewność: niepewne).
 - Dalej: skorowidze ślubów fary (58/156) 1936, 1937, 1939, 1940 na Szukajwarchiwach; zapytać Halinę o nazwisko panieńskie babci i jej rodzinę z Tomaszowa.
+
+## Porcja 61 (30.12.2026): skorowidze ślubów fary 1936, 1937, 1939, 1940
+
+Duplikaty akt zaślubionych parafii św. Jana w Radomiu, AP Radom zespół 58/156 (Szukajwarchiwach, tylko podgląd w przeglądarce). Czytane skorowidze, litera K:
+
+| Rok | Sygnatura / id jednostki | Skany skorowidza | Kucharscy w skorowidzu |
+|---|---|---|---|
+| 1936 | 58/156/0/1/142, jedn. 26422936 (199 skanów) | 192–193 | brak |
+| 1937 | 58/156/0/1/166, jedn. 29880453 (181 skanów) | 176–177 | Lucjan × Jabłońska (?) Zofia, akt 59; Jan × Krawczyk (?) Marianna, akt 281 |
+| 1939 | 58/156/0/1/173, jedn. 38108168 (160 skanów) | 155–156 | Antoni × Dała (?) Agnieszka, akt 211; Czesław (?) × Dołęgowska (?) Marianna, akt 46 |
+| 1940 | 58/156/0/1/174, jedn. 38108169 (161 skanów) | 157–158 | Stanisław × Kozłowska Józefa, akt 164; Wiktor × Wołowiec (?) Janina, akt 180 |
+
+Wynik: **Józefa Kucharskiego nie ma w skorowidzach ślubów fary w żadnym roku 1936–1941** (1938 i 1941 sprawdzone wcześniej). Żadna panna młoda z tych lat nie nazywa się Kominek. Ślub był więc najpewniej w innej parafii – Opieki NMP (duplikatów 1936–1941 nie ma w AP Radom ani w Genetece), NSJ albo w parafii panny młodej. Tomaszów pod Radomiem, skąd pochodzi kandydatka Maryanna Kominek ur. 1916, należał do fary, a jej ślubu w farze też nie ma, co osłabia tę kandydaturę (choć ślub mógł się odbyć w parafii pana młodego).

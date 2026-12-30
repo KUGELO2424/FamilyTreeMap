@@ -1,0 +1,3 @@
+-- Porcja 61: skorowidze ślubów fary radomskiej (św. Jan, AP Radom 58/156) 1936, 1937, 1939, 1940
+-- bez Józefa Kucharskiego i bez panny Kominek. Notatka: badania/notatki/kucharski-kominek-slub.md
+update pytanie set jak_sprawdzic = jak_sprawdzic || ' Porcja 61: skorowidze ślubów fary 1936 (jedn. 26422936), 1937 (29880453), 1939 (38108168), 1940 (38108169) przejrzane – Kucharscy tylko Lucjan, Jan (1937), Antoni, Czesław (1939), Stanisław, Wiktor (1940); Józefa brak, panny Kominek brak. Fara 1936–1941 wyczerpana. Zostaje Opieki NMP 1936–41 (brak duplikatów), NSJ, parafia panny młodej oraz pytanie do Haliny.' where id = 10;

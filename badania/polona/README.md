@@ -236,3 +236,12 @@ Brak warstwy tekstowej – działy szukane skan po skanie, jeden skan na minutę
 | 1788 | 946118ae | wyszukiwanie metadanych, API treści, 505, 470, 471, 489, 479, 480, 482 (karta zawiesiła się), potem skryptem 484, 486, 483, 481 | idx 481: „Na Spła. Jurbor. Joach. Klikowicz.” – Mateusza brak |
 
 Egzemplarz 1788 ma 568 skanów (strony z pustymi odwrociami). Pobrania przez `polona.mjs` co 60 s; strony z wynikiem w `polona-tukalscy-6.tsv`.
+
+### Kalendarzyki polityczne 1794 i 1796 (30.12.2026 18:37–18:48)
+
+| Rocznik | Obiekt | Przejrzane skany | Wynik |
+|---|---|---|---|
+| 1794 | b5e25450 | API treści, 277, 285, 272, 268, 271, 281, 282 | idx 282: „Sekretarz Komm. Mat: Tukalski Nielubowicz.” (nagłówek Kom. Skarb. W. X. Lit. idx 281) |
+| 1796 | 90920820 | API treści, 100 | tylko teksty popularne, bez spisu urzędników |
+
+Rocznika na 1795 w wynikach Polony brak. Strona z wynikiem w `polona-tukalscy-7.tsv`.

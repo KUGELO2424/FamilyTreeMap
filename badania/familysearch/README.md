@@ -53,3 +53,4 @@ Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `..
 | 30.12 20:34 | indeks: Нелюбович + ojciec Казимир + matka Эдита | 3197 luźnych – nic o Kazimierzu z Nienkowicz |
 | 30.12 20:35 | indeks: Эдита Ратынская | 33 luźne – Edyty brak |
 | 30.12 20:45 | indeks: Марта Тукальская, ojciec Александр | 0 |
+| 30.12 21:02 | indeks: Марта Нелюбович, ojciec Александр (4158550) | 9 luźnych, żadna nie nasza |

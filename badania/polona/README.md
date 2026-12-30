@@ -314,3 +314,11 @@ Wniosek: nie znaleziono dalszych losów Ireny (ur. 1890). Zapisano orzeczenie SN
 
 Zespół 0159d (AP Warszawa), jednostka UMZ-1911, katalog Małżeństwa (`metryki.genealodzy.pl/id381-sy1911-kt2`). Pobrane do brudnopisu (nie do repo) przez link „Pobierz zdjęcie”: SkM-1, SkM-4, SkM-3, akta 250-251, 240-241, 230-231, 242-243.
 Wynik negatywny: w skorowidzu brak Chrzanowskiego (Хржановский); akt 241 to jedyny ślub z 8/21 X 1911 (Szybalski). Akta 230 = 20 IX/3 X, 231 = 25 IX/8 X, 240 = 6/19 X, 242–243 = 9/22 X, 250 = 26 X/8 XI.
+
+### Droblin – położenie i parafia (30.12.2026 20:59)
+
+| Czas | Zapytanie | Wynik |
+|---|---|---|
+| 20:59 | treść: „Droblinie” | 32. Gazeta Świąteczna 2074/1920 s. 3: „we wsi Droblinie, w parafji Leśnej”; Kraj 29–30/1901, 40/1902, Kurjer Warszawski 280/1902: „przez Białą Siedlecką w Droblinie, W-na Przesmycka”; Słowo 1904 (adres „przez Białą Siedlecką w Droblinie”); Lubelski Dziennik Wojewódzki 1930: gm. Witulin, pow. konstantynowski; Kurjer Warszawski 78/1881: zm. 19 II 1881 w Droblinie Joanna z Cieleckich Madalińska; Uruski t. 5 / Boniecki t. 7: dawni dziedzice (Hincza?) |
+
+Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak. Szukajwarchiwach: wyszukiwarka chwilowo niedostępna („Portlety jest tymczasowo niedostępny”).

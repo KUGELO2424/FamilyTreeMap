@@ -257,3 +257,5 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 20:41 | S | Warszawa, wszystkie | Chrzanowski Rafał 1905–1923 | 0 – ślubu z Martą T.-N. (św. Andrzej 1911) nie ma w indeksie | — |
 | 30.12 20:44 | B | mazowieckie, wszystkie | Tukalska Marta 1880–1895 | 0 | — |
 | 30.12 20:53 | S | mazowieckie, wszystkie | Chrzanowski Rafał 1905–1915 | 0 | — |
+| 30.12 20:59 | S | lubelskie, wszystkie | Chrzanowski oraz Tukalska 1905–1915 | 0; parafii Leśna (Podlaska) w Genetece nie ma | — |
+| 30.12 21:01 | S | lubelskie, wszystkie | Tukalska 1900–1925 | 0 | — |

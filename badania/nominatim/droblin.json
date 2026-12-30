@@ -1,0 +1,38 @@
+{
+  "zapytanie": "Droblin, gmina Leśna Podlaska",
+  "url": "https://nominatim.openstreetmap.org/search?q=Droblin%2C+gmina+Le%C5%9Bna+Podlaska&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-30T20:01:56.937Z",
+  "wyniki": [
+    {
+      "place_id": 178544460,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2110402383,
+      "lat": "52.1389303",
+      "lon": "22.9760551",
+      "category": "place",
+      "type": "village",
+      "place_rank": 19,
+      "importance": 0.3054111172263137,
+      "addresstype": "village",
+      "name": "Droblin",
+      "display_name": "Droblin, gmina Leśna Podlaska, powiat bialski, województwo lubelskie, 21-542, Polska",
+      "address": {
+        "village": "Droblin",
+        "municipality": "gmina Leśna Podlaska",
+        "county": "powiat bialski",
+        "state": "województwo lubelskie",
+        "ISO3166-2-lvl4": "PL-06",
+        "postcode": "21-542",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.1189303",
+        "52.1589303",
+        "22.9560551",
+        "22.9960551"
+      ]
+    }
+  ]
+}

@@ -186,3 +186,19 @@ Na prośbę rodziny strony z wzmiankami o Tukalskich-Nielubowiczach zapisano w `
 - Sprawdzone wzrokowo m.in.: Konstytucje 1784 s. 35 (podpis „MATEUSZ TUKALSKI NIELUBOWICZ, Sekr. Seymowy”), Gazeta Sądowa 1885 s. 3, Goniec Krakowski 1942 nr 139 s. 3 (Hieronim w Polskim Komitecie Opiekuńczym, powiat jędrzejowski).
 
 Metryki (PTG): 2 skany aktów zgonu z Warszawy, parafia św. Aleksandra (Jan 575/1909, Leokadia 187/1911), przez link „Pobierz zdjęcie”, przerwa 60 s; lista `badania/pobieranie/metryki-tukalscy.tsv`.
+
+### Dziennik Warszawski 1825 i Kalendarzyk polityczny 1792 (30.12.2026 16:35–16:52)
+
+Każde zapytanie po `node badania/czekaj.mjs polona` (≥ 60 s).
+
+| Godzina | Zapytanie | Wynik |
+|---|---|---|
+| 16:35 | wyszukiwanie „Dziennik Warszawski 1825” | t. 2: nr 5 afd5b7eb, nr 6 e22322a4, nr 7 04cd4fb8 (+ kopie BN) |
+| 16:36–16:37 | szukanie w obiekcie (Nielubowicz, szwedzkiej) | „Skan NaN” – niedziałające |
+| 16:38 | IIIF `full/1400,` | 400 – użyto `full/max` |
+| 16:39–16:40 | nr 7, skany 145 i ostatni | spis treści: „O woynie szwedzkiey … rękopism Mateusza NIELUBOWICZA (ciąg dalszy) str. 296” |
+| 16:41–16:44 | nr 6: lista skanów, spis, skany 87 i 89 | s. 218: początek pracy |
+| 16:45–16:46 | pobranie 2 stron (`polona-tukalscy-3.tsv`) | `polona_1825_e22322a4_s218.jpg`, `polona_1825_04cd4fb8_spis.jpg` |
+| 16:48 | wyszukiwanie „Kalendarzyk polityczny 1792” | eb9b022b (1792), też roczniki 1786–1796 |
+| 16:49 | szukanie w obiekcie 1792 | brak warstwy tekstowej (hasOcrAlto=false) |
+| 16:50–16:52 | skany 250–252 (L6–L7) | woj. brzeskie lit., pow. piński 1792 – brak Tukalskich-Nielubowiczów |

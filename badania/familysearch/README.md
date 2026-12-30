@@ -56,3 +56,5 @@ Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `..
 | 30.12 21:02 | indeks: Марта Нелюбович, ojciec Александр (4158550) | 9 luźnych, żadna nie nasza |
 | 30.12 21:20 | indeks: Тукальский, ojciec Иван, matka Леокадия (kolekcja 4158550) | 132 luźnych – tylko znane wpisy (Kazimierz, Irena, Władysław, Stanisław); brak innych dzieci Jana i Leokadii |
 | 30.12 21:42 | indeks: Павлина Нелюбович (kolekcja 4158550) | 84 luźnych (Нестерович itp.) – zgonu Pauliny brak |
+| 30.12 22:08 | indeks: Тукальский, ojciec Адам (4158550) | 130 luźnych – tylko znane wpisy (Iwan, Benedykt, Aleksander, Władysław, Stanisław); dzieci Adama brak |
+| 30.12 22:09 | indeks: Антон Нелюбович (4158550) | 100 luźnych (Немерович, Нестерович, Ненабович 1820) – Antoniego T.-N. brak |

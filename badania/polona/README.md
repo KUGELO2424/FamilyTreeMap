@@ -391,3 +391,12 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 | 22:03 | KL 151/1831 (b66d70b5), skan 5 | **„Benedykt Nielubowicz Piński … Sędziowie, Urzędnicy Sądu Exdywizorskiego”, dobra Stolin** – wycinek |
 | 22:04 | KL 19/1832 (aeb7ea01), skan 7 | ta sama exdywizja, „Benedykt Nielubowicz Sędzia Exdywizor” |
 | 22:05 | KL 111/1825 (17650c48), skan 8 | **„Benedykt Nielubowicz P. Z. P. Prezydujący Exdywizor”**, majętność Krotów, pow. piński |
+
+### Linia Adama (30.12.2026 22:10–22:15)
+
+| Godz. | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 22:10 | treść: „Adam Nielubowicz” | 17 – KL 1820 (90, 104, 106 – podsędek piński; 111, 113, 115 – regent słonimski), 1822 (50), 1824 (132), 1829 (61–63 – regent słonimski), Kalendarzyk 1822, Święcki 1859, Czermiński 1922, Wiadomości SHPL 1938 |
+| 22:11–22:12 | Czermiński, Bł. Andrzej Bobola (98d338b8), skany 218–219 | **Pińsk 17 I 1808: Juljan N. deputat wywodowy, Adam N. Tukolski asesor sądu niższego** – wycinek |
+| 22:13 | KL 61/1829 (d361550f), skan 8 | Adam N. regent ziemski słonimski – inna osoba |
+| 22:14 | KL 90/1820 (bc643c57), skan 7 | Adam N. podsędek piński do exdywizji dóbr Podłuże |

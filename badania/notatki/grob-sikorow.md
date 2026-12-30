@@ -4,7 +4,7 @@ Napisy na grobie przepisał Grzegorz (30.12.2026). Cmentarza nie podał.
 
 | Napis | Kto to |
 |---|---|
-| Sikora Marianna †1.12.1937, żyła 5x lat | babka Haliny ze strony ojca (wyjaśnione niżej) |
+| SIKORA MARIANNA, ŻYŁA LAT 5? (druga cyfra nieczytelna na zdjęciu), ZM. 1. XII. 1937, z portretem w owalu | babka Haliny ze strony ojca (wyjaśnione niżej) |
 | Sikora Stanisława †1.02.1991 | matka Haliny, z d. Wójcik |
 | Sikora Stanisław †15.03.1996 | ojciec Haliny |
 | Kucharski Ryszard Józef †08.09.2020 | mąż Haliny, dziadek Grzegorza |

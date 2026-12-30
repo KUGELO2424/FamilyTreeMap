@@ -125,3 +125,9 @@ where id = 'marianna-sikora-kaim';
 update pytanie set status = 'rozwiazane',
   wynik = 'Kamień: 1.12.1937 (potwierdził Grzegorz). Akt 769/1937 (skan, odczyt ponowny): spisany 31.12.1937, zgon „wczoraj o godzinie dziesiątej”, czyli 30.12.1937. Przyjęto datę z aktu, bo spisano go dzień po zgonie; na nagrobku najpewniej błąd (np. pominięta cyfra „3” w 31 albo 30).'
 where id = 56;
+
+-- Zdjęcie tablicy od Grzegorza (30.12.2026): „SIKORA / MARIANNA / ŻYŁA LAT 5? / ZM. 1. XII. 1937”, z owalnym zdjęciem zmarłej.
+-- Miesiąc zapisany cyframi rzymskimi; druga cyfra wieku na zdjęciu nieczytelna (0, 6 albo 8?).
+update dokument set
+  tresc = tresc || '{"napis_marianny":"SIKORA / MARIANNA / ŻYŁA LAT 5? / ZM. 1. XII. 1937","zdjecie":"zdjęcie tablicy od Grzegorza, 30.12.2026 (nie w repo); owalny portret zmarłej"}'::jsonb
+where klucz = 'rodzina:grob-sikorow-kucharskich';

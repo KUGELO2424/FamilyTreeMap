@@ -14,6 +14,7 @@ from (values
   ('wierzchowiny', 51.57755, 21.18695, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: relation/3380551', 'gmina Jedlińsk'),
   ('tymienica', 51.26909, 21.68187, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: node/14211669500 (Tymienica, Tymienica Stara)', 'gmina Chotcza'),
   ('kaptur', 51.41234, 21.13640, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: relation/2427812 (Kaptur, Radom)', null),
+  ('radom-firlej', 51.45316, 21.15599, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: way/189611024 (Cmentarz Komunalny "Firlej" w Radomiu)', null),
   ('cerekiew', 51.40672, 21.05491, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: relation/3387101', 'gmina Zakrzew'),
   ('radom', 51.41673, 21.16074, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/1668045', null),
   ('kozienice', 51.58497, 21.54988, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/2649921', 'gmina Kozienice'),

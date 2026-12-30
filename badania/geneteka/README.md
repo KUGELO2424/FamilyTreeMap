@@ -221,3 +221,19 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 14:18–14:23 | skany | metryki, Cerekiew 0129d 1910 M (plik 37-40, SkM) | akt 37/1910 | w tej księdze akt 27 (pod numerem 37 w nazwie pliku) to Leszczyński × Kaczor, skorowidz 43 pozycje bez Sikorskiego – rozbieżność z księgą parafialną (porcja 63) | — |
 | 30.12 14:23 | geneteka | S, mazowieckie, Sikorski Jan × Kaim 1900–1920 | link do skanu | 1 wiersz, Cerekiew 37/1910, link do FamilySearch → obraz 110 (Marriages 1907–1922) odczytany: **ślub 4.09.1910, Jan 21 l. ur. Kierzków, rodzice robotnicy z Kaptura; Marianna 24 l.** (porcja 63) | — |
 | 30.12 14:28–14:30 | skany | Szukajwarchiwach Cerekiew 1885 (j. 2926123) skany 30, 52 | akt 143/1885 | **Marianna Kaim ur. 14.10.1885 Kierzków, ojciec Szczepan 25 l., matka Zofia z Ługowskich 19 l.** (porcja 63) | — |
+| 30.12 14:31 | geneteka | U, mazowieckie, Kucharski Józef 1910–1911 | urodzenie Józefa (7.10.1910) | kandydaci w Radomiu: 1422/1910 (Franciszek × Waleria Hernik), 1556/1910 (Franciszek × Ludwika Szczęsna, Kiedrzyn), 556/1910 (Paweł × Agata Karpeta) (porcja 64) | — |
+| 30.12 14:33–14:38 | skany | Szukajwarchiwach Radom fara U 1910 (j. 2930170) skany 276, 299 | akty 1422 i 1556 | **1422: ur. 7.10.1910, adnotacja „zm. Radom 1.05.1990, USC 893/1990” – to nasz Józef**; 1556: ur. 28.10.1910, zm. 1980 – inny (porcja 64) | — |
+| 30.12 14:34 | geneteka | S, mazowieckie, Kucharski Franciszek × Hernik 1890–1912 | ślub rodziców Józefa | brak danych | — |
+| 30.12 14:36–14:40 | geneteka | S, mazowieckie, Kucharski Franciszek 1885–1912 (str. 1–2 z 3) | ślub z Walerią | brak pary z Hernik; w Radomiu tylko 1891/187 (× Bujska) i 1901/94 (× Szczęsna) | — |
+| 30.12 14:42 | geneteka | U, mazowieckie, Kucharski × Hernik 1895–1925 | rodzeństwo Józefa | Radom 415/1905 Stanisław, 989/1907 Zofia, 1422/1910 Józef, 476/1916 Antoni (porcja 64) | — |
+| 30.12 14:44 | geneteka | S, mazowieckie, Hernik Waleria 1890–1915 | ślub Walerii | Radom 156/1893 Walerya Hernik × Jan Terlicki (Ludwik, Tekla Nosowska); **Radom 115/1913 Marianna Kucharska (Franciszek, Waleria Hernik) × Adam Kundys** | — |
+| 30.12 14:46 | geneteka | U, mazowieckie, Kucharski × Hernik 1875–1894 | urodzenie Marianny | brak (tylko 1883 Dębnica, niezwiązane) | — |
+| 30.12 14:47–14:49 | skany | Szukajwarchiwach Radom fara S+Z 1913 (j. 3407689) skany 35–36 | akt 115/1913 | **Marianna Kucharska 17 l., ur. i zam. w Radomiu, córka Franciszka i Walerii z Herników × Adam Kundys 26 l. z Trablic** (porcja 64) | — |
+| 30.12 14:48 | geneteka | S, mazowieckie, Kucharski Franciszek × Terlicka 1893–1912 | ślub wdowy Terlickiej | brak danych | — |
+| 30.12 14:50 | geneteka | U, mazowieckie, Kucharska Marianna 1894–1897 (str. 1) | urodzenie Marianny | brak w Radomiu na 1. stronie (wyniki do 1894) | — |
+| 30.12 14:52 | geneteka | U, mazowieckie, Kucharski, matka Waleria 1885–1925 (str. 1) | dzieci Walerii | w Radomiu tylko Jaworska i inne – bez Hernik | — |
+| 30.12 14:54–14:58 | geneteka | Z, mazowieckie, Kucharski Franciszek 1910–1950 (str. 1–3) | zgon Franciszka | **Radom św. Jan 584/1936 Franciszek (Józef, Magdalena Bocheńska)** | — |
+| 30.12 14:59–15:00 | skany | Szukajwarchiwach Radom fara Z 1936 (j. 26426344) skany 97, 102–108 | akt 584/1936 | **zm. 24.10.1936 Radom ul. Mleczna, ur. 1865 par. Wsola(?), żona Walerja z Herników; zgłasza Józef Kucharski, giser** (porcja 64) | — |
+| 30.12 15:01 | geneteka | U, mazowieckie, Kucharski × Bocheńska 1850–1885 | urodzenie Franciszka | brak danych | — |
+| 30.12 15:03 | geneteka | S, mazowieckie, Kucharski Józef × Bocheńska 1835–1870 | ślub dziadków Józefa | brak danych | — |
+| 30.12 15:05 | geneteka | U, mazowieckie, Kucharski Franciszek 1863–1867 | urodzenie Franciszka | 39 wierszy, żaden z ojcem Józefem – parafia Wsola chyba niezindeksowana | — |

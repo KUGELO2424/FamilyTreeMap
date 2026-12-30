@@ -1,0 +1,130 @@
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { q, rodzina } from '@/lib/db';
+import { Kafelek, Znaczek } from '@/components/Klocki';
+import { RODY, data, kolorRodu, pelneImie } from '@/lib/slowa';
+
+export const dynamic = 'force-dynamic';
+
+export async function generateMetadata({ params }) {
+  const { id } = await params;
+  const [o] = await q('select imie, nazwisko from osoba where id = $1', [id]);
+  return { title: o ? `${o.imie} ${o.nazwisko ?? ''} – drzewo rodziny` : 'Nie ma takiej osoby' };
+}
+
+export default async function Osoba({ params }) {
+  const { id } = await params;
+  const r = await rodzina();
+  const o = r.osoby.get(id);
+  if (!o) notFound();
+
+  const rodzice = (r.rodziceOsoby.get(id) ?? []).map((x) => ({ ...x, o: r.osoby.get(x.rodzic) }));
+  const dzieci = (r.dzieciOsoby.get(id) ?? []).map((x) => ({ ...x, o: r.osoby.get(x.dziecko) }));
+  const malzenstwa = r.malzenstwa.filter((m) => m.a === id || m.b === id)
+    .map((m) => ({ ...m, o: r.osoby.get(m.a === id ? m.b : m.a) })).filter((m) => m.o);
+  const rodzenstwo = [...new Set(rodzice.flatMap((x) => (r.dzieciOsoby.get(x.rodzic) ?? []).map((d) => d.dziecko)))]
+    .filter((x) => x !== id).map((x) => r.osoby.get(x));
+
+  const [dowody, pytania, ciekawostki] = await Promise.all([
+    q(`select dw.rola, dw.pewnosc, dw.uzasadnienie, d.id, d.tytul, d.rodzaj, d.rok
+         from dowod dw join dokument d on d.id = dw.dokument
+        where dw.osoba = $1 order by d.rok nulls last, d.id`, [id]),
+    q(`select * from pytanie where osoba = $1 and status = 'otwarte' order by priorytet`, [id]),
+    q(`select * from ciekawostka where osoba = $1`, [id]),
+  ]);
+
+  const k = kolorRodu(o);
+  const ur = data(o.ur_data, o.ur_rok, o.ur_okolo);
+  const zg = data(o.zg_data, o.zg_rok, o.zg_okolo);
+
+  return (
+    <>
+      <p className="podpowiedz"><Link href={`/?od=${id}`}>Zobacz przodków tej osoby w drzewie</Link></p>
+
+      <p className="etykieta">{rodzice.length ? 'Rodzice' : 'Rodziców jeszcze nie znamy'}</p>
+      {rodzice.length > 0 && (
+        <div className="pietro">{rodzice.map((x) => <Kafelek key={x.rodzic} o={x.o} />)}</div>
+      )}
+
+      <section className={`karta glowna ${k !== null ? 'r' + k : ''}`}>
+        <div className="rzad" style={{ justifyContent: 'space-between' }}>
+          <h1 style={{ margin: 0 }}>{pelneImie(o)}</h1>
+          <Znaczek p={o.pewnosc} />
+        </div>
+        <dl className="fakty">
+          <dt>Urodzenie</dt>
+          <dd>{ur ?? 'nie wiemy'}{o.ur_miejsce_nazwa ? `, ${o.ur_miejsce_nazwa}${o.ur_miejsce_pewne ? '' : ' (?)'}` : ''}</dd>
+          <dt>Śmierć</dt>
+          <dd>{o.zyje ? 'żyje' : zg ? `${zg}${o.zg_miejsce_nazwa ? `, ${o.zg_miejsce_nazwa}` : ''}` : 'nie wiemy'}</dd>
+          {o.rod.length > 0 && (<><dt>Ród</dt><dd>{o.rod.map((x) => RODY[x]?.nazwa ?? x).join(', ')}</dd></>)}
+          {malzenstwa.map((m) => (
+            <MalzenstwoWiersz key={m.id} m={m} />
+          ))}
+        </dl>
+        {o.uwagi && <p className="podpowiedz" style={{ marginTop: '1rem' }}>{o.uwagi}</p>}
+      </section>
+
+      {malzenstwa.length > 0 && (
+        <>
+          <p className="etykieta">{malzenstwa.length > 1 ? 'Małżonkowie' : o.plec === 'K' ? 'Mąż' : 'Żona'}</p>
+          <div className="pietro">{malzenstwa.map((m) => <Kafelek key={m.id} o={m.o} />)}</div>
+        </>
+      )}
+      <p className="etykieta">{dzieci.length ? 'Dzieci' : 'Dzieci nie mamy w drzewie'}</p>
+      {dzieci.length > 0 && <div className="pietro">{dzieci.map((x) => <Kafelek key={x.dziecko} o={x.o} />)}</div>}
+
+      {rodzenstwo.length > 0 && (
+        <details className="karta" style={{ marginTop: '1.5rem' }}>
+          <summary>Rodzeństwo ({rodzenstwo.length})</summary>
+          <div className="pietro" style={{ justifyContent: 'flex-start' }}>{rodzenstwo.map((x) => <Kafelek key={x.id} o={x} />)}</div>
+        </details>
+      )}
+
+      <h2>Skąd to wiemy</h2>
+      {dowody.length === 0 ? (
+        <p>Nie mamy jeszcze żadnego dokumentu o tej osobie.</p>
+      ) : (
+        <ul className="lista">
+          {dowody.map((d, i) => (
+            <li key={i} className="karta">
+              <div className="rzad" style={{ justifyContent: 'space-between' }}>
+                <Link href={`/dokumenty/${d.id}`}>{d.tytul}</Link>
+                <Znaczek p={d.pewnosc} />
+              </div>
+              <small className="podpowiedz">W dokumencie jako: {d.rola}</small>
+              <p style={{ margin: '.3rem 0 0' }}>{d.uzasadnienie}</p>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {pytania.length > 0 && (
+        <>
+          <h2>Czego jeszcze nie wiemy</h2>
+          <ul className="lista">
+            {pytania.map((p) => (
+              <li key={p.id} className="karta"><b>{p.tresc}</b>{p.jak_sprawdzic && <p className="podpowiedz">Jak sprawdzić: {p.jak_sprawdzic}</p>}</li>
+            ))}
+          </ul>
+        </>
+      )}
+
+      {ciekawostki.length > 0 && (
+        <>
+          <h2>Ciekawostki</h2>
+          <ul className="lista">{ciekawostki.map((c) => <li key={c.id} className="karta"><h3>{c.tytul}</h3><p>{c.tresc}</p></li>)}</ul>
+        </>
+      )}
+    </>
+  );
+}
+
+function MalzenstwoWiersz({ m }) {
+  const kiedy = data(m.data, m.rok);
+  return (
+    <>
+      <dt>Ślub</dt>
+      <dd>z {pelneImie(m.o)}{kiedy ? `, ${kiedy}` : ''}{m.miejsce_nazwa ? `, ${m.miejsce_nazwa}` : ''}</dd>
+    </>
+  );
+}

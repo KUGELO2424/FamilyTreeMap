@@ -1,0 +1,88 @@
+/* Jeden plik stylów według FRONT.md: jasno, ciepło, prosto. */
+:root {
+  --tlo: #f3f8fd; --karta: #fff; --tekst: #1b2b44; --cichy: #4c5d78;
+  --linia: #cfdceb; --akcent: #1a5fb4; --slonce: #ffd45e;
+  --r0: #1a5fb4; --r0t: #e3effc;
+  --r1: #7a3fa0; --r1t: #f3e8fa;
+  --r2: #1d7a46; --r2t: #e2f5e9;
+  --r3: #b4500b; --r3t: #fdeedd;
+}
+* { box-sizing: border-box; }
+html { font-size: 106.25%; }
+body { margin: 0; background: var(--tlo); color: var(--tekst); font-weight: 500; line-height: 1.5; }
+a { color: var(--akcent); font-weight: 700; }
+h1, h2, h3 { font-weight: 800; line-height: 1.2; margin: 0 0 .5rem; }
+h1 { font-size: 1.9rem; } h2 { font-size: 1.35rem; margin-top: 1.6rem; } h3 { font-size: 1.1rem; }
+p { max-width: 62ch; }
+:focus-visible { outline: 4px solid var(--slonce); outline-offset: 2px; border-radius: .4rem; }
+
+.menu { background: var(--karta); border-bottom: 5px solid var(--slonce); padding: .7rem 1rem; display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: center; }
+.logo { font-weight: 900; font-size: 1.25rem; color: var(--tekst); text-decoration: none; }
+.zakladki { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: 0; padding: 0; }
+.zakladki a { display: block; padding: .45rem 1rem; border-radius: 99px; text-decoration: none; color: var(--tekst); font-weight: 800; box-shadow: inset 0 0 0 2px var(--linia); }
+.zakladki a[aria-current="page"] { background: var(--akcent); color: #fff; box-shadow: none; }
+main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+.podpowiedz { color: var(--cichy); margin-top: 0; }
+
+.guzik { display: inline-flex; align-items: center; gap: .4rem; min-height: 3.1rem; padding: .85rem 1.4rem; border: 0; border-radius: 99px; background: var(--akcent); color: #fff; font: inherit; font-weight: 800; text-decoration: none; cursor: pointer; }
+.guzik.jasny { background: var(--karta); color: var(--tekst); box-shadow: inset 0 0 0 2px var(--linia); }
+.karta { background: var(--karta); border: 2px solid var(--linia); border-radius: 1.2rem; padding: 1rem 1.3rem; }
+.karta.glowna { border: 4px solid var(--slonce); border-radius: 1.6rem; padding: 1.3rem 1.5rem; }
+.siatka { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.rzad { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+
+/* Kafelek osoby */
+.osoba { display: flex; gap: .7rem; align-items: center; padding: .55rem .9rem .55rem .55rem; border: 2px solid var(--linia); border-radius: 1rem; background: var(--karta); text-decoration: none; color: var(--tekst); width: 15.5rem; flex: none; }
+.osoba.niepewna { border-style: dashed; }
+.osoba:hover { border-color: var(--akcent); }
+.kolko { flex: none; width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; font-weight: 900; background: var(--tlo); border: 3px solid var(--linia); }
+.osoba b { display: block; font-weight: 800; line-height: 1.2; }
+.osoba small { color: var(--cichy); font-size: .85rem; }
+.r0 { --r: var(--r0); --rt: var(--r0t); } .r1 { --r: var(--r1); --rt: var(--r1t); }
+.r2 { --r: var(--r2); --rt: var(--r2t); } .r3 { --r: var(--r3); --rt: var(--r3t); }
+[class*=" r"] .kolko, .kolko[class*="r"] { border-color: var(--r); background: var(--rt); }
+.osoba[class*=" r"] { background: var(--rt); }
+
+/* Znaczek pewności */
+.znaczek { display: inline-flex; gap: .3rem; align-items: center; padding: .15rem .65rem; border-radius: 99px; font-size: .85rem; font-weight: 800; white-space: nowrap; }
+.p-pewne { background: #dff3e6; color: #17603a; } .p-prawdo { background: #e3effc; color: #164f96; }
+.p-niepewne { background: #fdf1d6; color: #7a4a00; } .p-rodzina { background: #f3e8fa; color: #5f2f80; }
+
+/* Filtry */
+.filtry { margin: 1rem 0; } .filtry p { margin: .6rem 0 .3rem; font-weight: 800; }
+.pigulka { display: inline-flex; gap: .45rem; align-items: center; padding: .4rem .9rem; border-radius: 99px; background: var(--karta); box-shadow: inset 0 0 0 2px var(--linia); color: var(--tekst); text-decoration: none; font-weight: 800; }
+.pigulka span { background: var(--tlo); border-radius: 99px; padding: 0 .5rem; font-size: .85rem; }
+.pigulka.wybrana { background: var(--akcent); color: #fff; box-shadow: none; } .pigulka.wybrana span { background: #fff3; }
+.szukaj { display: flex; gap: .5rem; flex-wrap: wrap; } .szukaj input { flex: 1 1 14rem; font: inherit; padding: .7rem 1.1rem; border-radius: 99px; border: 2px solid var(--linia); }
+
+/* Zwijana grupa */
+details.karta { padding: 0; } details.karta > summary { list-style: none; cursor: pointer; padding: 1rem 1.3rem; font-weight: 800; display: flex; gap: .7rem; align-items: center; }
+details.karta > summary::-webkit-details-marker { display: none; }
+details.karta > summary::before { content: "+"; flex: none; width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center; background: var(--akcent); color: #fff; }
+details.karta[open] > summary::before { content: "−"; }
+details.karta > div { padding: 0 1.3rem 1.2rem; }
+
+/* Drzewo: kolumny od lewej do prawej coraz dawniej; kreski to zwykłe ramki. */
+.ramka-przewijana { overflow-x: auto; padding: 1rem .2rem 1.5rem; }
+.galaz { display: flex; align-items: center; }
+.galaz > .rodzice { display: flex; flex-direction: column; justify-content: center; gap: .8rem; padding-left: 1.6rem; margin-left: 1.6rem; position: relative; }
+.galaz > .rodzice > .galaz { position: relative; }
+.galaz > .rodzice > .galaz::before { content: ""; position: absolute; left: -1.6rem; width: 1.6rem; border-top: 3px solid var(--linia); top: 50%; }
+.galaz > .osoba-z-kreska { position: relative; }
+.galaz > .rodzice > .galaz::after { content: ""; position: absolute; left: -1.6rem; top: -.4rem; bottom: -.4rem; border-left: 3px solid var(--linia); }
+.galaz > .rodzice > .galaz:first-child::after { top: 50%; }
+.galaz > .rodzice > .galaz:last-child::after { bottom: 50%; }
+.galaz > .rodzice > .galaz:only-child::after { display: none; }
+.galaz:has(> .rodzice) > .osoba-z-kreska::after { content: ""; position: absolute; right: -1.6rem; top: 50%; width: 1.6rem; border-top: 3px solid var(--linia); }
+.wiecej-rodzicow { font-size: .85rem; padding: .3rem .8rem; min-height: 0; }
+
+.pietro { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; margin: .8rem 0; }
+.etykieta { text-align: center; color: var(--cichy); font-weight: 800; margin: 1.2rem 0 .2rem; }
+dl.fakty { display: grid; grid-template-columns: max-content 1fr; gap: .3rem 1rem; margin: .8rem 0 0; }
+dl.fakty dt { color: var(--cichy); } dl.fakty dd { margin: 0; }
+.cytat { white-space: pre-wrap; }
+table { border-collapse: collapse; width: 100%; } td, th { text-align: left; vertical-align: top; padding: .4rem .6rem; border-bottom: 1px solid var(--linia); }
+.tabela { overflow-x: auto; }
+.pusto { text-align: center; padding: 2rem; }
+.lista { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
+@media (prefers-reduced-motion: no-preference) { main { animation: pojaw .25s ease-out; } @keyframes pojaw { from { opacity: 0; } } }

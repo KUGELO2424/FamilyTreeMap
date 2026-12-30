@@ -6,6 +6,16 @@
     "db:up": "docker compose up -d --wait",
     "db:down": "docker compose stop",
     "db:build": "node db/zbuduj.mjs",
-    "db:psql": "docker exec -it drzewo-db psql -U drzewo -d drzewo"
+    "db:psql": "docker exec -it drzewo-db psql -U drzewo -d drzewo",
+    "dev": "next dev -p 3010",
+    "build": "next build",
+    "start": "next start -p 3010"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
   }
 }

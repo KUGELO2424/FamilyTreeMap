@@ -4,6 +4,8 @@ import { q, rodzina } from '@/lib/db';
 import { Kafelek, Znaczek } from '@/components/Klocki';
 import { RODY, data, kolorRodu, pelneImie } from '@/lib/slowa';
 import { GaleriaSkanow } from '@/components/Skany';
+import Zyciorys from '@/components/Zyciorys';
+import { SQL_WZMIANKI, wzmiankiZZycia } from '@/lib/zdarzenia';
 
 export const dynamic = 'force-dynamic';
 
@@ -26,13 +28,15 @@ export default async function Osoba({ params }) {
   const rodzenstwo = [...new Set(rodzice.flatMap((x) => (r.dzieciOsoby.get(x.rodzic) ?? []).map((d) => d.dziecko)))]
     .filter((x) => x !== id).map((x) => r.osoby.get(x));
 
-  const [dowody, pytania, ciekawostki] = await Promise.all([
+  const [dowody, pytania, ciekawostki, wzmiankiSurowe] = await Promise.all([
     q(`select dw.rola, dw.pewnosc, dw.uzasadnienie, d.id, d.tytul, d.rodzaj, d.rok, d.obrazy
          from dowod dw join dokument d on d.id = dw.dokument
         where dw.osoba = $1 order by d.rok nulls last, d.id`, [id]),
     q(`select * from pytanie where osoba = $1 and status = 'otwarte' order by priorytet`, [id]),
     q(`select * from ciekawostka where osoba = $1`, [id]),
+    q(`${SQL_WZMIANKI} and dw.osoba = $1`, [id]),
   ]);
+  const wzmianki = wzmiankiZZycia(wzmiankiSurowe);
 
   // Ten sam skan przy kilku rolach (np. matka i świadek) pokazujemy raz; pierwszy obraz dokumentu.
   const skany = [...new Map(dowody.filter((d) => d.obrazy?.length).map((d) => [d.obrazy[0], { id: d.id, tytul: d.tytul, src: d.obrazy[0] }])).values()];
@@ -88,6 +92,8 @@ export default async function Osoba({ params }) {
           <div className="pietro" style={{ justifyContent: 'flex-start' }}>{rodzenstwo.map((x) => <Kafelek key={x.id} o={x} />)}</div>
         </details>
       )}
+
+      <Zyciorys o={o} rodzice={rodzice} malzenstwa={malzenstwa} dzieci={dzieci} dowody={dowody} wzmianki={wzmianki} />
 
       {skany.length > 0 && (
         <>

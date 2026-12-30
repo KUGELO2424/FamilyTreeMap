@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { q } from '@/lib/db';
 import { Notatka, Znaczek } from '@/components/Klocki';
-import { zrodloSkanu } from '@/components/Skany';
+import { sciezkaSkanu, zrodloSkanu } from '@/components/Skany';
 
 export const dynamic = 'force-dynamic';
 
@@ -56,9 +56,9 @@ export default async function Dokument({ params }) {
           <p className="podpowiedz">Kliknij skan, żeby otworzyć go w pełnej wielkości i powiększyć.</p>
           {d.obrazy.map((src, i) => (
             <figure key={src} className="karta skan">
-              <a href={src} target="_blank" rel="noreferrer">
+              <a href={sciezkaSkanu(src)} target="_blank" rel="noreferrer">
                 {/* Zwykły <img> w pełnej jakości – pismo ma być czytelne. */}
-                <img src={src} alt={`Skan ${i + 1}: ${d.tytul}`} loading={i ? 'lazy' : 'eager'} />
+                <img src={sciezkaSkanu(src)} alt={`Skan ${i + 1}: ${d.tytul}`} loading={i ? 'lazy' : 'eager'} />
               </a>
               {zrodloSkanu(d.url) && <figcaption>Źródło: {zrodloSkanu(d.url)}</figcaption>}
             </figure>

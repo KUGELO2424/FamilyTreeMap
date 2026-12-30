@@ -180,3 +180,20 @@ figure.skan figcaption { margin: .5rem .3rem 0; color: var(--cichy); font-size: 
 .plansza-pole .osoba b { font-size: .92rem; line-height: 1.15; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .plansza-pole .osoba small { font-size: .78rem; }
 .plansza-pole .kolko { width: 2.3rem; height: 2.3rem; font-size: .9rem; }
+/* Oś czasu: pionowa linia, dekady jako przystanki, historia na żółtym tle. */
+.os, .os ol { list-style: none; margin: 0; padding: 0; }
+.os { border-left: 4px solid var(--linia); margin-left: .6rem; }
+.os-dekada { padding-left: 1.2rem; position: relative; }
+.os-dekada::before { content: ''; position: absolute; left: -.75rem; top: 1.85rem; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--slonce); border: 3px solid var(--karta); }
+.os-dekada h2 { margin-top: 1.4rem; }
+.os-dekada ol { display: grid; gap: .45rem; }
+.os-rodz, .os-hist { display: grid; grid-template-columns: 3.4rem 1fr; gap: .6rem; align-items: start; padding: .5rem .8rem; border-radius: .9rem; background: var(--karta); border: 2px solid var(--linia); }
+.os-rodz[class*=" r"] { border-left: 6px solid var(--r); }
+.os-hist { background: #fff8de; border-color: var(--slonce); }
+.os-hist p { margin: .2rem 0 0; max-width: none; }
+.os-rok { font-weight: 900; font-variant-numeric: tabular-nums; color: var(--cichy); }
+.os-hist .os-rok { color: var(--tekst); }
+.os-typ { display: inline-block; padding: 0 .5rem; border-radius: 99px; background: var(--rt, var(--tlo)); font-weight: 800; font-size: .8rem; }
+.os-gdzie { color: var(--cichy); font-weight: 700; }
+.zyciorys p { max-width: 70ch; }
+.zyciorys sup a { text-decoration: none; font-size: .75rem; }

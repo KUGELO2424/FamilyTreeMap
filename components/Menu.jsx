@@ -7,6 +7,7 @@ const ZAKLADKI = [
   ['/rodzina', 'Cała rodzina'],
   ['/mapa', 'Gdzie żyli'],
   ['/wedrowki', 'Wędrówki'],
+  ['/os-czasu', 'Oś czasu'],
   ['/ciekawostki', 'Ciekawostki'],
   ['/dokumenty', 'Dokumenty'],
   ['/zagadki', 'Zagadki'],

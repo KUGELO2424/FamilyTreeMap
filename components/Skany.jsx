@@ -10,11 +10,16 @@ export function zrodloSkanu(url) {
   return null;
 }
 
+// W bazie część skanów ma pełną ścieżkę (/skany/x.jpg), a część samą nazwę pliku z public/skany.
+export function sciezkaSkanu(src) {
+  return /^(\/|https?:)/.test(src) ? src : `/skany/${src}`;
+}
+
 // Miniatura skanu: kadr od lewego górnego rogu, bo tam zaczyna się strona księgi.
 export function Miniatura({ src, alt }) {
   return (
     <span className="miniatura">
-      <Image src={src} alt={alt} fill sizes="(max-width: 40rem) 100vw, 18rem" />
+      <Image src={sciezkaSkanu(src)} alt={alt} fill sizes="(max-width: 40rem) 100vw, 18rem" />
     </span>
   );
 }

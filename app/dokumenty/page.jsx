@@ -79,11 +79,11 @@ export default async function Dokumenty({ searchParams }) {
           <ul className="siatka lista">
             {widoczne.map((d) => (
               <li key={d.id}>
-                <Link href={`/dokumenty/${d.id}`} className="karta" style={{ display: 'block', height: '100%', textDecoration: 'none', color: 'inherit' }}>
-                  <small className="podpowiedz">{d.rodzaj}{d.rok ? ` · ${d.rok}` : ''}</small>
+                <Link href={`/dokumenty/${d.id}`} className="karta kafel-dokumentu">
+                  <small className="drobny">{d.rodzaj}{d.rok ? ` · ${d.rok}` : ''}</small>
                   <b style={{ display: 'block', margin: '.2rem 0 .4rem' }}>{d.tytul}</b>
                   {d.osoby.length > 0 && <small>O kim: {d.osoby.slice(0, 4).join(', ')}{d.osoby.length > 4 ? ` i ${d.osoby.length - 4} innych` : ''}</small>}
-                  <div style={{ marginTop: '.5rem' }}><Znaczek p={d.pewnosc} /></div>
+                  <div className="dol"><Znaczek p={d.pewnosc} /></div>
                 </Link>
               </li>
             ))}

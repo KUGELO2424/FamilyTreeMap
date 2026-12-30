@@ -11,7 +11,7 @@ const NAZWY_POL = {
   data: 'Data', data_aktu: 'Data aktu', data_zgonu: 'Data zgonu', data_urodzenia: 'Data urodzenia',
   pan_mlody: 'Pan młody', panna_mloda: 'Panna młoda', swiadkowie: 'Świadkowie', zapowiedzi: 'Zapowiedzi',
   dziecko: 'Dziecko', ojciec: 'Ojciec', matka: 'Matka', zmarla: 'Zmarła', zmarly: 'Zmarły', dzieci: 'Dzieci',
-  zglaszajacy: 'Zgłaszający', skan: 'Gdzie jest skan', miejscowosc: 'Miejscowość', rodzenstwo: 'Rodzeństwo',
+  zglaszajacy: 'Zgłaszający', indeks_familysearch: 'Indeks FamilySearch', indeks_geneteka: 'Indeks Geneteki', skan: 'Gdzie jest skan', miejscowosc: 'Miejscowość', rodzenstwo: 'Rodzeństwo',
 };
 
 export async function generateMetadata({ params }) {
@@ -35,7 +35,7 @@ export default async function Dokument({ params }) {
       <p className="podpowiedz"><Link href="/dokumenty">← Wszystkie dokumenty</Link></p>
       <section className="karta glowna">
         <small className="podpowiedz">{d.rodzaj}{d.rok ? ` · ${d.rok}` : ''}{d.nr_aktu ? ` · akt nr ${d.nr_aktu}` : ''}</small>
-        <h1>{d.tytul}</h1>
+        <h1 className="tytul-dokumentu">{d.tytul}</h1>
         <dl className="fakty">
           {d.parafia && (<><dt>Parafia</dt><dd>{d.parafia_nazwa ?? d.parafia}</dd></>)}
           {d.miejscowosc && (<><dt>Miejscowość</dt><dd>{d.miejscowosc}</dd></>)}
@@ -91,8 +91,21 @@ export default async function Dokument({ params }) {
   );
 }
 
+const SLOWA = {
+  slub: 'ślub', slubu: 'ślubu', ur: 'urodzenia', zg: 'zgonu', jul: '(kalendarz juliański)', chrzcil: 'chrzcił', ksiadz: 'ksiądz', ksiegi: 'księgi',
+  majatek: 'majątek', maz: 'mąż', miejscowosc: 'miejscowość', mieszkancy: 'mieszkańcy', mlodego: 'młodego', mloda: 'młoda', mlodej: 'młodej', mlody: 'młody',
+  ogloszenie: 'ogłoszenie', okreg: 'okręg', pochowek: 'pochówek', pochowanie: 'pochowanie', pozostawil: 'pozostawił', pozostawila: 'pozostawiła',
+  przedslubna: 'przedślubna', sad: 'sąd', sasiedztwo: 'sąsiedztwo', spisal: 'spisał', swiadkowie: 'świadkowie', tresc: 'treść', udzielil: 'udzielił',
+  wlasciciele: 'właściciele', zglaszajaca: 'zgłaszająca', zglaszajacy: 'zgłaszający', zmarla: 'zmarła', zmarly: 'zmarły', zona: 'żona',
+  zrodla: 'źródła', zrodlo: 'źródło', zyja: 'żyją', rodzenstwo: 'rodzeństwo', stanislawa: 'Stanisława', pinsk: 'Pińsk', familysearch: 'FamilySearch',
+  geneteka: 'Geneteki', ha: '(ha)', nr: 'nr', wladyslaw: 'Władysław', dzial: 'dział', stryjowie: 'stryjowie', liczba: 'liczba',
+};
+
 function nazwaPola(k) {
-  return NAZWY_POL[k] ?? k.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase());
+  if (NAZWY_POL[k]) return NAZWY_POL[k];
+  if (/[A-ZĄĆĘŁŃÓŚŹŻ ]/.test(k)) return k;
+  const s = k.split('_').map((w) => SLOWA[w] ?? w).join(' ');
+  return s.charAt(0).toUpperCase() + s.slice(1);
 }
 
 function jakoTekst(v) {

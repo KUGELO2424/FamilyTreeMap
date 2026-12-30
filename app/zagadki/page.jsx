@@ -24,8 +24,8 @@ export default async function Zagadki() {
                 {lista.map((p) => (
                   <li key={p.id} style={{ borderTop: '2px solid var(--linia)', paddingTop: '.6rem' }}>
                     <b>{p.tresc}</b>
-                    {p.osoba && <div><small>O kim: <Link href={`/osoba/${p.osoba}`}>{p.imie} {p.nazwisko}</Link></small></div>}
-                    {p.jak_sprawdzic && <p className="podpowiedz" style={{ margin: '.3rem 0 0' }}>Jak sprawdzić: {p.jak_sprawdzic}</p>}
+                    {p.osoba && <div className="drobny">O kim: <Link href={`/osoba/${p.osoba}`}>{p.imie} {p.nazwisko}</Link></div>}
+                    {p.jak_sprawdzic && <details className="notatki"><summary>Jak to sprawdzić</summary><p>{p.jak_sprawdzic}</p></details>}
                   </li>
                 ))}
               </ul>

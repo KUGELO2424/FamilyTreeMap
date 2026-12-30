@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import 'leaflet/dist/leaflet.css';
 
 const KOLORY = ['#1a5fb4', '#7a3fa0', '#1d7a46', '#b4500b'];
@@ -9,6 +9,7 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 
 export default function Mapa({ punkty }) {
   const el = useRef(null);
+  const [dalej, setDalej] = useState(0);
 
   useEffect(() => {
     let mapa;
@@ -36,8 +37,14 @@ export default function Mapa({ punkty }) {
           .addTo(mapa);
         granice.push([p.lat, p.lon]);
       }
-      if (granice.length === 1) mapa.setView(granice[0], 11);
-      else mapa.fitBounds(granice, { padding: [30, 30], maxZoom: 11 });
+      // Na start pokazujemy skupisko: miejsca do ~500 km od mediany; dalsze widać po pomniejszeniu.
+      const med = (i) => [...granice].map((g) => g[i]).sort((a, b) => a - b)[Math.floor(granice.length / 2)];
+      const srodek = L.latLng(med(0), med(1));
+      const blisko = granice.filter((g) => srodek.distanceTo(g) < 500000);
+      const widok = blisko.length ? blisko : granice;
+      if (widok.length === 1) mapa.setView(widok[0], 11);
+      else mapa.fitBounds(widok, { padding: [30, 30], maxZoom: 11 });
+      setDalej(granice.length - widok.length);
     });
     return () => { anulowano = true; mapa?.remove(); };
   }, [punkty]);
@@ -45,7 +52,7 @@ export default function Mapa({ punkty }) {
   return (
     <div className="karta mapa-ramka">
       <div ref={el} className="mapa" role="region" aria-label="Mapa miejsc rodziny. Pod mapą jest ta sama lista do przeczytania." />
-      <p className="podpowiedz" style={{ margin: '.5rem 0 0' }}>Powiększasz guzikami + i − w rogu mapy albo dwuklikiem.</p>
+      <p className="podpowiedz" style={{ margin: '.5rem 0 0' }}>Powiększasz guzikami + i − w rogu mapy albo dwuklikiem.{dalej > 0 && ` Jeszcze ${dalej} ${dalej === 1 ? 'miejsce leży' : dalej < 5 ? 'miejsca leżą' : 'miejsc leży'} dalej – pomniejsz mapę, żeby je zobaczyć.`}</p>
     </div>
   );
 }

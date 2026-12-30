@@ -61,7 +61,12 @@ export default async function Osoba({ params }) {
             <MalzenstwoWiersz key={m.id} m={m} />
           ))}
         </dl>
-        {o.uwagi && <p className="podpowiedz" style={{ marginTop: '1rem' }}>{o.uwagi}</p>}
+        {o.uwagi && (
+          <details className="notatki">
+            <summary>Notatki z poszukiwań</summary>
+            <p>{o.uwagi}</p>
+          </details>
+        )}
       </section>
 
       {malzenstwa.length > 0 && (
@@ -84,18 +89,17 @@ export default async function Osoba({ params }) {
       {dowody.length === 0 ? (
         <p>Nie mamy jeszcze żadnego dokumentu o tej osobie.</p>
       ) : (
+        <>
         <ul className="lista">
-          {dowody.map((d, i) => (
-            <li key={i} className="karta">
-              <div className="rzad" style={{ justifyContent: 'space-between' }}>
-                <Link href={`/dokumenty/${d.id}`}>{d.tytul}</Link>
-                <Znaczek p={d.pewnosc} />
-              </div>
-              <small className="podpowiedz">W dokumencie jako: {d.rola}</small>
-              <p style={{ margin: '.3rem 0 0' }}>{d.uzasadnienie}</p>
-            </li>
-          ))}
+          {dowody.slice(0, POKAZ).map((d, i) => <Dowod key={i} d={d} />)}
         </ul>
+        {dowody.length > POKAZ && (
+          <details className="wiecej">
+            <summary className="guzik jasny">Pokaż jeszcze {dowody.length - POKAZ}</summary>
+            <ul className="lista">{dowody.slice(POKAZ).map((d, i) => <Dowod key={i} d={d} />)}</ul>
+          </details>
+        )}
+        </>
       )}
 
       {pytania.length > 0 && (
@@ -103,7 +107,7 @@ export default async function Osoba({ params }) {
           <h2>Czego jeszcze nie wiemy</h2>
           <ul className="lista">
             {pytania.map((p) => (
-              <li key={p.id} className="karta"><b>{p.tresc}</b>{p.jak_sprawdzic && <p className="podpowiedz">Jak sprawdzić: {p.jak_sprawdzic}</p>}</li>
+              <li key={p.id} className="karta"><b>{p.tresc}</b>{p.jak_sprawdzic && <details className="notatki"><summary>Jak to sprawdzić</summary><p>{p.jak_sprawdzic}</p></details>}</li>
             ))}
           </ul>
         </>
@@ -119,12 +123,27 @@ export default async function Osoba({ params }) {
   );
 }
 
+const POKAZ = 5;
+
+function Dowod({ d }) {
+  return (
+    <li className="karta">
+      <div className="rzad" style={{ justifyContent: 'space-between' }}>
+        <Link href={`/dokumenty/${d.id}`}>{d.tytul}</Link>
+        <Znaczek p={d.pewnosc} />
+      </div>
+      <p className="drobny">W dokumencie jako: {d.rola}</p>
+      <p style={{ margin: '.3rem 0 0' }}>{d.uzasadnienie}</p>
+    </li>
+  );
+}
+
 function MalzenstwoWiersz({ m }) {
   const kiedy = data(m.data, m.rok);
   return (
     <>
       <dt>Ślub</dt>
-      <dd>z {pelneImie(m.o)}{kiedy ? `, ${kiedy}` : ''}{m.miejsce_nazwa ? `, ${m.miejsce_nazwa}` : ''}</dd>
+      <dd>{[kiedy, m.miejsce_nazwa].filter(Boolean).join(', ') || 'data nieznana'}<br /><small>{m.o.plec === 'K' ? 'żona' : 'mąż'}: {pelneImie(m.o)}</small></dd>
     </>
   );
 }

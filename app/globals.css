@@ -110,3 +110,32 @@ table { border-collapse: collapse; width: 100%; } td, th { text-align: left; ver
 .podpowiedzi button:hover, .podpowiedzi button:focus-visible { background: var(--tlo); }
 .dwie-kolumny { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
 .dwie-kolumny > * { max-width: none; }
+
+/* Poprawki po przeglądzie */
+h1 { font-size: clamp(1.5rem, 1.1rem + 2vw, 1.9rem); }
+.tytul-dokumentu { font-size: clamp(1.25rem, 1rem + 1.3vw, 1.6rem); }
+.etykieta { max-width: none; }
+.drobny { color: var(--cichy); font-size: .92rem; margin: .2rem 0 0; max-width: none; }
+details.notatki { margin-top: .8rem; }
+details.notatki > summary { cursor: pointer; color: var(--akcent); font-weight: 800; width: fit-content; }
+details.notatki > p { color: var(--cichy); font-size: .95rem; margin: .5rem 0 0; max-width: 75ch; }
+details.wiecej { margin-top: .8rem; }
+details.wiecej > summary { list-style: none; width: fit-content; cursor: pointer; }
+details.wiecej > summary::-webkit-details-marker { display: none; }
+details.wiecej[open] > summary { display: none; }
+.kafel-dokumentu { display: flex; flex-direction: column; height: 100%; text-decoration: none; color: inherit; }
+.kafel-dokumentu:hover { border-color: var(--akcent); }
+.kafel-dokumentu .dol { margin-top: auto; padding-top: .6rem; }
+.guzik.maly { min-height: 2.6rem; padding: .5rem 1.1rem; }
+@media (max-width: 40rem) {
+  .menu { padding: .5rem .8rem; gap: .4rem; }
+  .zakladki a { padding: .3rem .75rem; font-size: .95rem; }
+  main { padding-top: 1rem; }
+  dl.fakty { grid-template-columns: 1fr; gap: 0; }
+  dl.fakty dt { margin-top: .5rem; font-size: .9rem; }
+  .karta.glowna { padding: 1rem 1.1rem; }
+  .guzik { min-height: 2.8rem; padding: .65rem 1.1rem; }
+  .guzik.maly { min-height: 2.4rem; padding: .4rem .9rem; }
+  .szukaj input { flex-basis: 10rem; }
+  .plansza { height: 60vh; }
+}

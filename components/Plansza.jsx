@@ -135,10 +135,10 @@ export default function Plansza({ osoby, kreski, szer, wys, w, h, start, wybrany
       </div>
 
       <div className="rzad" style={{ margin: '.8rem 0' }}>
-        <button type="button" className="guzik jasny" onClick={() => przybliz(1.25)}>+ Większe</button>
-        <button type="button" className="guzik jasny" onClick={() => przybliz(0.8)}>− Mniejsze</button>
-        <button type="button" className="guzik jasny" onClick={calosc}>Cała plansza</button>
-        <button type="button" className="guzik jasny" onClick={() => pokaz(start, 0.85)}>Wróć na początek</button>
+        <button type="button" className="guzik jasny maly" onClick={() => przybliz(1.25)}>+ Większe</button>
+        <button type="button" className="guzik jasny maly" onClick={() => przybliz(0.8)}>− Mniejsze</button>
+        <button type="button" className="guzik jasny maly" onClick={calosc}>Cała plansza</button>
+        <button type="button" className="guzik jasny maly" onClick={() => pokaz(start, 0.85)}>Wróć na początek</button>
       </div>
 
       <div ref={okno} className="plansza" tabIndex={0} aria-label="Plansza z całą rodziną. Strzałki przesuwają, plus i minus powiększają."

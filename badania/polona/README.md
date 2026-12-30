@@ -400,3 +400,7 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 | 22:11–22:12 | Czermiński, Bł. Andrzej Bobola (98d338b8), skany 218–219 | **Pińsk 17 I 1808: Juljan N. deputat wywodowy, Adam N. Tukolski asesor sądu niższego** – wycinek |
 | 22:13 | KL 61/1829 (d361550f), skan 8 | Adam N. regent ziemski słonimski – inna osoba |
 | 22:14 | KL 90/1820 (bc643c57), skan 7 | Adam N. podsędek piński do exdywizji dóbr Podłuże |
+
+### Brakujące skany dokumentów (30.12.2026 22:30–22:40)
+
+Dokumenty z Polony, które miały tylko link, dostały stronę skanu w `public/skany/` (porcja 93). Skrypt `badania/pobieranie/polona.mjs`, lista `polona-braki-1.tsv`, przerwa 60 s, licencja „Domena Publiczna” sprawdzona przy każdym obiekcie. Pobrano 10 stron: Kuryer Litewski 1820 nr 90 i 1825 nr 111, Kalendarzyki 1818, 1822, 1825, 1828, Dzień 1909 nr 32, Żychliński t. 26 s. 151, Zbiór Orzeczeń SN 1927, Kurjer Wileński 1926 nr 202. Pominięto opracowanie z 2016 r. (prawa autorskie) i Gazetę Kaliską 1906 (w bazie tylko adres wyszukiwania).

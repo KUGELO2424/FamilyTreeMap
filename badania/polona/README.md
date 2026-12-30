@@ -372,3 +372,13 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 | 21:48 | treść: „Witold Nielubowicz” (cudzysłów) | 12: Głos Wileński 12/1928, Dziennik Wileński 152 i 221/1928, Nasz Przyjaciel 1928–1936, Przegląd Wileński 1930, Informator kościoła 1936, Kurjer Wileński 104/1936 |
 | 21:49 | Nasz Przyjaciel 17/1936 (dbce6878), skan 5 | **zm. 14 IV 1936 w Wilnie, 33 l., „pochodził z Grodna, z znanej rodziny”** – wycinek |
 | 21:51 | Kurjer Wileński 104/1936 (7058dd88), skan 2 | nekrolog od szkół w Święcianach, rodziny brak |
+
+### Kalendarzyki 1826–1830 (30.12.2026 21:55–22:00)
+
+| Godz. | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 21:55 | treść: Nielubowicz, od najstarszych, strona 2 | brak kalendarzyków 1826–1830; Kuryer Litewski 1825–1830: regenci słonimscy Ignacy, Adam i **Aloizy Tukalski Nielubowicz (58/1829)**, Benedykt (111/1825, znany) |
+| 21:56 | Kalendarzyk 1825 → „Następne wydanie” | 1828 (9ad72d8b) – roczników 1826–1827 nie ma |
+| 21:57–21:58 | 1828: szukanie „Skirmunt” (0, OCR „Skirmnnt”), „Mińska” (skan 210) | — |
+| 21:59 | 1828, skan 221 | **pow. piński bez Nielubowiczów**: sędzia Kar. Bylewski, podsędkowie Tad. Dmochowski, Jan Skirmunt; komisarz Karol Trzciński |
+| 22:00 | treść: „Kalendarzyk Wileński” | 83 – tylko roczniki 1825 i 1828 (2 egz.); 1829–1830 brak w Polonie |

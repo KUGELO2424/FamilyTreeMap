@@ -46,7 +46,7 @@ select d.id, v.osoba, v.rola, v.p::pewnosc, v.uz from (values
 update dowod set pewnosc = 'prawdopodobne'::pewnosc,
   uzasadnienie = uzasadnienie || ' [30.12.2026: obniżone – Bartoszewicz t. II s. 123 wiąże sekretarza skarbu z sprostowaniami do pamiętników Ogińskiego (po 1826), a nasz Mateusz zm. 1797; możliwy drugi Mateusz, por. wywód słonimski 1817 i pytanie 66.]'
 where osoba = 'mateusz-tukalski-nielubowicz'
-  and dokument in (select id from dokument where klucz in ('polona:kalendarzyk-polityczny:1790-1793','polona:kalendarzyk-polityczny:1794'));
+  and dokument in (select id from dokument where klucz in ('polona:kalendarzyk-polityczny:1788-1789','polona:kalendarzyk-polityczny:1790-1793','polona:kalendarzyk-polityczny:1794'));
 
 insert into ciekawostka (osoba, temat, tytul, tresc, dokument, pewnosc)
 select 'mateusz-tukalski-nielubowicz', 'Majątki i praca', 'Pomocnik królewskiego historyka',
@@ -61,3 +61,7 @@ insert into pytanie (id, osoba, tresc, jak_sprawdzic, priorytet, status) values
    'Czy sekretarz Komisji Skarbowej W. Ks. Lit. 1791–1794 to nasz Mateusz z Pińska (zm. 1797), czy inny Mateusz Tukalski Nielubowicz, który żył jeszcze po 1826 r.?',
    'Bartoszewicz (t. II s. 123) każe sekretarzowi pisać sprostowania do pamiętników Ogińskiego (Paryż 1826–27); wywód słonimski 1817 (AGAD) przypisuje sekretarza linii Wawrzyńca („nie zostawił potomstwa”); Dziennik Warszawski 1825–26 drukuje jego pracę. Sprawdzić: (1) życiorys w Orgelbrandzie t. XIX s. 361 (Sobieszczański), (2) czy sprostowania do Ogińskiego są znane (Estreicher, rękopisy Czartoryskich / Ossolineum akc. 86/68), (3) czy Mateusz z Pińska bywał w Wilnie/Grodnie 1791–94 (podpisy w aktach Komisji), (4) artykuł M. Czeppe – jak rozwiązuje tę sprzeczność.',
    1, 'otwarte');
+
+update ciekawostka set pewnosc = 'prawdopodobne'::pewnosc,
+  tresc = tresc || ' (Uwaga: Bartoszewicz każe temu sekretarzowi polemizować z pamiętnikami Ogińskiego wydanymi w 1826 r., a nasz Mateusz zmarł w 1797 – możliwe, że chodzi o innego Mateusza Tukalskiego Nielubowicza.)'
+where tytul = 'Od celnika na Niemnie do sekretarza skarbu';

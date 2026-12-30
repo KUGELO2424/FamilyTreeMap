@@ -1,0 +1,99 @@
+{
+  "zapytanie": "Młodynie",
+  "url": "https://nominatim.openstreetmap.org/search?q=M%C5%82odynie&countrycodes=pl&format=jsonv2&addressdetails=1&limit=5",
+  "pobrano": "2026-12-30T07:39:54.335Z",
+  "wyniki": [
+    {
+      "place_id": 181090843,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3581395,
+      "lat": "51.5359136",
+      "lon": "20.8797688",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.306026056337308,
+      "addresstype": "village",
+      "name": "Młodynie Górne",
+      "display_name": "Młodynie Górne, gmina Radzanów, powiat białobrzeski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Młodynie Górne",
+        "municipality": "gmina Radzanów",
+        "county": "powiat białobrzeski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.5150312",
+        "51.5451872",
+        "20.8551327",
+        "20.8947994"
+      ]
+    },
+    {
+      "place_id": 179843445,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3581394,
+      "lat": "51.5293677",
+      "lon": "20.8644841",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.30289193994832775,
+      "addresstype": "village",
+      "name": "Młodynie Dolne",
+      "display_name": "Młodynie Dolne, gmina Radzanów, powiat białobrzeski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Młodynie Dolne",
+        "municipality": "gmina Radzanów",
+        "county": "powiat białobrzeski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.5151185",
+        "51.5361309",
+        "20.8449232",
+        "20.8827549"
+      ]
+    },
+    {
+      "place_id": 179621724,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3009732470,
+      "lat": "50.5783333",
+      "lon": "22.0552778",
+      "category": "place",
+      "type": "neighbourhood",
+      "place_rank": 24,
+      "importance": 0.08005108339055464,
+      "addresstype": "neighbourhood",
+      "name": "Osiedle Młodynie",
+      "display_name": "Osiedle Młodynie, Rozwadów, Stalowa Wola, powiat stalowowolski, województwo podkarpackie, 37-464, Polska",
+      "address": {
+        "neighbourhood": "Osiedle Młodynie",
+        "suburb": "Rozwadów",
+        "town": "Stalowa Wola",
+        "county": "powiat stalowowolski",
+        "state": "województwo podkarpackie",
+        "ISO3166-2-lvl4": "PL-18",
+        "postcode": "37-464",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "50.5683333",
+        "50.5883333",
+        "22.0452778",
+        "22.0652778"
+      ]
+    }
+  ]
+}

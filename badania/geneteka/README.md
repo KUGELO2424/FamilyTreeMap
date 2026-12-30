@@ -175,3 +175,4 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 29.12 23:53 | B | mazowieckie, wszystkie | Siwierski + Dębska | 1, nie nasi | — |
 | 29.12 23:55 | S | mazowieckie, wszystkie | Bieniek Dominik + Magdalena 1845–1875 | brak danych | — |
 | 29.12 23:58 | skan | metryki, Wierzbica 1861 U (0170d), skorowidz SkU-01/SkU-02 | Klimer | brak Klimera w skorowidzu (142 akty z 1861) – Feliks urodził się raczej w innym roku lub innej parafii; w skanach Wierzbicy brak lat 1866–1871 | — |
+| 30.12 08:25–08:40 | skany | Szukajwarchiwach, AP Radom 58/156/0/1/81 (Radom św. Jan 1898, skan 281) i 58/128/0/1/51 (Bukówno 1869, skan 8) | śluby 41/1898, urodzenia 22/1869 | **Marianna Wojtal, 28 l., ur. Młodynie (par. Bukówno); Grzegorz Cielniak ur. Wierzchowiny (par. Goryń), 24 l.; akt 1869 potwierdza Mariannę** – `../skany/1898-radom-jan-M-41-cielniak-wojtal.md`, `../skany/1869-bukowno-U-22-marianna-wojtal.md` | — |

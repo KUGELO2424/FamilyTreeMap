@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Wierzchowiny, gmina Jedlińsk",
+  "url": "https://nominatim.openstreetmap.org/search?q=Wierzchowiny%2C+gmina+Jedli%C5%84sk&countrycodes=pl&format=jsonv2&addressdetails=1&limit=5",
+  "pobrano": "2026-12-30T07:39:45.183Z",
+  "wyniki": [
+    {
+      "place_id": 181081393,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3380551,
+      "lat": "51.5775536",
+      "lon": "21.1869481",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.34081317763107843,
+      "addresstype": "village",
+      "name": "Wierzchowiny",
+      "display_name": "Wierzchowiny, gmina Jedlińsk, powiat radomski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Wierzchowiny",
+        "municipality": "gmina Jedlińsk",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.5628943",
+        "51.5887200",
+        "21.1810826",
+        "21.2212364"
+      ]
+    }
+  ]
+}

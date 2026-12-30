@@ -30,6 +30,8 @@ const MIEJSCA = {
   kociszew: "Kociszew, powiat grójecki",
   bierwce: "Bierwce, powiat radomski",
   kowalkow: "Kowalków, mazowieckie",
+  mlodynie: "Młodynie",
+  wierzchowiny: "Wierzchowiny, gmina Jedlińsk",
 };
 
 const UA = "drzewo-genealogiczne-prywatne/0.1 (projekt lokalny, pojedyncze zapytania)";

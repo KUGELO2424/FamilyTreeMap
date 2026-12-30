@@ -382,3 +382,12 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 | 21:57–21:58 | 1828: szukanie „Skirmunt” (0, OCR „Skirmnnt”), „Mińska” (skan 210) | — |
 | 21:59 | 1828, skan 221 | **pow. piński bez Nielubowiczów**: sędzia Kar. Bylewski, podsędkowie Tad. Dmochowski, Jan Skirmunt; komisarz Karol Trzciński |
 | 22:00 | treść: „Kalendarzyk Wileński” | 83 – tylko roczniki 1825 i 1828 (2 egz.); 1829–1830 brak w Polonie |
+
+### Benedykt w Kuryerze Litewskim (30.12.2026 22:01–22:06)
+
+| Godz. | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 22:01 | treść: „Benedykt Nielubowicz” | 12 – Kuryer Litewski 1825 (111, 114, 115), 1831 (151–153), 1832 (18–20), po dwa egzemplarze (BN, BJ) |
+| 22:03 | KL 151/1831 (b66d70b5), skan 5 | **„Benedykt Nielubowicz Piński … Sędziowie, Urzędnicy Sądu Exdywizorskiego”, dobra Stolin** – wycinek |
+| 22:04 | KL 19/1832 (aeb7ea01), skan 7 | ta sama exdywizja, „Benedykt Nielubowicz Sędzia Exdywizor” |
+| 22:05 | KL 111/1825 (17650c48), skan 8 | **„Benedykt Nielubowicz P. Z. P. Prezydujący Exdywizor”**, majętność Krotów, pow. piński |

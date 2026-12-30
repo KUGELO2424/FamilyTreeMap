@@ -192,3 +192,8 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 09:58 | S | mazowieckie | Wojtala + Gajda 1825–1850 | 1: **Bukówno 3/1830 Jan Wojtal (Mateusz, Marta Lipiec) × Petronela Gajda (Jan, Franciszka Baczyńska)** → skan 17, j. 2925931 odczytany (porcja 49) | — |
 | 30.12 10:01 | B | mazowieckie | Wojtal 1800–1820 | 107 (50 pierwszych): **Bukówno 5/1811 Jan, Mateusz, Marta Lipiec, Młodynie** → skany 10–11 j. 2925920 odczytane; też 1811/29 Petronela (Mikołaj, Justyna Urbańska), 1812/3 Paweł (Wawrzyniec, Agata Baczeńska) (porcja 50) | — |
 | 30.12 10:03 | B | mazowieckie | Gajda, Petronela 1800–1820 | 9: **Bukówno 12/1810 Petronela, Jan, Franciszka Baczeńska** → skan 4 j. 2925920 odczytany (porcja 50) | — |
+| 30.12 10:06 | S | mazowieckie | Kucharski Józef 1920–1945 | 122 (3 strony): Radom: fara 14/1922 Józef × Marianna Gałecka (odpada, ponowny ślub 1926), **Opieki NMP 176/1923 Józef Jan × Marianna Wachnicka** (kandydat); rodzice Józef × Marianna Szewczyk (Opieki NMP 1929–30) i Józef × Marianna Świtek (fara 1932–33) (porcja 51) | — |
+| 30.12 10:13 | Z | mazowieckie | Kucharski Józef 1939–1960 | 43: **Radom Opieki NMP 16/1940 Józef (Józef, Marianna Kominek), Kiedrzyn** – kandydat; skan FS zastrzeżony (porcja 51) | — |
+| 30.12 10:15 | S | mazowieckie | Kucharski + Kominek 1890–1945 | 1 (Babice 1899, niezwiązane) | — |
+| 30.12 10:17 | Z | mazowieckie | Kucharski + Kominek 1890–1980 | 1: akt 16/1940 | — |
+| 30.12 10:19 | S | mazowieckie | Kominek Marianna 1915–1945 | 66, bez Kucharskiego (1. strona) | — |

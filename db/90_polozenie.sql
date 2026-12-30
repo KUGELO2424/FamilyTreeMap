@@ -11,6 +11,7 @@ from (values
   ('kowalkow', 51.23756, 21.39949, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3639467', 'gmina Kazanów'),
   ('mlodynie', 51.53591, 20.87977, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: relation/3581395 (Młodynie Górne)', 'gmina Radzanów'),
   ('wierzchowiny', 51.57755, 21.18695, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: relation/3380551', 'gmina Jedlińsk'),
+  ('tymienica', 51.26909, 21.68187, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-30: node/14211669500 (Tymienica, Tymienica Stara)', 'gmina Chotcza'),
   ('radom', 51.41673, 21.16074, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/1668045', null),
   ('kozienice', 51.58497, 21.54988, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/2649921', 'gmina Kozienice'),
   ('wierzbica', 51.24929, 21.07925, 'Nominatim (© OpenStreetMap, ODbL), 2026-12-29: relation/3425064', 'gmina Wierzbica'),

@@ -1,0 +1,65 @@
+[
+ {
+  "place_id": 428919330,
+  "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "node",
+  "osm_id": 14211669500,
+  "lat": "51.2690857",
+  "lon": "21.6818699",
+  "class": "information",
+  "type": "board",
+  "place_rank": 30,
+  "importance": 0.000051455710688899326,
+  "addresstype": "information",
+  "name": "Tymienica",
+  "display_name": "Tymienica, Tymienica Stara, gmina Chotcza, powiat lipski, województwo mazowieckie, 27-312, Polska",
+  "boundingbox": [
+   "51.2690357",
+   "51.2691357",
+   "21.6818199",
+   "21.6819199"
+  ]
+ },
+ {
+  "place_id": 187713295,
+  "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "relation",
+  "osm_id": 3780019,
+  "lat": "51.2671479",
+  "lon": "21.6735545",
+  "class": "boundary",
+  "type": "administrative",
+  "place_rank": 16,
+  "importance": 0.28939223170644257,
+  "addresstype": "village",
+  "name": "Tymienica Stara",
+  "display_name": "Tymienica Stara, gmina Chotcza, powiat lipski, województwo mazowieckie, Polska",
+  "boundingbox": [
+   "51.2531408",
+   "51.2745624",
+   "21.6569553",
+   "21.6829598"
+  ]
+ },
+ {
+  "place_id": 179487378,
+  "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "relation",
+  "osm_id": 3780760,
+  "lat": "51.2699944",
+  "lon": "21.6999544",
+  "class": "boundary",
+  "type": "administrative",
+  "place_rank": 16,
+  "importance": 0.2885983973306146,
+  "addresstype": "village",
+  "name": "Tymienica Nowa",
+  "display_name": "Tymienica Nowa, gmina Chotcza, powiat lipski, województwo mazowieckie, Polska",
+  "boundingbox": [
+   "51.2533086",
+   "51.2816518",
+   "21.6529427",
+   "21.7204391"
+  ]
+ }
+]

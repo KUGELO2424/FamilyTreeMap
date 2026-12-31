@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Lisów, powiat radomski",
+  "url": "https://nominatim.openstreetmap.org/search?q=Lis%C3%B3w%2C+powiat+radomski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:26.372Z",
+  "wyniki": [
+    {
+      "place_id": 181128466,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3379912,
+      "lat": "51.5151942",
+      "lon": "21.1670974",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.34223694096820295,
+      "addresstype": "village",
+      "name": "Lisów",
+      "display_name": "Lisów, gmina Jedlińsk, powiat radomski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Lisów",
+        "municipality": "gmina Jedlińsk",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.5051797",
+        "51.5378174",
+        "21.1469388",
+        "21.1921691"
+      ]
+    }
+  ]
+}

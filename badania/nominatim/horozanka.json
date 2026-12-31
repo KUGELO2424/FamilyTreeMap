@@ -1,0 +1,102 @@
+{
+  "zapytanie": "Горожанка, Тернопільська область",
+  "url": "https://nominatim.openstreetmap.org/search?q=%D0%93%D0%BE%D1%80%D0%BE%D0%B6%D0%B0%D0%BD%D0%BA%D0%B0%2C+%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C&countrycodes=ua&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:10.413Z",
+  "wyniki": [
+    {
+      "place_id": 190959581,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3166871,
+      "lat": "49.1461806",
+      "lon": "24.9213434",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 18,
+      "importance": 0.3704139248106284,
+      "addresstype": "village",
+      "name": "Horożanka",
+      "display_name": "Horożanka, Монастириська міська громада, Rejon czortkowski, Obwód tarnopolski, 48311, Ukraina",
+      "address": {
+        "village": "Horożanka",
+        "municipality": "Монастириська міська громада",
+        "district": "Rejon czortkowski",
+        "state": "Obwód tarnopolski",
+        "ISO3166-2-lvl4": "UA-61",
+        "postcode": "48311",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.1274933",
+        "49.1742492",
+        "24.8818421",
+        "24.9554421"
+      ]
+    },
+    {
+      "place_id": 190954030,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 930735531,
+      "lat": "49.1622575",
+      "lon": "24.9068140",
+      "category": "waterway",
+      "type": "stream",
+      "place_rank": 22,
+      "importance": 0.10671666819256884,
+      "addresstype": "stream",
+      "name": "Горожанка",
+      "display_name": "Горожанка, Horożanka, Монастириська міська громада, Rejon czortkowski, Obwód tarnopolski, 48311, Ukraina",
+      "address": {
+        "stream": "Горожанка",
+        "village": "Horożanka",
+        "municipality": "Монастириська міська громада",
+        "district": "Rejon czortkowski",
+        "state": "Obwód tarnopolski",
+        "ISO3166-2-lvl4": "UA-61",
+        "postcode": "48311",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.1548911",
+        "49.1685710",
+        "24.9019671",
+        "24.9103485"
+      ]
+    },
+    {
+      "place_id": 188913733,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 929864565,
+      "lat": "49.0327252",
+      "lon": "24.9677693",
+      "category": "waterway",
+      "type": "stream",
+      "place_rank": 22,
+      "importance": 0.10671666819256884,
+      "addresstype": "stream",
+      "name": "Chorożanka",
+      "display_name": "Chorożanka, Uście Zielone, Монастириська міська громада, Rejon czortkowski, Obwód tarnopolski, 48341, Ukraina",
+      "address": {
+        "stream": "Chorożanka",
+        "village": "Uście Zielone",
+        "municipality": "Монастириська міська громада",
+        "district": "Rejon czortkowski",
+        "state": "Obwód tarnopolski",
+        "ISO3166-2-lvl4": "UA-61",
+        "postcode": "48341",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.0289484",
+        "49.0345870",
+        "24.9629613",
+        "24.9744169"
+      ]
+    }
+  ]
+}

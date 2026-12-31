@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Piekarty, mazowieckie",
+  "url": "https://nominatim.openstreetmap.org/search?q=Piekarty%2C+mazowieckie&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:44.622Z",
+  "wyniki": [
+    {
+      "place_id": 180794572,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3583380,
+      "lat": "51.7115640",
+      "lon": "20.8880288",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.33029660482760953,
+      "addresstype": "village",
+      "name": "Piekarty",
+      "display_name": "Piekarty, gmina Promna, powiat białobrzeski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Piekarty",
+        "municipality": "gmina Promna",
+        "county": "powiat białobrzeski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.6969839",
+        "51.7216591",
+        "20.8771542",
+        "20.9173062"
+      ]
+    }
+  ]
+}

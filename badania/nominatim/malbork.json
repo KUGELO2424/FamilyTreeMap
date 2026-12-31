@@ -1,0 +1,99 @@
+{
+  "zapytanie": "Malbork",
+  "url": "https://nominatim.openstreetmap.org/search?q=Malbork&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:26.400Z",
+  "wyniki": [
+    {
+      "place_id": 175302503,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2603053,
+      "lat": "54.0287383",
+      "lon": "19.0393964",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.5536456664814021,
+      "addresstype": "administrative",
+      "name": "Malbork",
+      "display_name": "Malbork, powiat malborski, województwo pomorskie, 82-200, Polska",
+      "address": {
+        "administrative": "Malbork",
+        "town": "Malbork",
+        "county": "powiat malborski",
+        "state": "województwo pomorskie",
+        "ISO3166-2-lvl4": "PL-22",
+        "postcode": "82-200",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "54.0053651",
+        "54.0516495",
+        "18.9962739",
+        "19.0924282"
+      ]
+    },
+    {
+      "place_id": 175095770,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2603052,
+      "lat": "54.0358356",
+      "lon": "19.0368496",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 14,
+      "importance": 0.5536456664814021,
+      "addresstype": "town",
+      "name": "Malbork",
+      "display_name": "Malbork, powiat malborski, województwo pomorskie, 82-200, Polska",
+      "address": {
+        "town": "Malbork",
+        "county": "powiat malborski",
+        "state": "województwo pomorskie",
+        "ISO3166-2-lvl4": "PL-22",
+        "postcode": "82-200",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "54.0053651",
+        "54.0516495",
+        "18.9962739",
+        "19.0924282"
+      ]
+    },
+    {
+      "place_id": 174090756,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2690284004,
+      "lat": "54.1929958",
+      "lon": "17.8935188",
+      "category": "place",
+      "type": "hamlet",
+      "place_rank": 20,
+      "importance": 0.34328481186948456,
+      "addresstype": "hamlet",
+      "name": "Malbork",
+      "display_name": "Malbork, gmina Stężyca, powiat kartuski, województwo pomorskie, 83-322, Polska",
+      "address": {
+        "hamlet": "Malbork",
+        "municipality": "gmina Stężyca",
+        "county": "powiat kartuski",
+        "state": "województwo pomorskie",
+        "ISO3166-2-lvl4": "PL-22",
+        "postcode": "83-322",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "54.1729958",
+        "54.2129958",
+        "17.8735188",
+        "17.9135188"
+      ]
+    }
+  ]
+}

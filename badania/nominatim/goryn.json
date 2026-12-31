@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Goryń, powiat radomski",
+  "url": "https://nominatim.openstreetmap.org/search?q=Gory%C5%84%2C+powiat+radomski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:28.115Z",
+  "wyniki": [
+    {
+      "place_id": 180947536,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3354250,
+      "lat": "51.5400992",
+      "lon": "21.2670262",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.3090170114439377,
+      "addresstype": "village",
+      "name": "Goryń",
+      "display_name": "Goryń, gmina Jastrzębia, powiat radomski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Goryń",
+        "municipality": "gmina Jastrzębia",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.5306971",
+        "51.5602777",
+        "21.2491306",
+        "21.3072558"
+      ]
+    }
+  ]
+}

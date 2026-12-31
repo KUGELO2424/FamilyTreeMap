@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Seredzice, gmina Iłża",
+  "url": "https://nominatim.openstreetmap.org/search?q=Seredzice%2C+gmina+I%C5%82%C5%BCa&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:58.692Z",
+  "wyniki": [
+    {
+      "place_id": 181308730,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3437432,
+      "lat": "51.1562350",
+      "lon": "21.1703609",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.34397419227863374,
+      "addresstype": "village",
+      "name": "Seredzice",
+      "display_name": "Seredzice, gmina Iłża, powiat radomski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Seredzice",
+        "municipality": "gmina Iłża",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.1254628",
+        "51.1745891",
+        "21.0902438",
+        "21.2108095"
+      ]
+    }
+  ]
+}

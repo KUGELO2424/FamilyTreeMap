@@ -1,0 +1,97 @@
+{
+  "zapytanie": "Лешча",
+  "url": "https://nominatim.openstreetmap.org/search?q=%D0%9B%D0%B5%D1%88%D1%87%D0%B0&countrycodes=by&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:38:14.668Z",
+  "wyniki": [
+    {
+      "place_id": 172255241,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1052221617,
+      "lat": "52.1203695",
+      "lon": "26.1233533",
+      "category": "place",
+      "type": "quarter",
+      "place_rank": 20,
+      "importance": 0.13339516975661858,
+      "addresstype": "quarter",
+      "name": "Лешча",
+      "display_name": "Лешча, Цэнтральны, Pińsk, Obwód brzeski, Białoruś",
+      "address": {
+        "quarter": "Лешча",
+        "suburb": "Цэнтральны",
+        "city": "Pińsk",
+        "state": "Obwód brzeski",
+        "ISO3166-2-lvl4": "BY-BR",
+        "country": "Białoruś",
+        "country_code": "by"
+      },
+      "boundingbox": [
+        "52.1169468",
+        "52.1236712",
+        "26.1176642",
+        "26.1279104"
+      ]
+    },
+    {
+      "place_id": 171220803,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7590080,
+      "lat": "54.2441677",
+      "lon": "30.4946238",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 20,
+      "importance": 0.13337833447775996,
+      "addresstype": "hamlet",
+      "name": "Лешча",
+      "display_name": "Лешча, Славенскі сельскі Савет, rejon szkłowski, Obwód mohylewski, Białoruś",
+      "address": {
+        "hamlet": "Лешча",
+        "city": "Славенскі сельскі Савет",
+        "county": "rejon szkłowski",
+        "state": "Obwód mohylewski",
+        "ISO3166-2-lvl4": "BY-MA",
+        "country": "Białoruś",
+        "country_code": "by"
+      },
+      "boundingbox": [
+        "54.2436429",
+        "54.2445348",
+        "30.4920816",
+        "30.4977512"
+      ]
+    },
+    {
+      "place_id": 171625660,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7492475,
+      "lat": "54.3887977",
+      "lon": "30.4200175",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 20,
+      "importance": 0.13336833524071104,
+      "addresstype": "hamlet",
+      "name": "Лешча",
+      "display_name": "Лешча, Зубаўскі сельскі Савет, rejon orszański, Obwód witebski, Białoruś",
+      "address": {
+        "hamlet": "Лешча",
+        "city": "Зубаўскі сельскі Савет",
+        "county": "rejon orszański",
+        "state": "Obwód witebski",
+        "ISO3166-2-lvl4": "BY-VI",
+        "country": "Białoruś",
+        "country_code": "by"
+      },
+      "boundingbox": [
+        "54.3843438",
+        "54.3928900",
+        "30.4162931",
+        "30.4275155"
+      ]
+    }
+  ]
+}

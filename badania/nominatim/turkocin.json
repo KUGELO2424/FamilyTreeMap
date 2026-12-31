@@ -1,0 +1,38 @@
+{
+  "zapytanie": "Туркотин, Львівська область",
+  "url": "https://nominatim.openstreetmap.org/search?q=%D0%A2%D1%83%D1%80%D0%BA%D0%BE%D1%82%D0%B8%D0%BD%2C+%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C&countrycodes=ua&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:12.006Z",
+  "wyniki": [
+    {
+      "place_id": 191340998,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 337546399,
+      "lat": "49.7498700",
+      "lon": "24.4363400",
+      "category": "place",
+      "type": "village",
+      "place_rank": 19,
+      "importance": 0.41383259701480163,
+      "addresstype": "village",
+      "name": "Turkocin",
+      "display_name": "Turkocin, Глинянська міська громада, Rejon lwowski, Obwód lwowski, 80725, Ukraina",
+      "address": {
+        "village": "Turkocin",
+        "municipality": "Глинянська міська громада",
+        "district": "Rejon lwowski",
+        "state": "Obwód lwowski",
+        "ISO3166-2-lvl4": "UA-46",
+        "postcode": "80725",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.7298700",
+        "49.7698700",
+        "24.4163400",
+        "24.4563400"
+      ]
+    }
+  ]
+}

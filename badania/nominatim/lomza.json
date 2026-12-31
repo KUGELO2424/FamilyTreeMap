@@ -1,0 +1,64 @@
+{
+  "zapytanie": "Łomża",
+  "url": "https://nominatim.openstreetmap.org/search?q=%C5%81om%C5%BCa&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:35:57.890Z",
+  "wyniki": [
+    {
+      "place_id": 178170645,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3094356,
+      "lat": "53.1824307",
+      "lon": "22.0521838",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.5606531479137928,
+      "addresstype": "administrative",
+      "name": "Łomża",
+      "display_name": "Łomża, województwo podlaskie, Polska",
+      "address": {
+        "administrative": "Łomża",
+        "city": "Łomża",
+        "state": "województwo podlaskie",
+        "ISO3166-2-lvl4": "PL-20",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "53.1428996",
+        "53.2222435",
+        "22.0111571",
+        "22.1065965"
+      ]
+    },
+    {
+      "place_id": 178052013,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2670362,
+      "lat": "53.1750699",
+      "lon": "22.0727551",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 12,
+      "importance": 0.5606531479137928,
+      "addresstype": "city",
+      "name": "Łomża",
+      "display_name": "Łomża, województwo podlaskie, Polska",
+      "address": {
+        "city": "Łomża",
+        "state": "województwo podlaskie",
+        "ISO3166-2-lvl4": "PL-20",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "53.1428996",
+        "53.2222435",
+        "22.0111571",
+        "22.1065965"
+      ]
+    }
+  ]
+}

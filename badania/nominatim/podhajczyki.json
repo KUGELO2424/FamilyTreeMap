@@ -1,0 +1,68 @@
+{
+  "zapytanie": "Підгайчики, Львівська область",
+  "url": "https://nominatim.openstreetmap.org/search?q=%D0%9F%D1%96%D0%B4%D0%B3%D0%B0%D0%B9%D1%87%D0%B8%D0%BA%D0%B8%2C+%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C&countrycodes=ua&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:19.239Z",
+  "wyniki": [
+    {
+      "place_id": 191057418,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 337546201,
+      "lat": "49.7542530",
+      "lon": "24.4856490",
+      "category": "place",
+      "type": "village",
+      "place_rank": 19,
+      "importance": 0.4164918895942647,
+      "addresstype": "village",
+      "name": "Podhajczyki",
+      "display_name": "Podhajczyki, Глинянська міська громада, Rejon lwowski, Obwód lwowski, 80726, Ukraina",
+      "address": {
+        "village": "Podhajczyki",
+        "municipality": "Глинянська міська громада",
+        "district": "Rejon lwowski",
+        "state": "Obwód lwowski",
+        "ISO3166-2-lvl4": "UA-46",
+        "postcode": "80726",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.7342530",
+        "49.7742530",
+        "24.4656490",
+        "24.5056490"
+      ]
+    },
+    {
+      "place_id": 188214179,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6836777,
+      "lat": "49.6503220",
+      "lon": "23.5109120",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 18,
+      "importance": 0.3915604223356184,
+      "addresstype": "village",
+      "name": "Podhajczyki",
+      "display_name": "Podhajczyki, Рудківська міська громада, Rejon samborski, Obwód lwowski, Ukraina",
+      "address": {
+        "village": "Podhajczyki",
+        "municipality": "Рудківська міська громада",
+        "district": "Rejon samborski",
+        "state": "Obwód lwowski",
+        "ISO3166-2-lvl4": "UA-46",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.6404536",
+        "49.6555667",
+        "23.5004416",
+        "23.5214725"
+      ]
+    }
+  ]
+}

@@ -70,6 +70,8 @@ const pods = docker([
    select 'małżeństwa', count(*) from malzenstwo union all
    select 'dokumenty', count(*) from dokument union all
    select 'dowody', count(*) from dowod union all
+   select 'pobyty (praca, mieszkanie…)', count(*) from pobyt union all
+   select 'miejsca BEZ położenia na mapie', count(*) from miejsce where lat is null union all
    select 'otwarte pytania', count(*) from pytanie where status = 'otwarte' union all
    select 'najstarszy znany rok urodzenia', min(ur_rok) from osoba`,
 ]);

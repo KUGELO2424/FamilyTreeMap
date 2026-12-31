@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Wrzos, gmina Przytyk, powiat radomski",
+  "url": "https://nominatim.openstreetmap.org/search?q=Wrzos%2C+gmina+Przytyk%2C+powiat+radomski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:35:45.535Z",
+  "wyniki": [
+    {
+      "place_id": 181190209,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3428180,
+      "lat": "51.4603410",
+      "lon": "20.8310812",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.33113623856093605,
+      "addresstype": "village",
+      "name": "Wrzos",
+      "display_name": "Wrzos, gmina Przytyk, powiat radomski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Wrzos",
+        "municipality": "gmina Przytyk",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.4565218",
+        "51.4756999",
+        "20.8125316",
+        "20.8490479"
+      ]
+    }
+  ]
+}

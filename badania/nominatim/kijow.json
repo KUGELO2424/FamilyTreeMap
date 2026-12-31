@@ -1,0 +1,65 @@
+{
+  "zapytanie": "Київ",
+  "url": "https://nominatim.openstreetmap.org/search?q=%D0%9A%D0%B8%D1%97%D0%B2&countrycodes=ua&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:29.727Z",
+  "wyniki": [
+    {
+      "place_id": 434461179,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 421866,
+      "lat": "50.4500336",
+      "lon": "30.5241361",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 8,
+      "importance": 0.7858116068463067,
+      "addresstype": "city",
+      "name": "Kijów",
+      "display_name": "Kijów, Ukraina",
+      "address": {
+        "city": "Kijów",
+        "ISO3166-2-lvl4": "UA-30",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "50.2132422",
+        "50.5908142",
+        "30.2361453",
+        "30.8263593"
+      ]
+    },
+    {
+      "place_id": 61837025,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 337667657,
+      "lat": "47.8671228",
+      "lon": "31.0179572",
+      "category": "place",
+      "type": "hamlet",
+      "place_rank": 20,
+      "importance": 0.37958691803318917,
+      "addresstype": "hamlet",
+      "name": "Київ",
+      "display_name": "Київ, Прибузька сільська громада, Rejon wozniesieński, Obwód mikołajowski, 56419, Ukraina",
+      "address": {
+        "hamlet": "Київ",
+        "municipality": "Прибузька сільська громада",
+        "county": "Rejon wozniesieński",
+        "state": "Obwód mikołajowski",
+        "ISO3166-2-lvl4": "UA-48",
+        "postcode": "56419",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "47.8471228",
+        "47.8871228",
+        "30.9979572",
+        "31.0379572"
+      ]
+    }
+  ]
+}

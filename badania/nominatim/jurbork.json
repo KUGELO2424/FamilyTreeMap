@@ -1,0 +1,38 @@
+{
+  "zapytanie": "Jurbarkas",
+  "url": "https://nominatim.openstreetmap.org/search?q=Jurbarkas&countrycodes=lt&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:36.687Z",
+  "wyniki": [
+    {
+      "place_id": 171815728,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 1606241,
+      "lat": "55.0777077",
+      "lon": "22.7646945",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.4974259699306747,
+      "addresstype": "town",
+      "name": "Jurbork",
+      "display_name": "Jurbork, Jurbarko miesto seniūnija, Samorząd rejonu jurborckiego, Okręg tauroski, Litwa",
+      "address": {
+        "town": "Jurbork",
+        "county": "Jurbarko miesto seniūnija",
+        "state_district": "Samorząd rejonu jurborckiego",
+        "ISO3166-2-lvl5": "LT-12",
+        "state": "Okręg tauroski",
+        "ISO3166-2-lvl4": "LT-TA",
+        "country": "Litwa",
+        "country_code": "lt"
+      },
+      "boundingbox": [
+        "55.0589629",
+        "55.1006038",
+        "22.7020149",
+        "22.7896276"
+      ]
+    }
+  ]
+}

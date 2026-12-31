@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Grotów, powiat grójecki",
+  "url": "https://nominatim.openstreetmap.org/search?q=Grot%C3%B3w%2C+powiat+gr%C3%B3jecki&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:42.582Z",
+  "wyniki": [
+    {
+      "place_id": 180857894,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6634801,
+      "lat": "51.8094594",
+      "lon": "20.8435509",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.33029660482760953,
+      "addresstype": "village",
+      "name": "Grotów",
+      "display_name": "Grotów, gmina Belsk Duży, powiat grójecki, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Grotów",
+        "municipality": "gmina Belsk Duży",
+        "county": "powiat grójecki",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.8044687",
+        "51.8197380",
+        "20.8261289",
+        "20.8505014"
+      ]
+    }
+  ]
+}

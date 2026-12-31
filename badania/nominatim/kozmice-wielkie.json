@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Koźmice Wielkie, gmina Wieliczka",
+  "url": "https://nominatim.openstreetmap.org/search?q=Ko%C5%BAmice+Wielkie%2C+gmina+Wieliczka&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:53.740Z",
+  "wyniki": [
+    {
+      "place_id": 187464557,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3330128,
+      "lat": "49.9489700",
+      "lon": "20.0372400",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.3726646801410257,
+      "addresstype": "village",
+      "name": "Koźmice Wielkie",
+      "display_name": "Koźmice Wielkie, gmina Wieliczka, powiat wielicki, województwo małopolskie, Polska",
+      "address": {
+        "village": "Koźmice Wielkie",
+        "municipality": "gmina Wieliczka",
+        "county": "powiat wielicki",
+        "state": "województwo małopolskie",
+        "ISO3166-2-lvl4": "PL-12",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "49.9277707",
+        "49.9634410",
+        "20.0041288",
+        "20.0527554"
+      ]
+    }
+  ]
+}

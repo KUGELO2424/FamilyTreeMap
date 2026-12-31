@@ -88,6 +88,21 @@ create table malzenstwo (
   check (a <> b)
 );
 
+-- Gdzie ktoś był poza urodzeniem, ślubem i śmiercią: mieszkał, pracował, uczył się, służył, siedział.
+-- Z tego korzystają mapy „Gdzie żyli” i „Wędrówki”.
+create table pobyt (
+  id serial primary key,
+  osoba text not null references osoba on delete cascade,
+  miejsce text not null references miejsce,
+  rok_od int,
+  rok_do int,
+  rodzaj text not null check (rodzaj in ('mieszkanie','praca','nauka','sluzba','wiezienie','pochowek','inne')),
+  opis text,                      -- krótko, do pokazania: „nauczyciel szkoły ludowej”
+  pewnosc pewnosc not null,
+  zrodlo text,                    -- skąd wiemy (dokument, porcja)
+  check (rok_do is null or rok_od is null or rok_do >= rok_od)
+);
+
 create table dokument (
   id serial primary key,
   klucz text unique not null,     -- np. skan:wierzbica:1925:U:123, rodzina:drzewo.txt:2026-12-29

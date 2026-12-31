@@ -1,0 +1,70 @@
+{
+  "zapytanie": "Бібрка, Львівська область",
+  "url": "https://nominatim.openstreetmap.org/search?q=%D0%91%D1%96%D0%B1%D1%80%D0%BA%D0%B0%2C+%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C&countrycodes=ua&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:07.068Z",
+  "wyniki": [
+    {
+      "place_id": 190811518,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3725875,
+      "lat": "49.6375667",
+      "lon": "24.2973942",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 18,
+      "importance": 0.507252715302971,
+      "addresstype": "town",
+      "name": "Bóbrka",
+      "display_name": "Bóbrka, Бібрська міська громада, Rejon lwowski, Obwód lwowski, 81220, Ukraina",
+      "address": {
+        "town": "Bóbrka",
+        "municipality": "Бібрська міська громада",
+        "district": "Rejon lwowski",
+        "state": "Obwód lwowski",
+        "ISO3166-2-lvl4": "UA-46",
+        "postcode": "81220",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.6229410",
+        "49.6459221",
+        "24.2728307",
+        "24.3108657"
+      ]
+    },
+    {
+      "place_id": 191091151,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2502065,
+      "lat": "49.6508653",
+      "lon": "24.2790391",
+      "category": "boundary",
+      "type": "historic",
+      "place_rank": 25,
+      "importance": 0.2791651820367976,
+      "addresstype": "historic",
+      "name": "Бібрська міська рада",
+      "display_name": "Бібрська міська рада, Bóbrka, Бібрська міська громада, Rejon lwowski, Obwód lwowski, 81220, Ukraina",
+      "address": {
+        "historic": "Бібрська міська рада",
+        "town": "Bóbrka",
+        "municipality": "Бібрська міська громада",
+        "district": "Rejon lwowski",
+        "state": "Obwód lwowski",
+        "ISO3166-2-lvl4": "UA-46",
+        "postcode": "81220",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.6202435",
+        "49.6824532",
+        "24.2523028",
+        "24.3108657"
+      ]
+    }
+  ]
+}

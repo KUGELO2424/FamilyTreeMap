@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Kusze, gmina Harasiuki, powiat niżański",
+  "url": "https://nominatim.openstreetmap.org/search?q=Kusze%2C+gmina+Harasiuki%2C+powiat+ni%C5%BCa%C5%84ski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:35:50.506Z",
+  "wyniki": [
+    {
+      "place_id": 179768180,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6853860,
+      "lat": "50.4662232",
+      "lon": "22.4385653",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.3035308770567123,
+      "addresstype": "village",
+      "name": "Kusze",
+      "display_name": "Kusze, gmina Harasiuki, powiat niżański, województwo podkarpackie, Polska",
+      "address": {
+        "village": "Kusze",
+        "municipality": "gmina Harasiuki",
+        "county": "powiat niżański",
+        "state": "województwo podkarpackie",
+        "ISO3166-2-lvl4": "PL-18",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "50.4440335",
+        "50.4725533",
+        "22.4199457",
+        "22.4652285"
+      ]
+    }
+  ]
+}

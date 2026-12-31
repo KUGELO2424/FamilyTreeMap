@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Lesiów, mazowieckie",
+  "url": "https://nominatim.openstreetmap.org/search?q=Lesi%C3%B3w%2C+mazowieckie&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:59.532Z",
+  "wyniki": [
+    {
+      "place_id": 180708957,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3354018,
+      "lat": "51.4724315",
+      "lon": "21.2111473",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.3047903492217065,
+      "addresstype": "village",
+      "name": "Lesiów",
+      "display_name": "Lesiów, gmina Jastrzębia, powiat radomski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Lesiów",
+        "municipality": "gmina Jastrzębia",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.4619792",
+        "51.4812899",
+        "21.1936255",
+        "21.2265003"
+      ]
+    }
+  ]
+}

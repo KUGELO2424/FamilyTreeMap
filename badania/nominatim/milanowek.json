@@ -1,0 +1,68 @@
+{
+  "zapytanie": "Milanówek",
+  "url": "https://nominatim.openstreetmap.org/search?q=Milan%C3%B3wek&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:44.083Z",
+  "wyniki": [
+    {
+      "place_id": 177363690,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 336619,
+      "lat": "52.1237684",
+      "lon": "20.6693297",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.49026558458181707,
+      "addresstype": "administrative",
+      "name": "Milanówek",
+      "display_name": "Milanówek, powiat grodziski, województwo mazowieckie, 05-822, Polska",
+      "address": {
+        "administrative": "Milanówek",
+        "town": "Milanówek",
+        "county": "powiat grodziski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "05-822",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.0993869",
+        "52.1500725",
+        "20.6365221",
+        "20.7041621"
+      ]
+    },
+    {
+      "place_id": 177331874,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2907538,
+      "lat": "52.1261593",
+      "lon": "20.6640587",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 14,
+      "importance": 0.49026558458181707,
+      "addresstype": "town",
+      "name": "Milanówek",
+      "display_name": "Milanówek, powiat grodziski, województwo mazowieckie, 05-822, Polska",
+      "address": {
+        "town": "Milanówek",
+        "county": "powiat grodziski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "05-822",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.0993869",
+        "52.1500725",
+        "20.6365221",
+        "20.7041621"
+      ]
+    }
+  ]
+}

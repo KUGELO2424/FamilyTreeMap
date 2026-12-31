@@ -1,0 +1,38 @@
+{
+  "zapytanie": "Toustobaby",
+  "url": "https://nominatim.openstreetmap.org/search?q=Toustobaby&countrycodes=ua&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:39:07.348Z",
+  "wyniki": [
+    {
+      "place_id": 190284201,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3166779,
+      "lat": "49.1361713",
+      "lon": "25.0054464",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 18,
+      "importance": 0.4361207158289741,
+      "addresstype": "village",
+      "name": "Toustobaby",
+      "display_name": "Toustobaby, Монастириська міська громада, Rejon czortkowski, Obwód tarnopolski, 48312, Ukraina",
+      "address": {
+        "village": "Toustobaby",
+        "municipality": "Монастириська міська громада",
+        "district": "Rejon czortkowski",
+        "state": "Obwód tarnopolski",
+        "ISO3166-2-lvl4": "UA-61",
+        "postcode": "48312",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.1166151",
+        "49.1651593",
+        "24.9685930",
+        "25.0341034"
+      ]
+    }
+  ]
+}

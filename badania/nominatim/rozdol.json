@@ -1,0 +1,101 @@
+{
+  "zapytanie": "Розділ, Львівська область",
+  "url": "https://nominatim.openstreetmap.org/search?q=%D0%A0%D0%BE%D0%B7%D0%B4%D1%96%D0%BB%2C+%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C&countrycodes=ua&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:35:52.114Z",
+  "wyniki": [
+    {
+      "place_id": 191157407,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3969628,
+      "lat": "49.4612894",
+      "lon": "24.0600196",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 18,
+      "importance": 0.4431969160164717,
+      "addresstype": "town",
+      "name": "Rozdół",
+      "display_name": "Rozdół, Новороздільська міська громада, Rejon stryjski, Obwód lwowski, 81650, Ukraina",
+      "address": {
+        "town": "Rozdół",
+        "municipality": "Новороздільська міська громада",
+        "district": "Rejon stryjski",
+        "state": "Obwód lwowski",
+        "ISO3166-2-lvl4": "UA-46",
+        "postcode": "81650",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.4550420",
+        "49.4734775",
+        "24.0495929",
+        "24.0876646"
+      ]
+    },
+    {
+      "place_id": 191103602,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2525845,
+      "lat": "49.4778906",
+      "lon": "24.0769967",
+      "category": "boundary",
+      "type": "historic",
+      "place_rank": 25,
+      "importance": 0.22274623325780465,
+      "addresstype": "historic",
+      "name": "Роздільська селищна рада",
+      "display_name": "Роздільська селищна рада, Rozdół, Новороздільська міська громада, Rejon stryjski, Obwód lwowski, 81650, Ukraina",
+      "address": {
+        "historic": "Роздільська селищна рада",
+        "town": "Rozdół",
+        "municipality": "Новороздільська міська громада",
+        "district": "Rejon stryjski",
+        "state": "Obwód lwowski",
+        "ISO3166-2-lvl4": "UA-46",
+        "postcode": "81650",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.4514374",
+        "49.5041753",
+        "24.0439832",
+        "24.1044661"
+      ]
+    },
+    {
+      "place_id": 191254815,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7986130,
+      "lat": "49.4696071",
+      "lon": "24.1386133",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 18,
+      "importance": 0.4763187189984269,
+      "addresstype": "town",
+      "name": "Nowy Rozdół",
+      "display_name": "Nowy Rozdół, Новороздільська міська громада, Rejon stryjski, Obwód lwowski, 81652, Ukraina",
+      "address": {
+        "town": "Nowy Rozdół",
+        "municipality": "Новороздільська міська громада",
+        "district": "Rejon stryjski",
+        "state": "Obwód lwowski",
+        "ISO3166-2-lvl4": "UA-46",
+        "postcode": "81652",
+        "country": "Ukraina",
+        "country_code": "ua"
+      },
+      "boundingbox": [
+        "49.4326364",
+        "49.5206620",
+        "24.0876191",
+        "24.1573478"
+      ]
+    }
+  ]
+}

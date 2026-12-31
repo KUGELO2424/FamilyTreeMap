@@ -1,0 +1,99 @@
+{
+  "zapytanie": "Cieszyn",
+  "url": "https://nominatim.openstreetmap.org/search?q=Cieszyn&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:31.354Z",
+  "wyniki": [
+    {
+      "place_id": 187441423,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2816525,
+      "lat": "49.7557676",
+      "lon": "18.6562313",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.5732939909475773,
+      "addresstype": "administrative",
+      "name": "Cieszyn",
+      "display_name": "Cieszyn, powiat cieszyński, województwo śląskie, 43-400, Polska",
+      "address": {
+        "administrative": "Cieszyn",
+        "town": "Cieszyn",
+        "county": "powiat cieszyński",
+        "state": "województwo śląskie",
+        "ISO3166-2-lvl4": "PL-24",
+        "postcode": "43-400",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "49.7185972",
+        "49.7929643",
+        "18.5970661",
+        "18.7058145"
+      ]
+    },
+    {
+      "place_id": 184233360,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2413313,
+      "lat": "49.7488623",
+      "lon": "18.6334308",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 14,
+      "importance": 0.5732939909475773,
+      "addresstype": "town",
+      "name": "Cieszyn",
+      "display_name": "Cieszyn, powiat cieszyński, województwo śląskie, 43-400, Polska",
+      "address": {
+        "town": "Cieszyn",
+        "county": "powiat cieszyński",
+        "state": "województwo śląskie",
+        "ISO3166-2-lvl4": "PL-24",
+        "postcode": "43-400",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "49.7185972",
+        "49.7929643",
+        "18.5970661",
+        "18.7058145"
+      ]
+    },
+    {
+      "place_id": 184306195,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 692625425,
+      "lat": "51.4160409",
+      "lon": "17.5678842",
+      "category": "place",
+      "type": "village",
+      "place_rank": 19,
+      "importance": 0.33557113795112237,
+      "addresstype": "village",
+      "name": "Cieszyn",
+      "display_name": "Cieszyn, gmina Sośnie, powiat ostrowski, województwo wielkopolskie, 63-435, Polska",
+      "address": {
+        "village": "Cieszyn",
+        "municipality": "gmina Sośnie",
+        "county": "powiat ostrowski",
+        "state": "województwo wielkopolskie",
+        "ISO3166-2-lvl4": "PL-30",
+        "postcode": "63-435",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.3960409",
+        "51.4360409",
+        "17.5478842",
+        "17.5878842"
+      ]
+    }
+  ]
+}

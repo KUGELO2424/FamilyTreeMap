@@ -1,0 +1,35 @@
+{
+  "zapytanie": "Dresden",
+  "url": "https://nominatim.openstreetmap.org/search?q=Dresden&countrycodes=de&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:42.463Z",
+  "wyniki": [
+    {
+      "place_id": 424630968,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 191645,
+      "lat": "51.0493286",
+      "lon": "13.7381437",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 12,
+      "importance": 0.7441063589631615,
+      "addresstype": "city",
+      "name": "Drezno",
+      "display_name": "Drezno, Saksonia, Niemcy",
+      "address": {
+        "city": "Drezno",
+        "state": "Saksonia",
+        "ISO3166-2-lvl4": "DE-SN",
+        "country": "Niemcy",
+        "country_code": "de"
+      },
+      "boundingbox": [
+        "50.9749317",
+        "51.1776864",
+        "13.5793237",
+        "13.9660626"
+      ]
+    }
+  ]
+}

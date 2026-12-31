@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Wielogóra, gmina Jedlińsk, powiat radomski",
+  "url": "https://nominatim.openstreetmap.org/search?q=Wielog%C3%B3ra%2C+gmina+Jedli%C5%84sk%2C+powiat+radomski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:35:38.591Z",
+  "wyniki": [
+    {
+      "place_id": 181477593,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3379904,
+      "lat": "51.4680980",
+      "lon": "21.1373439",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.34397419227863374,
+      "addresstype": "village",
+      "name": "Wielogóra",
+      "display_name": "Wielogóra, gmina Jedlińsk, powiat radomski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Wielogóra",
+        "municipality": "gmina Jedlińsk",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.4540695",
+        "51.4812948",
+        "21.1167026",
+        "21.1622495"
+      ]
+    }
+  ]
+}

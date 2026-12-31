@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { q, rodzina, KORZEN } from '@/lib/db';
+import { q, rodzina, KORZENIE } from '@/lib/db';
 import { FiltrRodow } from '@/components/Klocki';
 import { RODY } from '@/lib/slowa';
 import { wedrowki } from '@/lib/wedrowki';
@@ -17,7 +17,7 @@ export default async function Wedrowki({ searchParams }) {
   const [r, miejsca] = await Promise.all([rodzina(), q(`select id, nazwa, lat, lon from miejsce`)]);
   const pm = new Map(miejsca.map((m) => [m.id, { nazwa: m.nazwa, lat: m.lat === null ? null : Number(m.lat), lon: m.lon === null ? null : Number(m.lon) }]));
   const nazwa = (id) => pm.get(id)?.nazwa ?? id;
-  const { strzalki, drogi } = wedrowki(r, KORZEN);
+  const { strzalki, drogi } = wedrowki(r, KORZENIE);
 
   const wszystkie = strzalki
     .filter((s) => pm.get(s.skad)?.lat !== null && pm.get(s.dokad)?.lat !== null && pm.has(s.skad) && pm.has(s.dokad))
@@ -36,7 +36,7 @@ export default async function Wedrowki({ searchParams }) {
   return (
     <>
       <h1>Wędrówki</h1>
-      <p className="podpowiedz">Strzałki pokazują, skąd dokąd przenosili się nasi przodkowie w linii prostej. Rok przy strzałce to pierwszy ślad w nowym miejscu. Kropkowana strzałka znaczy „jeszcze nie na pewno”.</p>
+      <p className="podpowiedz">Strzałki pokazują, skąd dokąd przenosili się nasi przodkowie w linii prostej (Grzegorza, a u Nowotarskich – Jacka): urodzenia, śluby, praca, mieszkanie, śmierć. Rok przy strzałce to pierwszy ślad w nowym miejscu. Kropkowana strzałka znaczy „jeszcze nie na pewno”.</p>
 
       <div className="filtry">
         <FiltrRodow wybrany={rod} adres={(k) => (k ? `/wedrowki?rod=${k}` : '/wedrowki')} liczba={(k) => (k ? ileRodu(k) : wszystkie.length)} />

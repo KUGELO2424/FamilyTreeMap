@@ -23,6 +23,7 @@ export default async function Osoba({ params }) {
 
   const rodzice = (r.rodziceOsoby.get(id) ?? []).map((x) => ({ ...x, o: r.osoby.get(x.rodzic) }));
   const dzieci = (r.dzieciOsoby.get(id) ?? []).map((x) => ({ ...x, o: r.osoby.get(x.dziecko) }));
+  const pobyty = [...(r.pobytyOsoby.get(id) ?? [])].sort((a, b) => (a.rok_od ?? a.rok_do ?? 9999) - (b.rok_od ?? b.rok_do ?? 9999));
   const malzenstwa = r.malzenstwa.filter((m) => m.a === id || m.b === id)
     .map((m) => ({ ...m, o: r.osoby.get(m.a === id ? m.b : m.a) })).filter((m) => m.o);
   const rodzenstwo = [...new Set(rodzice.flatMap((x) => (r.dzieciOsoby.get(x.rodzic) ?? []).map((d) => d.dziecko)))]
@@ -82,6 +83,9 @@ export default async function Osoba({ params }) {
           {malzenstwa.map((m) => (
             <MalzenstwoWiersz key={m.id} m={m} />
           ))}
+          {pobyty.length > 0 && (<><dt>Gdzie bywał{o.plec === 'K' ? 'a' : ''}</dt><dd>{pobyty.map((p, i) => (
+            <span key={p.id}>{i > 0 && '; '}<Link href={`/mapa#${p.miejsce}`}>{p.miejsce_nazwa}</Link>{p.rok_od || p.rok_do ? ` ${p.rok_od && p.rok_do && p.rok_do !== p.rok_od ? `${p.rok_od}–${p.rok_do}` : p.rok_od ?? `do ${p.rok_do}`}` : ''}{p.opis ? ` – ${p.opis}` : ''}{p.pewnosc !== 'pewne' && ' (?)'}</span>
+          ))}</dd></>)}
         </dl>
         {o.uwagi && (
           <details className="notatki">

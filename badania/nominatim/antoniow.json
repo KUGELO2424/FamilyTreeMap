@@ -1,0 +1,39 @@
+{
+  "zapytanie": "Antoniów, gmina Jedlińsk",
+  "url": "https://nominatim.openstreetmap.org/search?q=Antoni%C3%B3w%2C+gmina+Jedli%C5%84sk&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:03.619Z",
+  "wyniki": [
+    {
+      "place_id": 180971056,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3009688011,
+      "lat": "51.4577778",
+      "lon": "21.1233333",
+      "category": "place",
+      "type": "hamlet",
+      "place_rank": 20,
+      "importance": 0.1333833348592355,
+      "addresstype": "hamlet",
+      "name": "Antoniów",
+      "display_name": "Antoniów, Wielogóra, gmina Jedlińsk, powiat radomski, województwo mazowieckie, 26-617, Polska",
+      "address": {
+        "hamlet": "Antoniów",
+        "village": "Wielogóra",
+        "municipality": "gmina Jedlińsk",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "26-617",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.4377778",
+        "51.4777778",
+        "21.1033333",
+        "21.1433333"
+      ]
+    }
+  ]
+}

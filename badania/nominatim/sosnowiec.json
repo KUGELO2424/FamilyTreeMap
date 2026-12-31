@@ -1,0 +1,96 @@
+{
+  "zapytanie": "Sosnowiec",
+  "url": "https://nominatim.openstreetmap.org/search?q=Sosnowiec&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:34.739Z",
+  "wyniki": [
+    {
+      "place_id": 190881524,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2816601,
+      "lat": "50.2712401",
+      "lon": "19.2155628",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 14,
+      "importance": 0.588083290062776,
+      "addresstype": "administrative",
+      "name": "Sosnowiec",
+      "display_name": "Sosnowiec, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska",
+      "address": {
+        "administrative": "Sosnowiec",
+        "state_district": "Górnośląsko-Zagłębiowska Metropolia",
+        "state": "województwo śląskie",
+        "ISO3166-2-lvl4": "PL-24",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "50.2255221",
+        "50.3169440",
+        "19.0713127",
+        "19.3179524"
+      ]
+    },
+    {
+      "place_id": 183225208,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2003806,
+      "lat": "50.2780834",
+      "lon": "19.1342944",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 12,
+      "importance": 0.588083290062776,
+      "addresstype": "city",
+      "name": "Sosnowiec",
+      "display_name": "Sosnowiec, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska",
+      "address": {
+        "city": "Sosnowiec",
+        "state_district": "Górnośląsko-Zagłębiowska Metropolia",
+        "state": "województwo śląskie",
+        "ISO3166-2-lvl4": "PL-24",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "50.2255221",
+        "50.3169440",
+        "19.0713127",
+        "19.3179524"
+      ]
+    },
+    {
+      "place_id": 179974114,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 12141063,
+      "lat": "51.8851473",
+      "lon": "19.5743028",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.33935777253266924,
+      "addresstype": "village",
+      "name": "Sosnowiec",
+      "display_name": "Sosnowiec, gmina Stryków, powiat zgierski, województwo łódzkie, 95-010, Polska",
+      "address": {
+        "village": "Sosnowiec",
+        "municipality": "gmina Stryków",
+        "county": "powiat zgierski",
+        "state": "województwo łódzkie",
+        "ISO3166-2-lvl4": "PL-10",
+        "postcode": "95-010",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.8767527",
+        "51.8919846",
+        "19.5576128",
+        "19.5928219"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "zapytanie": "Skaszewo, powiat pułtuski",
+  "url": "https://nominatim.openstreetmap.org/search?q=Skaszewo%2C+powiat+pu%C5%82tuski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:40.330Z",
+  "wyniki": [
+    {
+      "place_id": 178015893,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 16086615,
+      "lat": "52.7256276",
+      "lon": "20.8551677",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.3411720307708333,
+      "addresstype": "village",
+      "name": "Skaszewo Włościańskie",
+      "display_name": "Skaszewo Włościańskie, gmina Gzy, powiat pułtuski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Skaszewo Włościańskie",
+        "municipality": "gmina Gzy",
+        "county": "powiat pułtuski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.7116265",
+        "52.7460860",
+        "20.8414567",
+        "20.8767952"
+      ]
+    },
+    {
+      "place_id": 177287200,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 16086614,
+      "lat": "52.7383995",
+      "lon": "20.8634047",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.34045234732906265,
+      "addresstype": "village",
+      "name": "Nowe Skaszewo",
+      "display_name": "Nowe Skaszewo, gmina Gzy, powiat pułtuski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Nowe Skaszewo",
+        "municipality": "gmina Gzy",
+        "county": "powiat pułtuski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.7305791",
+        "52.7497534",
+        "20.8535144",
+        "20.8917890"
+      ]
+    }
+  ]
+}

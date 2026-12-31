@@ -1,0 +1,38 @@
+{
+  "zapytanie": "Laszki, gmina Laszki, powiat jarosławski",
+  "url": "https://nominatim.openstreetmap.org/search?q=Laszki%2C+gmina+Laszki%2C+powiat+jaros%C5%82awski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:35:47.189Z",
+  "wyniki": [
+    {
+      "place_id": 178871469,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 6725292,
+      "lat": "50.0216300",
+      "lon": "22.9009300",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.31461790426364866,
+      "addresstype": "village",
+      "name": "Laszki",
+      "display_name": "Laszki, gmina Laszki, powiat jarosławski, województwo podkarpackie, 34-543, Polska",
+      "address": {
+        "village": "Laszki",
+        "municipality": "gmina Laszki",
+        "county": "powiat jarosławski",
+        "state": "województwo podkarpackie",
+        "ISO3166-2-lvl4": "PL-18",
+        "postcode": "34-543",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "49.9916870",
+        "50.0509366",
+        "22.8608485",
+        "22.9488685"
+      ]
+    }
+  ]
+}

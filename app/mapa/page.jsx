@@ -8,20 +8,24 @@ export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Gdzie żyli – drzewo rodziny' };
 
 const CO = { ur: 'urodzenie', zg: 'śmierć', slub: 'ślub' };
+const lata = (od, d) => (od && d && d !== od ? `${od}–${d}` : od ?? (d ? `do ${d}` : null));
 
 export default async function GdzieZyli({ searchParams }) {
   const sp = await searchParams;
   const rod = RODY[sp.rod] ? sp.rod : null;
 
-  // Każde zdarzenie z miejscem: urodzenie, śmierć, ślub.
+  // Każde zdarzenie z miejscem: urodzenie, śmierć, ślub, a do tego pobyty (praca, mieszkanie, nauka…).
   const [miejsca, zdarzenia] = await Promise.all([
     q(`select id, nazwa, rodzaj, gmina, powiat, kraj, lat, lon from miejsce where lat is not null`),
-    q(`select o.ur_miejsce as miejsce, 'ur' as co, o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, o.ur_rok as rok from osoba o where o.ur_miejsce is not null
+    q(`select o.ur_miejsce as miejsce, 'ur' as co, o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, o.ur_rok as rok, null::int as rok_do, null as opis from osoba o where o.ur_miejsce is not null
        union all
-       select o.zg_miejsce, 'zg', o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, o.zg_rok from osoba o where o.zg_miejsce is not null
+       select o.zg_miejsce, 'zg', o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, o.zg_rok, null, null from osoba o where o.zg_miejsce is not null
        union all
-       select m.miejsce, 'slub', o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, m.rok
-         from malzenstwo m join osoba o on o.id in (m.a, m.b) where m.miejsce is not null`),
+       select m.miejsce, 'slub', o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, m.rok, null, null
+         from malzenstwo m join osoba o on o.id in (m.a, m.b) where m.miejsce is not null
+       union all
+       select p.miejsce, 'pobyt', o.id, o.imie, o.nazwisko, o.nazwisko_rodowe, o.rod, p.rok_od, p.rok_do, coalesce(p.opis, p.rodzaj)
+         from pobyt p join osoba o on o.id = p.osoba`),
   ]);
 
   const punkty = miejsca.map((m) => {
@@ -33,7 +37,10 @@ export default async function GdzieZyli({ searchParams }) {
     const osoby = new Map();
     for (const z of tu) {
       const o = osoby.get(z.id) ?? { id: z.id, imie: pelneImie(z), co: [] };
-      o.co.push(z.rok ? `${CO[z.co]} ${z.rok}` : CO[z.co]);
+      const kiedy = lata(z.rok, z.rok_do);
+      const co = z.co === 'pobyt' ? z.opis : CO[z.co];
+      // Opis pobytu czasem już ma rok („od ok. 1909”) – wtedy nie powtarzamy.
+      o.co.push(kiedy && !(z.co === 'pobyt' && co?.includes(String(z.rok ?? z.rok_do))) ? `${co} ${kiedy}` : co);
       osoby.set(z.id, o);
     }
     return {
@@ -50,7 +57,7 @@ export default async function GdzieZyli({ searchParams }) {
   return (
     <>
       <h1>Gdzie żyli</h1>
-      <p className="podpowiedz">Każda kropka to miejsce, gdzie ktoś z rodziny się urodził, wziął ślub albo zmarł. Kliknij kropkę, żeby zobaczyć kto.</p>
+      <p className="podpowiedz">Każda kropka to miejsce, gdzie ktoś z rodziny się urodził, wziął ślub, zmarł, mieszkał, pracował albo się uczył. Kliknij kropkę, żeby zobaczyć kto.</p>
 
       <div className="filtry">
         <FiltrRodow wybrany={rod} adres={(k) => (k ? `/mapa?rod=${k}` : '/mapa')} liczba={(k) => (k ? ileRodu(k) : punkty.length)} wszystkie="Cała rodzina" />

@@ -1,0 +1,99 @@
+{
+  "zapytanie": "Krzyżanowice, Polska",
+  "url": "https://nominatim.openstreetmap.org/search?q=Krzy%C5%BCanowice%2C+Polska&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:00.436Z",
+  "wyniki": [
+    {
+      "place_id": 180569923,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3437160,
+      "lat": "51.1964571",
+      "lon": "21.2281179",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.34828651904433494,
+      "addresstype": "village",
+      "name": "Krzyżanowice",
+      "display_name": "Krzyżanowice, gmina Iłża, powiat radomski, województwo mazowieckie, 27-103, Polska",
+      "address": {
+        "village": "Krzyżanowice",
+        "municipality": "gmina Iłża",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "27-103",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.1825295",
+        "51.2183094",
+        "21.2108073",
+        "21.2642912"
+      ]
+    },
+    {
+      "place_id": 178088485,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 13342546,
+      "lat": "50.0076286",
+      "lon": "20.4406591",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.3425880974885877,
+      "addresstype": "village",
+      "name": "Krzyżanowice",
+      "display_name": "Krzyżanowice, gmina Bochnia, powiat bocheński, województwo małopolskie, Polska",
+      "address": {
+        "village": "Krzyżanowice",
+        "municipality": "gmina Bochnia",
+        "county": "powiat bocheński",
+        "state": "województwo małopolskie",
+        "ISO3166-2-lvl4": "PL-12",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "50.0047937",
+        "50.0149437",
+        "20.4333545",
+        "20.4532362"
+      ]
+    },
+    {
+      "place_id": 183560868,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 19355437,
+      "lat": "49.9827279",
+      "lon": "18.2684128",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.34008951795700365,
+      "addresstype": "village",
+      "name": "Krzyżanowice",
+      "display_name": "Krzyżanowice, gmina Krzyżanowice, powiat raciborski, województwo śląskie, 47-450, Polska",
+      "address": {
+        "village": "Krzyżanowice",
+        "municipality": "gmina Krzyżanowice",
+        "county": "powiat raciborski",
+        "state": "województwo śląskie",
+        "ISO3166-2-lvl4": "PL-24",
+        "postcode": "47-450",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "49.9646344",
+        "50.0003420",
+        "18.2426128",
+        "18.2959361"
+      ]
+    }
+  ]
+}

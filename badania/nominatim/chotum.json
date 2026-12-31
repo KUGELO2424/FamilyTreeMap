@@ -1,0 +1,38 @@
+{
+  "zapytanie": "Chotum",
+  "url": "https://nominatim.openstreetmap.org/search?q=Chotum&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:38:09.733Z",
+  "wyniki": [
+    {
+      "place_id": 178007961,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1867757861,
+      "lat": "52.8881930",
+      "lon": "20.4657073",
+      "category": "place",
+      "type": "village",
+      "place_rank": 19,
+      "importance": 0.3425880974885877,
+      "addresstype": "village",
+      "name": "Chotum",
+      "display_name": "Chotum, gmina Ciechanów, powiat ciechanowski, województwo mazowieckie, 06-452, Polska",
+      "address": {
+        "village": "Chotum",
+        "municipality": "gmina Ciechanów",
+        "county": "powiat ciechanowski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "postcode": "06-452",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "52.8681930",
+        "52.9081930",
+        "20.4457073",
+        "20.4857073"
+      ]
+    }
+  ]
+}

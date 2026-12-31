@@ -1,0 +1,101 @@
+{
+  "zapytanie": "Гарадзішча, Пінскі раён",
+  "url": "https://nominatim.openstreetmap.org/search?q=%D0%93%D0%B0%D1%80%D0%B0%D0%B4%D0%B7%D1%96%D1%88%D1%87%D0%B0%2C+%D0%9F%D1%96%D0%BD%D1%81%D0%BA%D1%96+%D1%80%D0%B0%D1%91%D0%BD&countrycodes=by&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:07.654Z",
+  "wyniki": [
+    {
+      "place_id": 172522620,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7467281,
+      "lat": "52.1658223",
+      "lon": "26.2723404",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 20,
+      "importance": 0.205345191009919,
+      "addresstype": "village",
+      "name": "Horodyszcze",
+      "display_name": "Horodyszcze, Гарадзішчанскі сельскі Савет, rejon piński, Obwód brzeski, Białoruś",
+      "address": {
+        "village": "Horodyszcze",
+        "city": "Гарадзішчанскі сельскі Савет",
+        "county": "rejon piński",
+        "state": "Obwód brzeski",
+        "ISO3166-2-lvl4": "BY-BR",
+        "country": "Białoruś",
+        "country_code": "by"
+      },
+      "boundingbox": [
+        "52.1602260",
+        "52.1761168",
+        "26.2654646",
+        "26.2804405"
+      ]
+    },
+    {
+      "place_id": 172242418,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7467283,
+      "lat": "52.1751732",
+      "lon": "26.2614541",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 20,
+      "importance": 0.17283327415591612,
+      "addresstype": "village",
+      "name": "Horodyszcze",
+      "display_name": "Horodyszcze, Гарадзішчанскі сельскі Савет, rejon piński, Obwód brzeski, 225731, Białoruś",
+      "address": {
+        "village": "Horodyszcze",
+        "city": "Гарадзішчанскі сельскі Савет",
+        "county": "rejon piński",
+        "state": "Obwód brzeski",
+        "ISO3166-2-lvl4": "BY-BR",
+        "postcode": "225731",
+        "country": "Białoruś",
+        "country_code": "by"
+      },
+      "boundingbox": [
+        "52.1694477",
+        "52.1786954",
+        "26.2430870",
+        "26.2749449"
+      ]
+    },
+    {
+      "place_id": 171737835,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 9924972802,
+      "lat": "52.1757016",
+      "lon": "26.2627879",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 0.00003096284428163604,
+      "addresstype": "highway",
+      "name": "Гарадзішча",
+      "display_name": "Гарадзішча, Лунінецкая вуліца, Horodyszcze, Гарадзішчанскі сельскі Савет, rejon piński, Obwód brzeski, 225731, Białoruś",
+      "address": {
+        "highway": "Гарадзішча",
+        "road": "Лунінецкая вуліца",
+        "village": "Horodyszcze",
+        "city": "Гарадзішчанскі сельскі Савет",
+        "county": "rejon piński",
+        "state": "Obwód brzeski",
+        "ISO3166-2-lvl4": "BY-BR",
+        "postcode": "225731",
+        "country": "Białoruś",
+        "country_code": "by"
+      },
+      "boundingbox": [
+        "52.1756516",
+        "52.1757516",
+        "26.2627379",
+        "26.2628379"
+      ]
+    }
+  ]
+}

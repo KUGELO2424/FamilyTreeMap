@@ -1,0 +1,37 @@
+{
+  "zapytanie": "Kowala, gmina Kowala, powiat radomski",
+  "url": "https://nominatim.openstreetmap.org/search?q=Kowala%2C+gmina+Kowala%2C+powiat+radomski&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:37:02.029Z",
+  "wyniki": [
+    {
+      "place_id": 180839173,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3417376,
+      "lat": "51.3246477",
+      "lon": "21.0702786",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.32076214465567665,
+      "addresstype": "village",
+      "name": "Kowala-Stępocina",
+      "display_name": "Kowala-Stępocina, gmina Kowala, powiat radomski, województwo mazowieckie, Polska",
+      "address": {
+        "village": "Kowala-Stępocina",
+        "municipality": "gmina Kowala",
+        "county": "powiat radomski",
+        "state": "województwo mazowieckie",
+        "ISO3166-2-lvl4": "PL-14",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "51.3025821",
+        "51.3438978",
+        "21.0496451",
+        "21.0958215"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "zapytanie": "Пагост Загародскі, Пінскі раён",
+  "url": "https://nominatim.openstreetmap.org/search?q=%D0%9F%D0%B0%D0%B3%D0%BE%D1%81%D1%82+%D0%97%D0%B0%D0%B3%D0%B0%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D1%96%2C+%D0%9F%D1%96%D0%BD%D1%81%D0%BA%D1%96+%D1%80%D0%B0%D1%91%D0%BD&countrycodes=by&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:02.836Z",
+  "wyniki": [
+    {
+      "place_id": 171874041,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7467268,
+      "lat": "52.3241894",
+      "lon": "26.3468500",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 20,
+      "importance": 0.2681408123538118,
+      "addresstype": "village",
+      "name": "Pohost Zahorodzki",
+      "display_name": "Pohost Zahorodzki, Загародскі сельскі Савет, rejon piński, Obwód brzeski, Białoruś",
+      "address": {
+        "village": "Pohost Zahorodzki",
+        "city": "Загародскі сельскі Савет",
+        "county": "rejon piński",
+        "state": "Obwód brzeski",
+        "ISO3166-2-lvl4": "BY-BR",
+        "country": "Białoruś",
+        "country_code": "by"
+      },
+      "boundingbox": [
+        "52.3190749",
+        "52.3290800",
+        "26.3396689",
+        "26.3523495"
+      ]
+    },
+    {
+      "place_id": 172182023,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 25136533,
+      "lat": "52.3241647",
+      "lon": "26.3472440",
+      "category": "place",
+      "type": "village",
+      "place_rank": 19,
+      "importance": 0.14670166857404435,
+      "addresstype": "village",
+      "name": "Пагост Загародскі",
+      "display_name": "Пагост Загародскі, Загародскі сельскі Савет, rejon piński, Obwód brzeski, Białoruś",
+      "address": {
+        "village": "Пагост Загародскі",
+        "city": "Загародскі сельскі Савет",
+        "county": "rejon piński",
+        "state": "Obwód brzeski",
+        "ISO3166-2-lvl4": "BY-BR",
+        "country": "Białoruś",
+        "country_code": "by"
+      },
+      "boundingbox": [
+        "52.3190749",
+        "52.3290800",
+        "26.3396689",
+        "26.3523495"
+      ]
+    }
+  ]
+}

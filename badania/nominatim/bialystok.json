@@ -1,0 +1,94 @@
+{
+  "zapytanie": "Białystok",
+  "url": "https://nominatim.openstreetmap.org/search?q=Bia%C5%82ystok&countrycodes=pl&format=jsonv2&addressdetails=1&limit=3",
+  "pobrano": "2026-12-31T19:36:09.259Z",
+  "wyniki": [
+    {
+      "place_id": 177832907,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 1429268,
+      "lat": "53.1323980",
+      "lon": "23.1591679",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 12,
+      "importance": 0.6547640607525402,
+      "addresstype": "city",
+      "name": "Białystok",
+      "display_name": "Białystok, województwo podlaskie, Polska",
+      "address": {
+        "city": "Białystok",
+        "state": "województwo podlaskie",
+        "ISO3166-2-lvl4": "PL-20",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "53.0665968",
+        "53.1885990",
+        "23.0657911",
+        "23.2471983"
+      ]
+    },
+    {
+      "place_id": 178150639,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2910925,
+      "lat": "53.1275050",
+      "lon": "23.1470509",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.6547640607525402,
+      "addresstype": "administrative",
+      "name": "Białystok",
+      "display_name": "Białystok, powiat białostocki, województwo podlaskie, Polska",
+      "address": {
+        "administrative": "Białystok",
+        "county": "powiat białostocki",
+        "state": "województwo podlaskie",
+        "ISO3166-2-lvl4": "PL-20",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "53.0665968",
+        "53.1885990",
+        "23.0657911",
+        "23.2471983"
+      ]
+    },
+    {
+      "place_id": 178877831,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7111409,
+      "lat": "50.4928426",
+      "lon": "23.9402125",
+      "category": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.31353539144981896,
+      "addresstype": "village",
+      "name": "Białystok",
+      "display_name": "Białystok, gmina Dołhobyczów, powiat hrubieszowski, województwo lubelskie, Polska",
+      "address": {
+        "village": "Białystok",
+        "municipality": "gmina Dołhobyczów",
+        "county": "powiat hrubieszowski",
+        "state": "województwo lubelskie",
+        "ISO3166-2-lvl4": "PL-06",
+        "country": "Polska",
+        "country_code": "pl"
+      },
+      "boundingbox": [
+        "50.4763357",
+        "50.5041594",
+        "23.9104216",
+        "23.9855707"
+      ]
+    }
+  ]
+}

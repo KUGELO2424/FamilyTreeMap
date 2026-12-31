@@ -149,3 +149,16 @@ z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczyt
   - małżeństwa: 1916 = 26420255; 1917 = 26420144; 1918 = 26417499; 1919 = 26417465 / 26417395; 1920 = 26417355; 1921 = 26417284; 1922 = 26416749; 1923 = 26416719; 1924 = 26416695; 1925 = 26416657; 1926 = 26413753; 1927 = 26413572; 1928 = 26424086; 1929 = 26424079;
   - zgony: 1916 = 26420223; 1917 = 26422787; 1918 = 26422767; 1919 = 26422717 / 26422694; 1920 = 26422664; 1921 = 26422640; 1922 = 26422608; 1923 = 26427744; 1924 = 26427719; 1925 = 26427689; 1926 = 26427662; 1927 = 26427587; 1928 = 26427564; 1929 = 26427542.
 - Do zrobienia: Franciszka 249/1894 (lata 1879–1894 bez skanów), Józef 1415/1903, zgony Adama 862/1905 i Jana 762/1906.
+
+## Porcja 104 – dzieci Franciszka i Katarzyny z Bulskich (31.12.2026)
+
+- **Józef, ur. 1415/1903** (AP Radom 58/156/0/1/90, jedn. 2930152, skan 264): ur. 22.10/4.11.1903 o północy; ojciec Franciszek, robotnik, 33 l.;
+  matka Katarzyna z Bulskich, 32 l.; świadkowie Antoni Jakowski (?), Karol Łutkowski (?); chrzestni **Sylwester Kucharski** i Agrypina (?) Jakowska;
+  chrzcił ks. Kołaczewski (?). → `public/skany/radom-jan_1903_U_1415.jpg`. Sylwester Kucharski – nowy trop (brat/kuzyn Franciszka?).
+- **Zgon 862/1905** (58/156/0/1/97, jedn. 2930159, skan 170 – zgony po ok. 10 aktów na skan, skan 160 = akty 756–765):
+  zm. 20.08/2.09.1905 „Józef” (w treści), 2 l., syn Franciszka i Katarzyny z Bulskich. Margines i Geneteka: „Adam” – pomyłka,
+  to Józef z 1903 r. → `public/skany/radom-jan_1905_Z_862.jpg`.
+- **Zgon 762/1906** (58/156/0/1/99, jedn. 2930161, skan 171; skan 150 = akty 546–555): Jan, 6 l. (ur. ok. 1900), zm. 8/21.09.1906
+  (Geneteka: 21.10 – błąd); zgłaszał m.in. Jan Marcinek (?) – chrzestny Marianny 1896. → `public/skany/radom-jan_1906_Z_762.jpg`.
+- Geneteka U Radom św. Jan „Kucharski Jan” 1897–1902: brak urodzenia Jana (ok. 1900) – może ochrzczony gdzie indziej lub błąd w indeksie.
+- Franciszka 249/1894 – tylko indeks (ur. 9.03.1894), rocznik 1894 bez skanów.

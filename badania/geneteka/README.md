@@ -286,3 +286,4 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 31.12 ~14:10 | S | mazowieckie, wszystkie | Hernik Waleria 1885–1910 | 2; Radom 156/1893 Jan Terlicki × Walerya Hernik (Ludwik, Tekla Nosowska); Kaszów 2/1896 (inna) | — |
 | 31.12 ~14:13 | S | mazowieckie, wszystkie | Terlicka Waleria 1894–1910 | 1, nie nasza (Hadynów 1901) – brak drugiego ślubu Walerii w indeksach | — |
 - 2026-12-31 10:32–10:52 – Wsola (rid 5759 U 1794–1872, 4 strony; rid 5760 S 1815–1868; Bocheński U 1825–1860 near=1, S 1840–1868), przerwy ≥120 s. Wyciągi: wyniki/U-wsola-kucharski-1794-1872.md, wyniki/S-wsola-kucharski-1815-1868.md. Porcja 97.
+| 31.12 ~12:33 | B | Radom św. Jan | Kucharski Jan 1897–1902 | 1 (Józef × Maryanna Szewczyk 33/1902 – nie nasz); urodzenia Jana (ur. ok. 1900, syn Franciszka i Katarzyny) brak | — |

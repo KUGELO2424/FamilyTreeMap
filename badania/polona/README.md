@@ -413,3 +413,12 @@ Dokumenty z Polony, które miały tylko link, dostały stronę skanu w `public/s
 | 31.12 19:18 | w treści: „Nowotarski Ludwik” | 1,3 mln (dowolne ze słów); trafne: **Księga pamiątkowa Gimn. im. Franciszka Józefa we Lwowie 1909 (0d79a31f-5a25-4c70-be5f-16bfca96a10f), s. 308: „Nowotarski Kazimierz 67 Strzeliska, Ludwik r. 80—84”**; obok „Nowotarski Ludwik 44 Romanów, Szymon r. 60—66”, „Nowotarski Piotr 42 Rymanów, Jan”, „Nowotarski Teofil 49 Romanów, Szymon r. 61—67”; BZCz 1976 – współcześni (pominięci) |
 | 31.12 19:20–19:24 | ta sama książka, skany 336 (s. 308), 7 (tytuł), 196–197 (początek spisu, s. 177) | spis: nazwisko imię, rok ur., miejsce ur., imię ojca, typ szkoły i lata; objaśnienia skrótów nie znalazłem |
 | 31.12 19:25 | pobrano skan 336 → `public/skany/polona_ksiega_gimn_fj_lwow_s308.jpg` | domena publiczna |
+
+## Ludwik Nowotarski w Szematyzmach Galicji (31.12.2026)
+- Szematyzm Królestwa Galicyi … na rok 1870 (e25d6721-…): indeks – tylko Piotr Nowotarski.
+- 1876 (327d2a58-…): Jan, Piotr, Teofil – Ludwika brak.
+- 1882 (ce53e11b-…), s. 227: Rada powiatowa w Bóbrce – „Sekr. Nowotarski Ludwik” → skan polona_szematyzm_galicji_1882_s227.jpg.
+- 1885 (a9a9a220-…), s. 210: ten sam wpis; s. 410 Aleksander (nauczyciel, Hanaczów).
+- 1886 (86afacb6-…), s. 210: „Sekr. Posada opróżniona” → skan polona_szematyzm_galicji_1886_s210.jpg.
+- 1887 (43e85209-…), s. 411: Hanaczów – Aleksander, Turkocin – Kazimierz → skan polona_szematyzm_galicji_1887_s411.jpg.
+- Wyszukiwanie pełnotekstowe z frazą w cudzysłowie zawiesza stronę Polony – szukać w obiekcie (item-view?searchQuery=).

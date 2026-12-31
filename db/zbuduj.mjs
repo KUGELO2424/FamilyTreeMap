@@ -44,7 +44,7 @@ if (!process.argv.includes("--bez-kopii")) {
 }
 
 // 3. Składamy skrypt.
-const porcje = readdirSync(db).filter((f) => /^\d+_.*\.sql$/.test(f)).sort();
+const porcje = readdirSync(db).filter((f) => /^\d+_.*\.sql$/.test(f)).sort((a, b) => parseInt(a) - parseInt(b) || a.localeCompare(b));
 const czesci = ["set client_min_messages = warning; drop schema public cascade; create schema public;",readFileSync(join(db, "schema.sql"), "utf8")];
 
 // Wyniki z indeksów (Geneteka itp.) zamienione na SQL — pojawią się w kolejnych fazach.

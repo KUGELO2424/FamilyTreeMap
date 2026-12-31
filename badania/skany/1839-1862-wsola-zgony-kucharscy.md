@@ -108,3 +108,15 @@ z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczyt
   → `public/skany/wsola_1878_U_22.jpg`
 - Skorowidz 1877 (skany 21–22): brak Kucharskich. Franciszka (naszego) w latach 1876–1878 nie ma – szukać 1879+ (brak skanów
   w Szukajwarchiwach; ew. Metryki PTG / FamilySearch).
+
+## Porcja 100 – POPRAWKA: jeden Franciszek, nie dwóch
+
+- **Radom św. Jan 415/1905** (sygn. 58/156/0/1/94, jedn. 2930156, skan 75): Stanisław, ur. 23.03/5.04.1905; ojciec
+  **Franciszek Kucharski, robotnik, 36 l.**; matka Waleria z Herników, 32 l. → `public/skany/radom-jan_1905_U_415.jpg`
+- **Radom św. Jan 7/1904** (sygn. 58/156/0/1/93, jedn. 2930155, skan 66): 1.01.1904 zmarła **Katarzyna Kucharska z Bulskich**,
+  córka Franciszka, 33 l., **pozostawiła męża Franciszka**; świadek Józef Kucharski. → `public/skany/radom-jan_1904_Z_7.jpg`
+- Wiek Franciszka: 22 l. (1891), 36 l. (1905), 42 l. (1910) → ur. 1868/69 = Wsola 3/1869. Akt zgonu 1936: parafia Wsola (zgadza
+  się), matka „Magdalena z Bocheńskich” = macocha (ślub z Józefem 1875, gdy Franciszek miał 6 lat).
+- Wniosek porcji 98 („dwaj Franciszkowie”) był błędny: rodziny z Katarzyną (1891–1904) i z Walerią (1905–1916) następują po sobie.
+  Wyjątek: córka Marianna ur. ok. 1896 – w 1913 r. podana jako córka Walerii; może córka Katarzyny.
+- Skorowidz ślubów Radomia 1904 (skany 61–64): brak ślubu Franciszka z Walerią.

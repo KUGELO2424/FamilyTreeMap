@@ -281,3 +281,4 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 31.12 ~11:55 | D | mazowieckie, wszystkie | Kucharska Katarzyna 1891–1912 | 178; Radom: dzieci Franciszka i Katarzyny Bulskiej – Adam 862/1905, Jan 762/1906 | — |
 | 31.12 ~12:00 | B | mazowieckie, wszystkie | Kucharski × Bujska 1891–1912 | 0 | — |
 | 31.12 ~12:03 | B | mazowieckie, wszystkie | Kucharski × Bulska 1891–1912 | 13; Radom: Franciszka 249/1894, Józef 1415/1903 (Franciszek, Katarzyna Bulska) | — |
+| 31.12 ~13:20 | D | mazowieckie, wszystkie | Kucharska Katarzyna 1903–1905 | 22; Radom 7/1904 Katarzyna Kucharska, ojciec Franciszek (= z Bulskich, skan odczytany) | — |

@@ -134,3 +134,18 @@ z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczyt
 - Geneteka: Waleria Hernik poślubiła Jana Terlickiego w Radomiu 156/1893; była córką Ludwika i Tekli z Nosowskich.
   Wyszukiwanie „Terlicka Waleria” po 1894 r. nic nie dało. Ślub z Franciszkiem był więc pewnie poza Radomiem albo
   nie ma go w indeksach.
+
+## Porcja 103 (31.12.2026) – Zofia 989/1907 i Antoni 476/1916
+
+- **Zofia** – AP Radom 58/156/0/1/102 (jedn. 2930164, 1907 U t. II, akty 925–1886), skan 29.
+  Ur. 22.06/5.07.1907 o 4 rano w Radomiu. Ojciec Franciszek, robotnik, 40 l.; matka Waleria z Herników, 33 l.
+  Pieczątka USC: „Aleksandrowicz (?) zd. Kucharska”, zm. 19.09.198? w Radomiu, akt nr 820.
+- **Antoni** – 58/156/0/1/119 (jedn. 26420284, 1916 U), skan 99.
+  Ur. 1.04.1916 o 6 rano w Radomiu. Ojciec Franciszek, wyrobnik zapisany w gminie Wielogóra, 46 l.; matka Walerya z Herników.
+  Dopisek: zm. 31.12.199? w Radomiu (nr 2849/98?).
+- Jednostki Radom św. Jan po 1912 r. (inne zakresy id niż 29301xx):
+  - urodzenia: 1913 = 7019197; 1914 = 24512986; 1915 = 29880495; 1916 = 26420284; 1917 = 29880478; 1918 = 38102340; 1919 t. I = 38102344, t. II = 38102350; 1920 = 38108133; 1921 = 39842692;
+  - małżeństwa i zgony 1913 = 7019201;
+  - małżeństwa: 1916 = 26420255; 1917 = 26420144; 1918 = 26417499; 1919 = 26417465 / 26417395; 1920 = 26417355; 1921 = 26417284; 1922 = 26416749; 1923 = 26416719; 1924 = 26416695; 1925 = 26416657; 1926 = 26413753; 1927 = 26413572; 1928 = 26424086; 1929 = 26424079;
+  - zgony: 1916 = 26420223; 1917 = 26422787; 1918 = 26422767; 1919 = 26422717 / 26422694; 1920 = 26422664; 1921 = 26422640; 1922 = 26422608; 1923 = 26427744; 1924 = 26427719; 1925 = 26427689; 1926 = 26427662; 1927 = 26427587; 1928 = 26427564; 1929 = 26427542.
+- Do zrobienia: Franciszka 249/1894 (lata 1879–1894 bez skanów), Józef 1415/1903, zgony Adama 862/1905 i Jana 762/1906.

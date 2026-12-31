@@ -50,3 +50,20 @@ Ten sam obraz, lewa strona, akt dolny. Indeksy FamilySearch 6VS2-4BM2 i 6VSL-GR4
 > **Tłumaczenie:** 26 marca (8 kwietnia) 1911 we wsi **Milanówek (?)**, powiat błoński, gubernia warszawska, zmarła na suchoty (?) **Sylwia-Maria**, córka szlachty Stanisława-Benedykta i Anny z Korsaków Tukalskich-Nielubowiczów, lat 13. Pochował ją ten sam ksiądz 2 (15) kwietnia 1911 na pińskim cmentarzu rzymskokatolickim; ciało przywiezione za zezwoleniem gubernatora warszawskiego z 28 (?) marca, nr 1060.
 
 Ojciec i córka zostali pochowani tego samego dnia.
+
+## Porcja 102 (31.12.2026) – Kamieniec Litewski 1858–1859 i Pińsk 1913
+
+Źródło: FamilySearch, przeglądarka (zalogowany użytkownik), skany tylko oglądane.
+
+- **Ślub 4/1858, Kamieniec Litewski** (zbiór „Беларусь, Гродно Метрические Книги”, film 007766176, poz. 3, zdj. 51, prawa strona):
+  4 II 1858 s. st. (16 II n. st.). Iwan Nielubowicz-Tukalski, 29 l., z parafii pińskiej, syn Benedykta i Pauliny z O'Brienów (?).
+  Leokadia Mogilnicka, 21 l. (?), córka Iwana i Julii z Wereszczaków (?) Mogilnickich, z parafii kamienieckiej.
+  Świadkowie: Franciszek Korsak (?), Władysław Nielubowicz, Adam Matusewicz (?).
+- **Chrzest 6/1859, Kamieniec Litewski** (zdj. 22): Aleksander, ur. 6 III 1859 s. st. (18 III n. st.), syn Iwana i Leokadii z Mogilnickich.
+  Ochrzczony 24 III (5 IV n. st.). Chrzestni: Władysław Tukalski-Nielubowicz i Amalia, żona Franciszka Korsaka (?).
+  Obecni: Michał Mogilnicki i Lubow (?) Korsakówna (?).
+  → Aleksander na pewno jest synem Jana Antoniego. Korsakowie byli z rodziną już w 1858–59, co tłumaczy dyspensę od pokrewieństwa przy ślubie Stanisława z Anną Korsak (1896).
+- **Zgon 31/1913, Pińsk** (film 007766806, poz. 7, zdj. 91): Malwina z Jurkowskich Tukalska-Nielubowicz, wdowa, 69 l.
+  Zmarła 21 IV 1913 s. st. (4 V n. st.) w majątku Mutwica na paraliż serca. Pochowana 25 IV (8 V) w Pińsku.
+  W akcie patronimik „Констановна” – inaczej niż Karol w 1864 i 1907.
+- Bez wyniku: urodzenie Władysława (ok. 1834) w indeksie FS; urodzenie Anny Korsak; Cecylia Korsak.

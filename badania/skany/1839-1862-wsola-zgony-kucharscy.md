@@ -83,3 +83,17 @@ z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczyt
   Łańcuch Franciszek (zm. 1936) → Józef → Piotr i Petronella → Kajetan i Klara jest teraz spójny (prawdopodobne).
 - Skorowidz ślubów 1876 (sygn. 1/45, skan 40): poz. 9 „Kucharski Franciszek z Balbiną Świerz (?)” – akt 11;
   nie nasz (nasz Franciszek ożenił się z Walerią Hernik).
+
+## Porcja 98 – dwaj Franciszkowie Kucharscy w Radomiu (poprawka wniosku z porcji 97)
+
+- Geneteka S (mazowieckie, Kucharski Franciszek 1885–1905): **Radom św. Jan 187/1891, 4.11.1891 – Franciszek Kucharski
+  (Józef, Katarzyna Majewska) × Katarzyna Bujska (Franciszek, Anna Molga)**. Skan: sygn. 58/156/0/1/72, jedn. 2930134,
+  skan 265, s. 503 → `public/skany/radom-jan_1891_M_187.jpg`. Pan młody: służący z Radomia, ur. w Wielogórze par. Wsola, 22 l.
+- Geneteka B/D (× Bulska): dzieci Franciszek × Katarzyna Bulska – Franciszka 249/1894, Józef 1415/1903; zgony Adam 862/1905,
+  Jan 762/1906. Nasz Franciszek miał w tych latach dzieci z Walerią Hernik (415/1905, 989/1907) → **to dwie różne osoby**.
+- Wniosek: Franciszek ur. 1869 nie jest naszym przodkiem. Nasz to zgodnie z aktem zgonu 584/1936 syn Józefa i **Magdaleny
+  z Bocheńskich** (ślub 13/1875) – urodzony po 1875 r.
+- Skorowidze urodzeń Wsoli: 1876 (sygn. 1/45, skan 27) – Kucharski Józef 31, Kucharska Józefa 42, Kucharski Andrzej 70;
+  1877 (sygn. 1/46, skany 21–22) – brak Kucharskich; 1878 (sygn. 1/47, skan 24) – Kucharski Leon 22. Franciszka brak.
+  Lata 1879–1893 (od sygn. 1/48) – bez skanów (1894 = jedn. 2932834, też 0 skanów).
+- Do sprawdzenia: akty 31/1876 i 22/1878 (czy to dzieci Józefa i Magdaleny).

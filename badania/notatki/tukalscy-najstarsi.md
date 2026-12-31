@@ -74,3 +74,9 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - Antoni (kapitan dragonii 1757): w IA brak spisów oficerów z jego nazwiskiem (wynik ujemny).
 - Adam Tukalski Nielubowicz, podsędek ziemski (piński): Kuryer Litewski 1817 nr 95 i 1823 nr 80 (JBC w IA) – urząd co najmniej 1817–1823.
 - Inni Nielubowiczowie w Kuryerze: Ignacy, regent ziemski słonimski 1824; Jan, regent sądu (grodzieńskiego?); Aloizy, regent – nie powiązani.
+
+# Porcja 114 (31.12.2026) – testament Mohylanki, Kuryer Litewski
+- AWAK t. 12 nr 129 (s. 585 n.): „testament z ksiąg pińskich” to zapis Marii Mohylanki Radziwiłłowej (29.11.1659): 200 000 zł dla monasteru Św. Ducha „w ręce” archimandryty leszczyńskiego Józefa (Jana) Nielubowicza-Tukalskiego; wpisany na jego prośbę do ksiąg ziemskich pińskich 18.01.1662 i do Trybunału 26.08.1662. Nie dotyczy dóbr rodowych.
+- Kuryer Litewski (JBC w IA, przeszukany pełnotekstowo): Adam T.-N., podsędek piński, exdywizor dóbr ks. Karola Druckiego-Lubeckiego w Podhaciu 1817–1818 (nr 22/1817, 95/1817, 75/1818).
+- Nowa osoba: Aloizy Tukalski Nielubowicz, regent ziemski miński (1823 nr 15, 1825 nr 63, 1829 nr 57–58) – rodzice nieznani (pytanie 82).
+- Inni Nielubowiczowie bez przydomka: Ignacy (regent słonimski 1823–1829), Adam (regent słonimski 1829), Jan (regent Sądu Głównego Grodzieńskiego), Wincenty i Józef (sekretarze) – bez powiązań, nie dodani.

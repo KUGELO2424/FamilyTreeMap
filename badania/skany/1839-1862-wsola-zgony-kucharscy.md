@@ -23,15 +23,15 @@ Zgłosili Michał Serafin (53) i Antoni Kucharski (35?), włościanie z Wielogó
 | 1842, 1843 | — | |
 | 1844 | Anna (45) | Wola Owadowska, wdowa ok. 6x l. – nie nasza |
 | 1845 | — | |
-| 1846 | **nie sprawdzono** | skorowidz na skanie 31 (jedn. 2932787) |
+| 1846 | — | skorowidz skan 31 (porcja 97) |
 | 1847 | — | |
 | 1848 | Piotr (64) | 2-letni syn Tomasza i Krystyny, Wola Owadowska – nie nasz |
 | 1849 | — | |
 | 1850 | Urszula (1), Józef (21) | aktów nie czytano |
 | 1851 | Maryanna (51) | Kamieńsko, c. Antoniego i Franciszki z Sołeckich |
-| 1852 | Józef (54) | Kamieńsko, syn Antoniego i Franciszki z Sołeckich |
+| 1852 | **Piotr (6)**, Jan (7), Andrzej (23), Józef (54) | 6 = nasz Piotr (porcja 97); 7 = Jan, syn Antoniego i Józefy z Sałacińskich; 54 = Kamieńsko |
 | 1853 | Justyna (1), Karol (7), Maryanna (18), Katarzyna (37), **Maryanna (46)** | 46: Wielogóra, 24 l., żona **Wojciecha**, córka Teresa; świadek Stanisław Struszka. Skan `wsola_1853_Z_46.jpg` |
-| 1854 | ? | skorowidz oglądany tylko w małej rozdzielczości |
+| 1854 | Wojciech (17), Jan (34) | aktów nie czytano (porcja 97) |
 | 1855 | — | do potwierdzenia w powiększeniu |
 | 1856 | Apolonia (31), Stanisław (42), Antoni (50), Magdalena (5) | aktów nie czytano |
 | 1857 | **Petronela (12)**, Maryanna (21) | 12 = nasza Petronella |
@@ -47,3 +47,39 @@ Zgłosili Michał Serafin (53) i Antoni Kucharski (35?), włościanie z Wielogó
 - Antoni Kucharski (35? w 1857, 40 w 1862) jest starszy od małżeństwa Piotra (1826) – raczej brat/bratanek niż syn.
 - Wojciech Kucharski z Wielogóry (wdowiec 1853) – kandydat na syna Piotra (pytanie 73).
 - Do zrobienia: skorowidz 1846, odczyt 1854; akty 1856 (Stanisław 42, Antoni 50) i 1862 (Jakób 26) – czy to Wielogóra.
+
+## Porcja 97 – poprawka i ciąg dalszy
+
+**Piotr Kucharski zmarł 4 lutego 1852 r. o 9 rano w Wielogórze**, 49 l. – akt 6/1852 (sygn. 1/22, jedn. 2932793,
+skan 26, s. 62; skorowidz skan 33). W porcji 96 skorowidza 1852 nie przejrzano (odczytano tylko akty 54–55).
+Pozostawił żonę Petronellę i dzieci: Maryannę, Katarzynę, Józefę, Józefa i Jana. Skan `public/skany/wsola_1852_Z_6.jpg`.
+
+Ślub córki Zofii z Wincentym Pieniążkiem 10.11.1851 (15/1851, skan 22): „córka Piotra i Petronelli” bez „niegdy”.
+
+Geneteka (Wsola: urodzenia 1794–1872, śluby 1768–1868, wyciągi w `badania/geneteka/wyniki/`):
+- Piotr ur. 1806, syn Kajetana i Klary Wójcik; rodzeństwo Antoni 1798, Wojciech 1800, Franciszka i Kazimierz 1803, Karol 1809.
+- Dzieci Piotra: Katarzyna 1827, Tomasz 1831, Zofia 1833, Marianna 1835, Józef 1839, Jan 1842, Katarzyna 1844, Józefa 1848.
+- Jan × Katarzyna Jóźwik 20/1864; Katarzyna × Jan Wiśniewski 14/1866.
+- Wojciech (ur. 1829) i Antoni (ur. 1820) to synowie Kajetana i Marianny z Paputów – inna gałąź (pytanie 73).
+- Józef × Katarzyna Majewska: dzieci Ludwika 1864, Marianna 1866, Franciszek 1869, Julianna 1871 (Antoniów).
+- Jedyna Magdalena Bocheńska w Wsoli i okolicy 1825–1860: ur. 1853 w Lesiowie, c. Józefa i Katarzyny z Gandziarów.
+
+## Porcja 97 – Józef z Wielogóry: zgon pierwszej żony i drugi ślub (duplikaty Wsoli 1871–1878)
+
+Skorowidze zgonów (sygn. 1/40–1/47, jedn. 2932811–2932818): 1871 – brak Kucharskich; 1872 – Julianna 3
+(zapewne niemowlę Józefa, ur. 1871; aktu nie czytano); 1873 – Katarzyna 20 (roczna córka Wincentego i Józefy
+z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczytane); 1874 – Salomea 17, Justyna 19
+(dzieci, nieczytane); 1876 – brak; 1877 (skan 43) i 1878 (skan 56) – skorowidzy nie odczytano.
+
+- **Wsola 49/1874** (skan 42): 12.08.1874 w Antoniowie zm. Walenty Wiśniewski, 2,5 r., syn Jana (34 l.)
+  i Katarzyny z Kucharskich. `public/skany/wsola_1874_Z_49.jpg`.
+- **Wsola 17/1875** (sygn. 1/44, skan 33): **11.04.1875, 5 po poł., w Wielogórze zm. Katarzyna Kucharska
+  z Majewskich**, 32 l., córka zmarłych Józefa i Ewy (?); pozostawiła męża Józefa. `public/skany/wsola_1875_Z_17.jpg`.
+- **Wsola 13/1875** (skan 26, s. 49; skorowidz ślubów skan 29, poz. 6): **16.05.1875 Józef Kucharski, wdowiec po
+  Katarzynie z Majewskich, z Wielogóry, syn zmarłych Piotra i Petronelli, poślubił Magdalenę Bocheńską**, pannę
+  z Lesiowa, 22 l., córkę zmarłych Józefa i Katarzyny z Gandziarów. Świadkowie: Wincenty Kucharski, 46 l.,
+  i Wojciech Wajda (?), 35 l., z Lesiowa. `public/skany/wsola_1875_S_13.jpg`.
+  → „Magdalena z Bocheńskich” z aktu zgonu Franciszka (Radom 584/1936) to druga żona Józefa – macocha Franciszka.
+  Łańcuch Franciszek (zm. 1936) → Józef → Piotr i Petronella → Kajetan i Klara jest teraz spójny (prawdopodobne).
+- Skorowidz ślubów 1876 (sygn. 1/45, skan 40): poz. 9 „Kucharski Franciszek z Balbiną Świerz (?)” – akt 11;
+  nie nasz (nasz Franciszek ożenił się z Walerią Hernik).

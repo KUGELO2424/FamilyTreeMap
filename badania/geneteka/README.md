@@ -273,3 +273,6 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 23:19 | S | mazowieckie, wszystkie | Kucharski Kajetan 1780–1830 | Wsola 1793: Kajetan × Klara Wójcik; Wsola 1/1811 Anna Kucharska (Kajetan, Klara Wójcik) × Wawrzyniec Szczepański; Wsola 26/1813 Kajetan × Franciszka Szczepańska, 8/1816 Kajetan × Tekla Król (inni Kajetanowie – Klara żyła w 1826) | — |
 | 31.12 09:51 | D | mazowieckie, wszystkie | Kucharski 1795–1862 | 2673 – za szeroko | — |
 | 31.12 09:53 | D | mazowieckie, wszystkie | Kucharski Piotr 1826–1862 | 54, żadnego z Wsoli – zgony Wsoli nieindeksowane | — |
+| 31.12 10:32–10:52 | U, S | Wsola (5759, 5760) | Kucharski 1794–1872 / 1815–1868 | dzieci Piotra, śluby 20/1864 i 14/1866; Magdalena Bocheńska ur. 1853 Lesiów | `U-wsola-kucharski-1794-1872.md`, `S-wsola-kucharski-1815-1868.md` |
+| 31.12 ~11:20 | S | Wierzbica (3793) | Cielniak 1926–1950 | 2: 59/1935 Kaczmarczyk × Zofja Cielniak; 28/1943 Stefan Pyzara × Krystyna Cielniak (Jan, Stanisława Klimer) | — |
+| 31.12 ~11:23 | B | mazowieckie, wszystkie | Cielniak 1926–1950 | 0 (urodzenia Wierzbicy zindeksowane tylko do 1926) | — |

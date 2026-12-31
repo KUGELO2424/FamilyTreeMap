@@ -266,3 +266,10 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 30.12 21:18 | U | wielkopolskie, wszystkie | Chrzanowski + (błędnie „Mieczysław” w polu drugiego nazwiska) 1860–1900 | 0 (zapytanie źle zbudowane) | — |
 | 30.12 21:20 | U | wielkopolskie, wszystkie | Chrzanowski Rafał 1860–1895 | 0 | — |
 | 30.12 21:47 | D | Warszawa, wszystkie | Nielubowicz 1912–1945 | 9 – Wacław 1920, Stefan 1923 (św. Barbara, bez rodziców), Kazimierz Jan 1929 (syn Władysława i Sabiny Jahołowskiej), Mirbach 1935, Ochota 1941 itd.; brak Aleksandra T.-N. ani nikogo z linii pińskiej | — |
+| 30.12 23:10 | S | mazowieckie, wszystkie | Kucharski Józef × Majewska 1850–1870 | **Wsola 12/1862: Józef (Piotr, Petronella Stróżka) × Katarzyna Majewska (Józef, Katarzyna Przychodzień)** – skan odczytany | — |
+| 30.12 23:13 | U | mazowieckie, wszystkie | Kucharski + matka Stróżka 1815–1850 | 0 (urodzenia Wsoli nieindeksowane) | — |
+| 30.12 23:15 | S | mazowieckie, wszystkie | Kucharski Piotr + Petronela 1810–1845 | **Wsola 9/1826: Piotr (Kajetan, Klara) × Petronella Struszcz (Maciej, Jadwiga)** – skan odczytany | — |
+| 30.12 23:17 | U | mazowieckie, wszystkie | Kucharski + matka Struszcz 1826–1850 | 0 | — |
+| 30.12 23:19 | S | mazowieckie, wszystkie | Kucharski Kajetan 1780–1830 | Wsola 1793: Kajetan × Klara Wójcik; Wsola 1/1811 Anna Kucharska (Kajetan, Klara Wójcik) × Wawrzyniec Szczepański; Wsola 26/1813 Kajetan × Franciszka Szczepańska, 8/1816 Kajetan × Tekla Król (inni Kajetanowie – Klara żyła w 1826) | — |
+| 31.12 09:51 | D | mazowieckie, wszystkie | Kucharski 1795–1862 | 2673 – za szeroko | — |
+| 31.12 09:53 | D | mazowieckie, wszystkie | Kucharski Piotr 1826–1862 | 54, żadnego z Wsoli – zgony Wsoli nieindeksowane | — |

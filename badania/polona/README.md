@@ -422,3 +422,12 @@ Dokumenty z Polony, które miały tylko link, dostały stronę skanu w `public/s
 - 1886 (86afacb6-…), s. 210: „Sekr. Posada opróżniona” → skan polona_szematyzm_galicji_1886_s210.jpg.
 - 1887 (43e85209-…), s. 411: Hanaczów – Aleksander, Turkocin – Kazimierz → skan polona_szematyzm_galicji_1887_s411.jpg.
 - Wyszukiwanie pełnotekstowe z frazą w cudzysłowie zawiesza stronę Polony – szukać w obiekcie (item-view?searchQuery=).
+
+## Kazimierz Nowotarski – nauczyciel (31.12.2026)
+- 1888 (6683be4f-…) s. 411: obaj bracia w pow. przemyślańskim.
+- 1891 (41982b0c-…) s. 471: Turkocin – Kazimierz, zast.
+- 1895 (9d9c0e97-…) s. 470: Horożanka – Aleksander; Toustobady – Kazimierz (pow. podhajecki) → skan.
+- 1899 (335aa07d-…) s. 504: Żuków – Kazimierz (pow. brzeżański) → skan.
+- 1903 (44bec824-…) s. 664: Strutyn – Kazimierz (pow. złoczowski) → skan; s. 767 inny Kazimierz – poczta w Krakowie.
+- 1906 (fbfad3ee-…) s. 590: Laszki – Kazimierz, n. k.; Jarosław – Aleksander → skan.
+- Niezbadane: 1904 (3f227221-…, nie wczytał się), 1909 (cec5d88d-…), 1913 (2506e41c-…), 1889 (f8b16010-…), 1893 (001c794f-…), 1897 (dfa2b377-…).

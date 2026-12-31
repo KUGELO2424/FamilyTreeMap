@@ -67,3 +67,10 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - Metropolita (Ana[stazy] = Atanazy) – po śmierci na Ukrainie „sługa Krzywicki, zfabrykowawszy testament”, zabrał dobra w pow. pińskim Lachowicze i Poczapów (+ jedne nieczytelne „Ste…”). Wyjaśnia, czemu te dobra wypadły z rodu.
 - Drugi egzemplarz: DBC / Ossolineum XVIII-16151 (dbc.wroc.pl).
 - Adam i Wawrzyniec Nielubowiczowie (taryfa 1690, Porozów) – w IA nic więcej.
+
+# Porcja 113 (31.12.2026) – Lachowicze, Antoni, Adam podsędek
+- Lachowicze/Poczapów i Krzywicki: w AVAK (t. 1–39) i drukach IA brak sporu o testament; tę samą relację powtarza Niesiecki-Bobrowicz t. 9 (za herbarzem 1757). AVAK t. 12 ma za to testament wpisany do ksiąg pińskich (wypis wydany archimandrycie Józefowi Janowi, 1662) – do przeczytania. Aftanazy: Lachowicze (pińskie) na przełomie XVIII/XIX w. u Szemiothów.
+- Estreicher: „sprawy Uniechowskiego o dobra Poczapow” (1784) – nie wiadomo, czy to ten Poczapów; trop.
+- Antoni (kapitan dragonii 1757): w IA brak spisów oficerów z jego nazwiskiem (wynik ujemny).
+- Adam Tukalski Nielubowicz, podsędek ziemski (piński): Kuryer Litewski 1817 nr 95 i 1823 nr 80 (JBC w IA) – urząd co najmniej 1817–1823.
+- Inni Nielubowiczowie w Kuryerze: Ignacy, regent ziemski słonimski 1824; Jan, regent sądu (grodzieńskiego?); Aloizy, regent – nie powiązani.

@@ -80,3 +80,8 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - Kuryer Litewski (JBC w IA, przeszukany pełnotekstowo): Adam T.-N., podsędek piński, exdywizor dóbr ks. Karola Druckiego-Lubeckiego w Podhaciu 1817–1818 (nr 22/1817, 95/1817, 75/1818).
 - Nowa osoba: Aloizy Tukalski Nielubowicz, regent ziemski miński (1823 nr 15, 1825 nr 63, 1829 nr 57–58) – rodzice nieznani (pytanie 82).
 - Inni Nielubowiczowie bez przydomka: Ignacy (regent słonimski 1823–1829), Adam (regent słonimski 1829), Jan (regent Sądu Głównego Grodzieńskiego), Wincenty i Józef (sekretarze) – bez powiązań, nie dodani.
+
+# Porcja 115 (31.12.2026) – Aloizy i Nielubowiczowie słonimscy
+- Aloizy Tukalski-Nielubowicz: w IA (pełny tekst, PL i RU) nic poza Kuryerem Litewskim 1823–1829. Rodzice dalej nieznani (pytanie 82).
+- Słonim, wg Kuryera Litewskiego: Ignacy Nielubowicz – regent grodzki 1821–1822, potem ziemski 1824–1828; Adam Nielubowicz – regent ziemski 1820–1829 (m.in. ogłoszenie o dobrach Planta w Radzyńskiem, 1830?). Żaden nie pisze się „Tukalski”.
+- Grodno (Памятные книжки Гродненской губ.): Осип Адамович i Болеслав Адамович Нелюбовичи (urzędnicy od 1864–1866, rz.-kat., Gimnazjum Grodzieńskie) – może synowie regenta Adama; Виктор Осипович – adwokat w Grodnie ok. 1900; Wiktor Nielubowicz, adwokat, Grodno 1930. Osobna gałąź bez przydomka – nie dodana; ewentualne pokrewieństwo z linią wołkowyską (Melchior, Cierechowicze) niesprawdzalne.

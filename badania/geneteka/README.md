@@ -282,3 +282,4 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 31.12 ~12:00 | B | mazowieckie, wszystkie | Kucharski × Bujska 1891–1912 | 0 | — |
 | 31.12 ~12:03 | B | mazowieckie, wszystkie | Kucharski × Bulska 1891–1912 | 13; Radom: Franciszka 249/1894, Józef 1415/1903 (Franciszek, Katarzyna Bulska) | — |
 | 31.12 ~13:20 | D | mazowieckie, wszystkie | Kucharska Katarzyna 1903–1905 | 22; Radom 7/1904 Katarzyna Kucharska, ojciec Franciszek (= z Bulskich, skan odczytany) | — |
+| 31.12 ~13:40 | B | mazowieckie, wszystkie | Kucharska Marianna 1894–1898 | 260 (6 stron); Radom 703/1896 Maryanna, Franciszek × Katarzyna Balska, Nowy Świat | — |

@@ -120,3 +120,9 @@ z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczyt
 - Wniosek porcji 98 („dwaj Franciszkowie”) był błędny: rodziny z Katarzyną (1891–1904) i z Walerią (1905–1916) następują po sobie.
   Wyjątek: córka Marianna ur. ok. 1896 – w 1913 r. podana jako córka Walerii; może córka Katarzyny.
 - Skorowidz ślubów Radomia 1904 (skany 61–64): brak ślubu Franciszka z Walerią.
+
+## Porcja 101 – Marianna 1896
+
+- **Radom św. Jan 703/1896** (sygn. 58/156/0/1/77, jedn. 2930139, skan 130): Marianna, ur. 13/25.06.1896 na Nowym Świecie;
+  ojciec Franciszek Kucharski, robotnik, **27 l.**; matka **Katarzyna z Balskich**, 28 l. → `public/skany/radom-jan_1896_U_703.jpg`.
+  Akt ślubu 115/1913 podaje matkę Walerię (macocha).

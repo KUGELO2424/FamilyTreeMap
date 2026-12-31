@@ -48,3 +48,10 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - „Herbarz wielu domów…” 1757 (IA `jbc.bj.uj.edu.pl.NDIGSTDR016171`): „Procedencyja Tukalskich Nielubowiczów h. Kościesza” – źródło linii Stefan → Bartłomiej → Lenart → Melchior; linia pińska (wojski piński, ojciec metropolity) opisana osobno, bez połączenia. „Grzegorz” 1648 = Jerzy z Volumina legum.
 - Ostrowicze = Астравічы / Островичи, sielsowiet Porochońsk, rejon piński (OSM relation/7467278; 52.1637, 26.3714). Wyłazy, Sosna, Porochońsk z aktu 1648 – w promieniu 9 km.
 - Puste: IA „Dymitr Nielubowicz” (0 trafień).
+
+# Porcja 110 (31.12.2026) – Mutwica 1650–1800, linia wołkowyska
+- Aftanazy, „Dzieje rezydencji” cz. 1 t. 2 (1992), hasło Mutwica s. 90–91 (IA `aftanazy-dzieje-rezydencji-cz.-1-t.-2-1992_202606`): dobra rodu „od początku XVII w.”, do 1863 folwark Nienkowicz, potem dla Władysława; archiwum z nadaniami Batorego i Jana Kazimierza. Informator: Hieronim (tradycja rodzinna, nie akt). Chronione – tylko fakty.
+- Herbarz 1757 – ponowny odczyt całego ustępu: synowie Stanisława = dragon (Antoni), Walenty, Roch, czwarty; bracia Stanisława Ludwik(?), Wacław, Piotr, Jan, Gabriel – sedes w pow. wołkowyskim. Łańcuch Bartłomiej → Lenart → Melchior → Stanisław podniesiony do „prawdopodobne”.
+- AVAK t. 20 nr 14 (3.12.1598) i 157 (8.01.1607): Jan Nielubowicz, marszałek lidzki, ż. Zofia Ryłówna, kamienica przy Świętojańskiej w Wilnie. Herbarz: marszałek lidzki „Mieczysław” – pytanie 81.
+- Bez wyniku: IA FTS „Bartłomiej/Stefan/Melchior Tukalski”, „Тукальский Волковыск”; AVAK nie ma Tukalskich wołkowyskich. Ciągłości Mutwicy 1650–1800 nie ma w drukach – zostaje NIAB/LVIA (inwentarze, księgi grodzkie pińskie).
+- Na marginesie: Kuryer Litewski 1825 – Adam Tukalski Nielubowicz, podsędek ziemski piński (już w porcji 87).

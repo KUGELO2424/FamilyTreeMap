@@ -97,3 +97,14 @@ z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczyt
   1877 (sygn. 1/46, skany 21–22) – brak Kucharskich; 1878 (sygn. 1/47, skan 24) – Kucharski Leon 22. Franciszka brak.
   Lata 1879–1893 (od sygn. 1/48) – bez skanów (1894 = jedn. 2932834, też 0 skanów).
 - Do sprawdzenia: akty 31/1876 i 22/1878 (czy to dzieci Józefa i Magdaleny).
+
+## Porcja 99 – dzieci Józefa i Magdaleny z Bocheńskich
+
+- **Wsola 31/1876** (jedn. 2932816, skan 11): Józef, ur. 26.03/7.04.1876 w Wielogórze; ojciec Józef Kucharski, włościanin, 35 l.;
+  matka Magdalena z Bocheńskich, 22 l.; świadkowie Mikołaj Wiśniewski 21, Walenty Mazurek 40; chrzestni M. Wiśniewski
+  i Franciszka Mazurek (?). → `public/skany/wsola_1876_U_31.jpg`
+- **Wsola 22/1878** (jedn. 2932818, skan 8): Leon, ur. 17/29.03.1878 w Wielogórze; ojciec Józef, 40 l.; matka Magdalena
+  z Bocheńskich, 24 l.; świadkowie Jan Kucharski 33, Wojciech Magdzik 55; chrzestni Jan Kucharski i Józefa Szlagowska (?).
+  → `public/skany/wsola_1878_U_22.jpg`
+- Skorowidz 1877 (skany 21–22): brak Kucharskich. Franciszka (naszego) w latach 1876–1878 nie ma – szukać 1879+ (brak skanów
+  w Szukajwarchiwach; ew. Metryki PTG / FamilySearch).

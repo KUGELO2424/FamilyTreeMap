@@ -111,3 +111,11 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - O rodzinie: **M. Czeppe 2025**, „Żywot Mateusza Tukalskiego Nielubowicza dla PSB: czy jest wyjście z tego labiryntu?”, s. 285–323.
 - Pytanie 83: przeczytać te druki (tylko fakty).
 - Polona ma też dwa portrety „Marii Nielubowicz” (1876/77 i ok. 1910). Ich związek z rodziną jest nieznany i nie zostały dodane.
+
+## Porcja 117 (31.12.2026) – oryginał „Parergonu” (Kupiatycze 1638)
+
+- Polona, BN, domena publiczna: H. Denisowicz, „Parergon cudow swiętych obraza […] w Monastyru Kupiatickim”, 1638. Ma 42 skany i nie ma OCR. Autorem jest pierwszy igumen kupiatycki; druk wyszedł razem z „Teraturgemą” Kalnofojskiego.
+- Rozdz. VIII „O Nagrobkach Wielkich ludzi”, s. 26: tablica w ścianie cerkwi z epitafium dzieci, podpisana **„Dmitr Tukálski, Ewdociá Olszewska rodźice”**. Skan: `public/skany/polona_1638_ca9128f3_s26.jpg`.
+- Wniosek: małżeństwo Dymitra i Eudoksji Olszewskiej potwierdza źródło z epoki. Oboje mają teraz pewność „pewne”. Ich związek z metropolitą (rodzic) zostaje na poziomie „prawdopodobne”, bo opiera się tylko na PSB.
+- Na s. 25 jest nagrobek „Olszewscy Bráciá”, zabitych przez mieszczan pińskich. Mogą to być krewni Eudoksji (niepewne).
+- W rozdz. IX (cuda) na przejrzanych stronach nie ma Tukalskich. Wzmianka o Marynie Tokarewskiej nie została sprawdzona.

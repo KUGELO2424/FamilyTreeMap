@@ -162,3 +162,24 @@ z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczyt
   (Geneteka: 21.10 – błąd); zgłaszał m.in. Jan Marcinek (?) – chrzestny Marianny 1896. → `public/skany/radom-jan_1906_Z_762.jpg`.
 - Geneteka U Radom św. Jan „Kucharski Jan” 1897–1902: brak urodzenia Jana (ok. 1900) – może ochrzczony gdzie indziej lub błąd w indeksie.
 - Franciszka 249/1894 – tylko indeks (ur. 9.03.1894), rocznik 1894 bez skanów.
+
+## Porcja 105 – Sylwester Kucharski i urodzenie Jana (31.12.2026)
+
+- Geneteka (mazowieckie, wszystkie parafie; uwaga: dla „wszystkie” parametr `rid` = litera B/S/D, nie pusty):
+  B Sylwester Kucharski 1840–1930 – 2 (Kraszewo 1909, Malużyn 1913 – nie nasi); S 1860–1940 – 1: Józef s. Sylwestra
+  i Marianny Kalisz × Katarzyna Pawlonka, Oleksów 30/1914 (trop poboczny); D 1860–1950 – nic naszego.
+- FamilySearch (Sylwester Kucharski, Radom) – 0.
+- Wsola, skorowidze urodzeń: 1873 (jedn. 2932813, skan 20) – Kucharski Marcel 7; 1874 (jedn. 2932814, skan 22) – Kucharski
+  Józef 18; 1875 (jedn. 2932815, skan 21, cyrylica) – brak Kucharskich. Sylwestra brak w latach 1873–1878.
+  Uwaga: w skorowidzu 1873 numer aktu stoi pół wiersza niżej niż nazwisko.
+- **Wsola 7/1873** (skan 4, prawa u góry): Marceli, ur. 31.12.1872/12.01.1873, syn **Jana Kucharskiego (30 l.) i Katarzyny
+  z Jóźwików (29 l.)** → `public/skany/wsola_1873_U_7.jpg`.
+- **Wsola 18/1874** (skan 6, lewa na dole): Józef, ur. 20.02/4.03.1874, te same rodzice; świadek Wojciech Magdzik 48 l.
+  → `public/skany/wsola_1874_U_18.jpg`.
+- Jan (ur. 1842, syn Piotra) = brat Józefa → Marceli i Józef to stryjeczni bracia Franciszka. Sylwester mógł być późniejszym
+  synem Jana (1879–1893 – brak skanów).
+- Ciekawostka: skorowidz Wsoli 1873 – bliźnięta Hernik Małgorzata i Łukasz; Waleria Hernik (2. żona Franciszka) ur. ok. 1873–74
+  – sprawdzić, czy pochodziła z parafii Wsola.
+- Jan, syn Franciszka i Katarzyny (zm. 1906, 6 l.): brak w skorowidzach Radomia św. Jana 1899 (jedn. 2930144, maszynowy
+  skorowidz na skanach 297–299: Kucharski Franciszek 972, Józef 347, Stanisław 518) i 1900 (jedn. 2930146, skan 309:
+  tylko Kucharska Bronisława 993, Jadwiga 1398, Marianna 1593, Michalina 1290, Wanda Sabina 512, Kucharski Stanisław 186).

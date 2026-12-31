@@ -65,3 +65,4 @@ Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `..
 | 31.12 ok. 14:50 | indeks: Цецилия Корсак | brak trafień |
 | 31.12 ok. 15:00 | indeks: Леокадия Могильницкая, ur. 1830–1850 | 18 wyników; 6VPP-6GGZ (ślub 4/1858 Kamieniec Litewski, film 007766176 zdj. 51) i 6VPG-BQH5 (chrzest Aleksandra 6/1859, zdj. 22) – oba skany przeczytane → porcja 102 |
 | 31.12 ok. 15:20 | indeks: Владислав Нелюбович, ojciec Бенедикт, ur. 1828–1840 | 74 luźnych – tylko znany ślub 1864 (Lubieszów); aktu urodzenia Władysława brak w indeksie |
+| 31.12 ok. 12:50 | indeks: Sylwester Kucharski, ur. 1855–1885 (661 luźnych, głównie Poznańskie/Galicja); dokładne imię + miejsce Radom | 0 trafień dla Radomia |

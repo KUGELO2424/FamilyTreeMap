@@ -141,3 +141,12 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - **Wniosek (niepewne):** Poczapów mógł przejść na Józefa po matce, Eudoksji Olszewskiej. Anna Olszewska Abramowiczowa byłaby wtedy jej krewną (pytanie 85).
 - **Pominięte:** DIR (dir.icm.edu.pl) pokazał stronę sprawdzania botów (403), więc z niego nie korzystano.
 - **Inny Poczapów:** AWAK t. 15 (Poczapowscy, woj. nowogródzkie) dotyczy innej miejscowości.
+
+## Porcja 120 (31.12.2026) – AWAK: Abramowicze, Olszewscy, Poczapów 1640–1670
+
+- **Przeszukane:** warstwa OCR wszystkich tomów AWAK (t. 13 nie dał się pobrać), filtrowana na Pińsk. Pominięto Żydów pińskich o nazwisku Abramowicz (t. 28).
+- **Wynik ujemny:** brak aktu przejścia Poczapowa od Anny Olszewskiej Abramowiczowej (1645) na Józefa Tukalskiego (1662).
+- **t. 8 nr 228 (1648):** Jan Abramowicz, strażnik oszmiański, z żoną Antoniną. Ich ojciec zapisał bazylianom Nowy Dwór w pow. pińskim, a spadkobiercy chcieli go odebrać. To szlachta z dobrami pińskimi; związek z Piotrem Abramowiczem nieznany.
+- **t. 34 nr 173 (atestacja z 1661 r., wpis piński z 1664 r.):** Jerzy Kazimierz Olszewski z żoną z Paplońskich i synem Aleksandrem był w niewoli w Swijażsku; spór o spadek po Paplońskich.
+- **Nie mylić:** Poczapów słonimski/nowogródzki (AWAK t. 18 z 1608 r., t. 15 z 1673–1678 r., panowie Poczapowscy) to inna wieś.
+- **Dalej:** oryginalne księgi grodzkie pińskie 1645–1662 (NIAB, Mińsk) – poza zasięgiem online.

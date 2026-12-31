@@ -61,3 +61,9 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - Marszałek lidzki: Bobrowicz t. 9 s. 149 też „Mięcisław”. Jan Nielubowicz (AVAK t. 20) nadal tylko kandydat.
 - Prawosławna encyklopedia t. 25 „Иосиф”: dobra rodowe Poczapowo, Lachowicze, Mutwica, Nienkowicze (bez źródła z epoki). Herbarz 1757 ma tuż po Tukalskich wzmiankę „w Pińskim Lachowice y Poczopow” (OCR, kontekst niejasny – sprawdzić na skanie).
 - Mutwica w archiwach: online brak inwentarzy XVIII w. D. Drozd, „Землевладельцы Минской губернии 1861–1900” (2012) ma Мутвица i Неньковичи z sygnaturami NIAB – trzeba książki. Rówieński archiwum obwodowe – do sprawdzenia.
+
+# Porcja 112 (31.12.2026) – skan herbarza 1757
+- Skan s. 374–375 (IA `jbc.bj.uj.edu.pl.NDIGSTDR016171`, karta n195; obrazek `.../page/n195_w2000.jpg`): synowie Stanisława – „Antoni Kapitan w Regimencie Dragonij Nayiaśnieyszego Królewicza Iego Mci Polskiego, w Woysku W. X. Lit.”, Walenty, Roch, Julian. Rodzic Antoni → Stanisław podniesiony do „pewne”.
+- Metropolita (Ana[stazy] = Atanazy) – po śmierci na Ukrainie „sługa Krzywicki, zfabrykowawszy testament”, zabrał dobra w pow. pińskim Lachowicze i Poczapów (+ jedne nieczytelne „Ste…”). Wyjaśnia, czemu te dobra wypadły z rodu.
+- Drugi egzemplarz: DBC / Ossolineum XVIII-16151 (dbc.wroc.pl).
+- Adam i Wawrzyniec Nielubowiczowie (taryfa 1690, Porozów) – w IA nic więcej.

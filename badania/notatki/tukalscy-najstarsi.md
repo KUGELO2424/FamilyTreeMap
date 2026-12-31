@@ -164,3 +164,23 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
   - Pelagia Truszkowa
   - Tymoteusz Melipowicz (?) z Horodyszcza (1634)
 - O rodzinie Tukalskich ten druk mówi więc tylko w rozdz. VIII, s. 25–26.
+
+## Porcja 122 – Lachowicze, Nienkowicze, Mutwica (SGKP i AWAK t. 1–39)
+
+- **AWAK t. 18 nr 350** (s. 407–409, skan 469): kopa w Popinie, 20 VI 1660. Wśród ludzi kopnych jest „z Lachowicz Harasym Samsonowicz, iegomości xiędza Tukalskiego”, obok poddanych pana Buceli i „pani Szyrminey”.
+  - To pierwsze źródło z epoki łączące Tukalskiego z Lachowiczami pińskimi.
+  - „Ksiądz Tukalski” to najpewniej Józef, wtedy archimandryta leszczyński (prawdopodobne).
+- **AWAK t. 18 nr 323** (10 XII 1649, s. 376, skan 437): zeznanie przed Jerzym Nielubowiczem Tukalskim, wojskim i podstarościm pińskim.
+  - Poddani Gabriela Tomaszewicza Szyrmy z Lachowicz, „pokozaczywszy się”, spalili dwór Zuzanny Jasińskiej we wsi Lachowicze (11 X 1648).
+  - Wśród nich był Matfiej Karpowicz. W 1660 r. ten sam Karpowicz jest poddanym „pani Szyrminey”, więc odczyt listy z 1660 r. się zgadza.
+- **SGKP t. 5 s. 56–57:** Lachowicze pińskie leżą przy drodze z Wólki Dostojowskiej do Janowa.
+  - W 1569 r. były dobrami stołowymi, potem niegrodowym starostwem lachowickim.
+  - Spustoszone w 1661 i 1678 r.; w 1776 r. trzymał je Onufry Bęklewski.
+  - O Tukalskich hasło milczy.
+- **SGKP t. 7 s. 105:** Nienkowicze to „dawniej własność biskupów unickich pińsko-turowskich, dziś Nielubowicza”. Są to więc dobra nabyte później (Czeppe: od 1761 r.), nie z czasów metropolity.
+- **Mutwica:** hasło w SGKP t. 6 s. 820 („dziedzictwo dawne Nielubowiczów”) mamy już z porcji 19.
+- **Wyniki ujemne w AWAK:**
+  - Mutwica występuje tylko jako pospolite słowo (bagno) i jako nazwa cerkwi w spisie brzeskim (t. 3).
+  - Nienkowicze z t. 37 to inna miejscowość.
+  - Pozostałe Lachowicze to nowogródzkie, trockie lub mścisławskie.
+- Nowe pytanie 86: jak Józef nabył część Lachowicz.

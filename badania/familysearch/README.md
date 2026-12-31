@@ -60,3 +60,7 @@ Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `..
 | 30.12 22:09 | indeks: Антон Нелюбович (4158550) | 100 luźnych (Немерович, Нестерович, Ненабович 1820) – Antoniego T.-N. brak |
 | 31.12 ok. 14:20 | indeks: Мальвина Тукальская (po zalogowaniu się przez użytkownika) | wyniki luźne, tylko USA i inne nazwiska; zgonu Malwiny z Jurkowskich brak |
 | 31.12 ok. 14:21 | indeks: Мальвина Нелюбович | 556 luźnych (Ненартович, Нестерович…), żadna nie nasza |
+| 31.12 ok. 14:30 | indeks: Мальвина Юрковская, ojciec Карл | trafienie 6VSL-RPSJ: zgon 1913, Pińsk – skan aktu 31/1913 przeczytany (film 007766806, zdj. 91) → porcja 102 |
+| 31.12 ok. 14:45 | indeks: Корсак (dokładne), ojciec Иван, ur. 1868–1885 | tylko znane śluby Anny 1896 i Janiny 1897; aktu urodzenia Anny brak |
+| 31.12 ok. 14:50 | indeks: Цецилия Корсак | brak trafień |
+| 31.12 ok. 15:00 | indeks: Леокадия Могильницкая, ur. 1830–1850 | 18 wyników; 6VPP-6GGZ (ślub 4/1858 Kamieniec Litewski, film 007766176 zdj. 51) i 6VPG-BQH5 (chrzest Aleksandra 6/1859, zdj. 22) – oba skany przeczytane → porcja 102 |

@@ -42,3 +42,9 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 ## Następne kroki
 - Urzędnicy WKL – spisy (wojscy i podstarościowie pińscy XVII w.).
 - Gdzie leżą Ostrowicze nad jeziorem Uzkim (Ładzin, Sosznia, Wyłaz, Porochońsk – okolice Pińska).
+
+# Porcja 109 (31.12.2026) – Jerzy poseł 1648, herbarz 1757, Ostrowicze
+- Volumina legum (IA `volumina-legum`) i O. Pietruski „Elektorów poczet” (1845): Jerzy Nielubowicz Tukalski – poseł powiatu pińskiego 1648.
+- „Herbarz wielu domów…” 1757 (IA `jbc.bj.uj.edu.pl.NDIGSTDR016171`): „Procedencyja Tukalskich Nielubowiczów h. Kościesza” – źródło linii Stefan → Bartłomiej → Lenart → Melchior; linia pińska (wojski piński, ojciec metropolity) opisana osobno, bez połączenia. „Grzegorz” 1648 = Jerzy z Volumina legum.
+- Ostrowicze = Астравічы / Островичи, sielsowiet Porochońsk, rejon piński (OSM relation/7467278; 52.1637, 26.3714). Wyłazy, Sosna, Porochońsk z aktu 1648 – w promieniu 9 km.
+- Puste: IA „Dymitr Nielubowicz” (0 trafień).

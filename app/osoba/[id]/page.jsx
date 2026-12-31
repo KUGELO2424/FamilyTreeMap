@@ -1,9 +1,9 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { q, rodzina } from '@/lib/db';
-import { Kafelek, Znaczek } from '@/components/Klocki';
-import { RODY, data, kolorRodu, pelneImie } from '@/lib/slowa';
-import { GaleriaSkanow } from '@/components/Skany';
+import { Kafelek, LegendaPewnosci, Znaczek } from '@/components/Klocki';
+import { RODY, data, kolorRodu, lata, pelneImie } from '@/lib/slowa';
+import { GaleriaSkanow } from '@/components/Podglad';
 import Zyciorys from '@/components/Zyciorys';
 import { SQL_WZMIANKI, wzmiankiZZycia } from '@/lib/zdarzenia';
 
@@ -45,18 +45,32 @@ export default async function Osoba({ params }) {
   const ur = data(o.ur_data, o.ur_rok, o.ur_okolo);
   const zg = data(o.zg_data, o.zg_rok, o.zg_okolo);
 
+  const spis = [
+    ['zyciorys', 'Życiorys'],
+    skany.length && ['skany', 'Skany', skany.length],
+    ['zrodla', 'Skąd to wiemy', dowody.length],
+    pytania.length && ['pytania', 'Czego nie wiemy', pytania.length],
+    ciekawostki.length && ['ciekawostki', 'Ciekawostki', ciekawostki.length],
+  ].filter(Boolean);
+
   return (
     <>
-      <p className="podpowiedz"><Link href={`/?od=${id}`}>Zobacz przodków tej osoby w drzewie</Link></p>
+      <nav className="na-skroty" aria-label="Ta osoba w innych widokach">
+        <Link className="guzik jasny maly" href={`/?od=${id}`}>Przodkowie w drzewie</Link>
+        <Link className="guzik jasny maly" href={`/rodzina?kto=${id}`}>Na planszy całej rodziny</Link>
+      </nav>
 
-      <p className="etykieta">{rodzice.length ? 'Rodzice' : 'Rodziców jeszcze nie znamy'}</p>
+      <p className="etykieta pierwsza">{rodzice.length ? 'Rodzice' : 'Rodziców jeszcze nie znamy'}</p>
       {rodzice.length > 0 && (
         <div className="pietro">{rodzice.map((x) => <Kafelek key={x.rodzic} o={x.o} />)}</div>
       )}
 
-      <section className={`karta glowna ${k !== null ? 'r' + k : ''}`}>
-        <div className="rzad" style={{ justifyContent: 'space-between' }}>
-          <h1 style={{ margin: 0 }}>{pelneImie(o)}</h1>
+      <section className={`karta glowna ${k !== null ? 'r' + k : ''}`} aria-labelledby="imie">
+        <div className="osoba-tytul">
+          <div>
+            <h1 id="imie">{pelneImie(o)}</h1>
+            <span className="lata">{lata(o)}</span>
+          </div>
           <Znaczek p={o.pewnosc} />
         </div>
         <dl className="fakty">
@@ -64,7 +78,7 @@ export default async function Osoba({ params }) {
           <dd>{ur ?? 'nie wiemy'}{o.ur_miejsce_nazwa ? `, ${o.ur_miejsce_nazwa}${o.ur_miejsce_pewne ? '' : ' (?)'}` : ''}</dd>
           <dt>Śmierć</dt>
           <dd>{o.zyje ? 'żyje' : zg ? `${zg}${o.zg_miejsce_nazwa ? `, ${o.zg_miejsce_nazwa}` : ''}` : 'nie wiemy'}</dd>
-          {o.rod.length > 0 && (<><dt>Ród</dt><dd>{o.rod.map((x) => RODY[x]?.nazwa ?? x).join(', ')}</dd></>)}
+          {o.rod.length > 0 && (<><dt>Gałąź</dt><dd>{o.rod.map((x) => RODY[x]?.nazwa ?? x).join(', ')}</dd></>)}
           {malzenstwa.map((m) => (
             <MalzenstwoWiersz key={m.id} m={m} />
           ))}
@@ -83,26 +97,34 @@ export default async function Osoba({ params }) {
           <div className="pietro">{malzenstwa.map((m) => <Kafelek key={m.id} o={m.o} />)}</div>
         </>
       )}
-      <p className="etykieta">{dzieci.length ? 'Dzieci' : 'Dzieci nie mamy w drzewie'}</p>
+      <p className="etykieta">{dzieci.length ? `Dzieci (${dzieci.length})` : 'Dzieci nie mamy w drzewie'}</p>
       {dzieci.length > 0 && <div className="pietro">{dzieci.map((x) => <Kafelek key={x.dziecko} o={x.o} />)}</div>}
 
       {rodzenstwo.length > 0 && (
-        <details className="karta" style={{ marginTop: '1.5rem' }}>
+        <details className="karta" style={{ marginTop: '1.5rem' }} open={rodzenstwo.length <= 6}>
           <summary>Rodzeństwo ({rodzenstwo.length})</summary>
           <div className="pietro" style={{ justifyContent: 'flex-start' }}>{rodzenstwo.map((x) => <Kafelek key={x.id} o={x} />)}</div>
         </details>
       )}
 
-      <Zyciorys o={o} rodzice={rodzice} malzenstwa={malzenstwa} dzieci={dzieci} dowody={dowody} wzmianki={wzmianki} />
+      <nav className="spis" aria-label="Na tej stronie">
+        {spis.map(([h, n, ile]) => <a key={h} href={`#${h}`}>{n}{ile ? <span>{ile}</span> : null}</a>)}
+      </nav>
+
+      <div id="zyciorys">
+        <Zyciorys o={o} rodzice={rodzice} malzenstwa={malzenstwa} dzieci={dzieci} dowody={dowody} wzmianki={wzmianki} />
+      </div>
 
       {skany.length > 0 && (
         <>
-          <h2>Zdjęcia i skany</h2>
+          <h2 id="skany">Zdjęcia i skany</h2>
+          <p className="podpowiedz">Kliknij skan, żeby obejrzeć go na całym ekranie i powiększyć.</p>
           <GaleriaSkanow skany={skany} />
         </>
       )}
 
-      <h2>Skąd to wiemy</h2>
+      <h2 id="zrodla">Skąd to wiemy</h2>
+      <LegendaPewnosci />
       {dowody.length === 0 ? (
         <p>Nie mamy jeszcze żadnego dokumentu o tej osobie.</p>
       ) : (
@@ -121,7 +143,7 @@ export default async function Osoba({ params }) {
 
       {pytania.length > 0 && (
         <>
-          <h2>Czego jeszcze nie wiemy</h2>
+          <h2 id="pytania">Czego jeszcze nie wiemy</h2>
           <ul className="lista">
             {pytania.map((p) => (
               <li key={p.id} className="karta"><b>{p.tresc}</b>{p.jak_sprawdzic && <details className="notatki"><summary>Jak to sprawdzić</summary><p>{p.jak_sprawdzic}</p></details>}</li>
@@ -132,7 +154,7 @@ export default async function Osoba({ params }) {
 
       {ciekawostki.length > 0 && (
         <>
-          <h2>Ciekawostki</h2>
+          <h2 id="ciekawostki">Ciekawostki</h2>
           <ul className="lista">{ciekawostki.map((c) => <li key={c.id} className="karta"><h3>{c.tytul}</h3><p>{c.tresc}</p></li>)}</ul>
         </>
       )}
@@ -144,8 +166,8 @@ const POKAZ = 5;
 
 function Dowod({ d }) {
   return (
-    <li className="karta">
-      <div className="rzad" style={{ justifyContent: 'space-between' }}>
+    <li className="karta dowod">
+      <div className="naglowek-dowodu">
         <Link href={`/dokumenty/${d.id}`}>{d.tytul}</Link>
         <Znaczek p={d.pewnosc} />
       </div>
@@ -160,7 +182,7 @@ function MalzenstwoWiersz({ m }) {
   return (
     <>
       <dt>Ślub</dt>
-      <dd>{[kiedy, m.miejsce_nazwa].filter(Boolean).join(', ') || 'data nieznana'}<br /><small>{m.o.plec === 'K' ? 'żona' : 'mąż'}: {pelneImie(m.o)}</small></dd>
+      <dd>{[kiedy, m.miejsce_nazwa].filter(Boolean).join(', ') || 'data nieznana'}<br /><small>{m.o.plec === 'K' ? 'żona' : 'mąż'}: <Link href={`/osoba/${m.o.id}`}>{pelneImie(m.o)}</Link></small></dd>
     </>
   );
 }

@@ -10,43 +10,45 @@ Ma być jasno, ciepło i prosto, tak żeby poradziła sobie i babcia, i dziecko.
 
 ## Wygląd
 
-**Tło i karty.** Tło jest bardzo jasnoniebieskie, a treść leży na białych kartach z cienką niebieskoszarą ramką. Prawie nie ma cieni.
+Od grudnia 2026 strona ma charakter rodzinnego archiwum: papier, atrament i odrobina złota. Zasady czytelności zostały te same.
 
-**Akcent.** Jeden mocny niebieski na przyciski, linki i to, co wybrane. Do tego słoneczny żółty, ale oszczędnie: pasek pod menu, ramka najważniejszej karty i obwódka przy chodzeniu klawiaturą.
+**Tło i karty.** Tło jest ciepłe, papierowe (`#f6f1e7`), a treść leży na kremowych kartach z cienką ramką i bardzo lekkim cieniem.
 
-**Kształty.** Przyciski i filtry to pełne „pigułki”. Karty mają duże zaokrąglenia, inicjały osób siedzą w kółkach.
+**Akcent.** Jeden atramentowy granat na przyciski, linki i to, co wybrane. Złoto oszczędnie: podwójna ramka głównej karty, kropki dekad na osi czasu, obwódka przy chodzeniu klawiaturą.
 
-**Pismo.** Jeden krój, Nunito (Google Fonts), bo jest okrągły i przyjazny. Hierarchię robi grubość: zwykły tekst 500, przyciski i nagłówki 800, logo 900. Wiersz tekstu ma najwyżej około 62 znaków.
+**Kształty.** Przyciski mają łagodnie zaokrąglone rogi, filtry są pigułkami, inicjały osób siedzą w kółkach.
 
-**Kolory grup.** Cztery rody mają cztery kolory: niebieski, fioletowy, zielony i pomarańczowy. Każdy występuje w dwóch wersjach: mocnej (ramka, linia, kółko) i bladej (tło karty). Ten sam ród ma wszędzie ten sam kolor.
+**Pismo.** Dwa kroje z Google Fonts: szeryfowy **Fraunces** na nagłówki, imiona i życiorys (jak w dawnych księgach) i bezszeryfowy **Source Sans 3** na resztę tekstu. Wiersz tekstu ma najwyżej około 66 znaków.
+
+**Kolory gałęzi.** Cztery gałęzie mają cztery przygaszone kolory: granat, śliwkowy, butelkowa zieleń i rdza. Każdy w dwóch wersjach: mocnej (pasek z lewej strony kafelka, linia, kółko) i bladej (tło).
 
 ```css
 :root {
-  --tlo: #f3f8fd;     /* tło strony */
-  --karta: #fff;      /* karty */
-  --tekst: #1b2b44;   /* tekst, granat zamiast czerni */
-  --cichy: #4c5d78;   /* tekst mniej ważny */
-  --linia: #cfdceb;   /* ramki */
-  --akcent: #1a5fb4;  /* przyciski, linki, wybrane */
-  --slonce: #ffd45e;  /* żółty, oszczędnie */
+  --tlo: #f6f1e7;     /* papier */
+  --karta: #fffdf8;   /* karty */
+  --tekst: #2b241c;   /* atrament zamiast czerni */
+  --cichy: #5d5245;   /* tekst mniej ważny */
+  --linia: #ddd1bc;   /* ramki */
+  --akcent: #22507a;  /* przyciski, linki, wybrane */
+  --slonce: #d3a13a;  /* złoto, oszczędnie */
 
-  /* kolory grup: mocny i blady */
-  --r0: #1a5fb4; --r0t: #e3effc;
-  --r1: #7a3fa0; --r1t: #f3e8fa;
-  --r2: #1d7a46; --r2t: #e2f5e9;
-  --r3: #b4500b; --r3t: #fdeedd;
+  /* kolory gałęzi: mocny i blady */
+  --r0: #23527f; --r0t: #e7eef6;
+  --r1: #6e3b7f; --r1t: #f2e9f4;
+  --r2: #2e6a45; --r2t: #e5f0e7;
+  --r3: #9c4a16; --r3t: #f8eadd;
 }
 ```
 
 ## Klocki, z których zbudowana jest strona
 
-**Menu.** Biały pasek u góry, żółta kreska pod spodem. Po lewej nazwa strony, obok pigułki z zakładkami. Bieżąca zakładka jest niebieska z białym tekstem. Na telefonie zakładki zawijają się do drugiego rzędu, nie ma ukrytego menu.
+**Nagłówek.** Przyklejony do góry: znak i nazwa strony, zakładki i szukajka osób (klawisz „/”). W węższym oknie zakładki schodzą do drugiego rzędu, a na telefonie przewijają się w bok. Nie ma ukrytego menu.
 
-**Przycisk.** Niebieska pigułka z grubym tekstem. Mniej ważny przycisk jest biały z ramką.
+**Przycisk.** Granatowy prostokąt z zaokrąglonymi rogami, co najmniej 44 px wysokości. Mniej ważny przycisk jest kremowy z ramką.
 
-**Kafelek osoby.** Kółko z inicjałami, obok imię i nazwisko grubo, pod spodem daty drobniej. Cały kafelek jest linkiem. Gdy czegoś nie jesteśmy pewni, ramka jest przerywana.
+**Kafelek osoby.** Kółko z inicjałami, obok imię i nazwisko grubo, pod spodem daty drobniej. Z lewej pasek w kolorze gałęzi. Cały kafelek jest linkiem. Gdy czegoś nie jesteśmy pewni, ramka jest przerywana, a przy datach stoi „? niepewne” albo „≈ możliwe”.
 
-**Główna karta.** Na stronie osoby jest jedna duża karta z żółtą ramką. Rodzice stoją nad nią, dzieci pod nią, więc układ sam tłumaczy, kto jest kim.
+**Główna karta.** Na stronie osoby jest jedna duża karta z cienką złotą ramką i paskiem gałęzi u góry. Rodzice stoją nad nią, małżonkowie i dzieci pod nią, połączeni kreską, więc układ sam tłumaczy, kto jest kim. Niżej przyklejony spis treści strony: Życiorys, Skany, Skąd to wiemy, Czego nie wiemy.
 
 **Znaczek pewności.** Mała kolorowa pigułka z ikoną i słowem: „✓ Potwierdzone”, „≈ Bardzo możliwe”, „? Nie wiemy na pewno”. Kolor nigdy nie jest jedyną wskazówką.
 
@@ -92,19 +94,21 @@ Ma być jasno, ciepło i prosto, tak żeby poradziła sobie i babcia, i dziecko.
 5. **Pusty wynik ma wyjście.** „Nic takiego nie mamy” i obok link „Pokaż wszystko”.
 6. **Telefon tak samo ważny jak komputer.** Nic nie wystaje w bok. Szerokie rzeczy, jak drzewo czy tabela, przesuwają się we własnej ramce.
 7. **Mało ruchu.** Nowe elementy delikatnie się pojawiają i tyle. Kto wyłączył animacje w systemie, nie widzi ich wcale.
-8. **Da się używać bez myszki.** Wszystko działa klawiaturą, a wybrany element ma grubą żółtą obwódkę.
+8. **Da się używać bez myszki.** Wszystko działa klawiaturą, a wybrany element ma wyraźną złotą obwódkę.
+9. **Do każdej osoby dwa kliknięcia.** Szukajka w nagłówku, a na stronie osoby rodzice nad kartą, małżonkowie i dzieci pod nią.
+10. **Skan ogląda się na miejscu.** Kliknięcie otwiera go na cały ekran z powiększaniem; plik w nowej karcie to tylko dodatkowa opcja.
 
 ## Czego unikamy
 
 - cieni, gradientów i ozdób, które nic nie mówią
 - szarego drobnego tekstu, którego nie da się przeczytać
 - ukrytego menu z trzema kreskami
-- wyskakujących okienek
-- kilku krojów pisma i wielu kolorów akcentu naraz
+- wyskakujących okienek (wyjątek: podgląd skanu na cały ekran, zamykany Esc)
+- więcej niż dwóch krojów pisma i wielu kolorów akcentu naraz
 
 ## Technicznie
 
-- Next.js i React, a style to jeden zwykły plik CSS, trochę ponad 100 linii. Bez Tailwinda i bez gotowej biblioteki komponentów.
+- Next.js i React, a style to jeden zwykły plik CSS, ok. 300 linii. Bez Tailwinda i bez gotowej biblioteki komponentów.
 - Kolory są zmiennymi CSS, więc cały wygląd zmienia się w jednym miejscu. Rozmiary są w `rem`, więc całą stronę powiększa się jedną linijką.
 - Zwijanie robi zwykły znacznik HTML `<details>`, bez JavaScriptu.
 - Wybrane filtry są w adresie strony, więc działa przycisk „wstecz” i można komuś wysłać link do tego, co się widzi.
@@ -114,6 +118,6 @@ Ma być jasno, ciepło i prosto, tak żeby poradziła sobie i babcia, i dziecko.
 ## Od czego zacząć u siebie
 
 1. Wkleić kolory z góry i podmienić `--akcent` i `--slonce` na swoje dwa.
-2. Podłączyć jeden przyjazny krój pisma.
+2. Podłączyć dwa kroje: szeryfowy na nagłówki i czytelny bezszeryfowy na tekst.
 3. Zrobić trzy klocki: przycisk, kartę i pigułkę filtra. Z nich da się złożyć prawie całą stronę.
 4. Pokazać komuś, kto nie zna projektu, i patrzeć w milczeniu, gdzie się zatrzyma.

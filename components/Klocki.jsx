@@ -4,7 +4,19 @@ import { PEWNOSC, RODY, inicjaly, kolorRodu, koloryRodow, lata, pelneImie } from
 export function Znaczek({ p }) {
   const z = PEWNOSC[p];
   if (!z) return null;
-  return <span className={`znaczek ${z.klasa}`}><span aria-hidden="true">{z.znak}</span>{z.slowo}</span>;
+  return <span className={`znaczek ${z.klasa}`} title={z.opis}><span aria-hidden="true">{z.znak}</span>{z.slowo}</span>;
+}
+
+// Co znaczą znaczki pewności – rozwijane objaśnienie przy źródłach.
+export function LegendaPewnosci() {
+  return (
+    <details className="legenda-pewnosci">
+      <summary>Co znaczą znaczki pewności?</summary>
+      <ul>
+        {Object.keys(PEWNOSC).map((p) => <li key={p}><Znaczek p={p} /><span>{PEWNOSC[p].opis}</span></li>)}
+      </ul>
+    </details>
+  );
 }
 
 export function Kafelek({ o, klasa = '' }) {
@@ -18,7 +30,7 @@ export function Kafelek({ o, klasa = '' }) {
   return (
     <Link href={`/osoba/${o.id}`} title={pelneImie(o)} className={`osoba ${k !== null ? 'r' + k : ''} ${niepewna ? 'niepewna' : ''} ${klasa}`}>
       <span className="kolko" aria-hidden="true" style={tecza}>{inicjaly(o)}</span>
-      <span><b>{pelneImie(o)}</b><small>{lata(o)}{niepewna ? ' · niepewne' : ''}</small></span>
+      <span><b>{pelneImie(o)}</b><small>{lata(o)}{niepewna ? ' · ? niepewne' : o.pewnosc === 'prawdopodobne' ? ' · ≈ możliwe' : ''}</small></span>
     </Link>
   );
 }

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { rodzina, KORZEN } from '@/lib/db';
 import { Kafelek } from '@/components/Klocki';
 import { pelneImie } from '@/lib/slowa';
+import Szukajka from '@/components/Szukajka';
 
 export const dynamic = 'force-dynamic';
 
@@ -15,17 +16,21 @@ export default async function Drzewo({ searchParams }) {
 
   return (
     <>
-      <h1>Drzewo</h1>
-      <p className="podpowiedz">
-        Od lewej {pelneImie(r.osoby.get(od))}, w prawo coraz dawniejsi przodkowie. Kliknij osobę, żeby zobaczyć, skąd o niej wiemy.
-      </p>
+      <header className="naglowek-strony">
+        <span className="metka">{r.osoby.size} osób · {najglebiej} pokoleń</span>
+        <h1>{od === KORZEN ? 'Drzewo rodziny' : `Przodkowie: ${pelneImie(r.osoby.get(od))}`}</h1>
+        <p className="podpowiedz">
+          Od lewej {pelneImie(r.osoby.get(od))}, w prawo coraz dawniejsi przodkowie. Kliknij osobę, żeby zobaczyć jej rodzinę, życiorys i dokumenty.
+        </p>
+        {od === KORZEN && <Szukajka duza />}
+      </header>
       <div className="rzad">
         {pokolenia < najglebiej && <Link className="guzik" href={adres(pokolenia + 2)} scroll={false}>+ Pokaż rodziców (dalsze pokolenia)</Link>}
         {pokolenia < najglebiej && <Link className="guzik jasny" href={adres(najglebiej)} scroll={false}>Pokaż wszystkich przodków</Link>}
         {pokolenia > 3 && <Link className="guzik jasny" href={adres(3)} scroll={false}>− Mniej pokoleń</Link>}
         {od !== KORZEN && <Link className="guzik jasny" href="/">Wróć do początku drzewa</Link>}
       </div>
-      <p className="podpowiedz">Widać {Math.min(pokolenia, najglebiej)} z {najglebiej} pokoleń. Na telefonie drzewo przesuwa się w bok.</p>
+      <p className="podpowiedz">Widać {Math.min(pokolenia, najglebiej)} z {najglebiej} pokoleń. Drzewo przesuwa się w bok.</p>
       <div className="ramka-przewijana">
         <Galaz r={r} id={od} zostalo={pokolenia - 1} />
       </div>

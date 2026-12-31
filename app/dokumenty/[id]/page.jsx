@@ -4,7 +4,8 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { q } from '@/lib/db';
 import { Notatka, Znaczek } from '@/components/Klocki';
-import { sciezkaSkanu, zrodloSkanu } from '@/components/Skany';
+import { zrodloSkanu } from '@/components/Skany';
+import { SkanyDokumentu } from '@/components/Podglad';
 
 export const dynamic = 'force-dynamic';
 
@@ -33,9 +34,9 @@ export default async function Dokument({ params }) {
 
   return (
     <>
-      <p className="podpowiedz"><Link href="/dokumenty">← Wszystkie dokumenty</Link></p>
+      <p className="na-skroty"><Link className="guzik jasny maly" href="/dokumenty">← Wszystkie dokumenty</Link></p>
       <section className="karta glowna">
-        <small className="podpowiedz">{d.rodzaj}{d.rok ? ` · ${d.rok}` : ''}{d.nr_aktu ? ` · akt nr ${d.nr_aktu}` : ''}</small>
+        <span className="metka">{d.rodzaj}{d.rok ? ` · ${d.rok}` : ''}{d.nr_aktu ? ` · akt nr ${d.nr_aktu}` : ''}</span>
         <h1 className="tytul-dokumentu">{d.tytul}</h1>
         <dl className="fakty">
           {d.parafia && (<><dt>Parafia</dt><dd>{d.parafia_nazwa ?? d.parafia}</dd></>)}
@@ -53,16 +54,8 @@ export default async function Dokument({ params }) {
       {d.obrazy?.length > 0 && (
         <>
           <h2>{d.obrazy.length > 1 ? 'Skany' : 'Skan'}</h2>
-          <p className="podpowiedz">Kliknij skan, żeby otworzyć go w pełnej wielkości i powiększyć.</p>
-          {d.obrazy.map((src, i) => (
-            <figure key={src} className="karta skan">
-              <a href={sciezkaSkanu(src)} target="_blank" rel="noreferrer">
-                {/* Zwykły <img> w pełnej jakości – pismo ma być czytelne. */}
-                <img src={sciezkaSkanu(src)} alt={`Skan ${i + 1}: ${d.tytul}`} loading={i ? 'lazy' : 'eager'} />
-              </a>
-              {zrodloSkanu(d.url) && <figcaption>Źródło: {zrodloSkanu(d.url)}</figcaption>}
-            </figure>
-          ))}
+          <p className="podpowiedz">Kliknij skan, żeby obejrzeć go na całym ekranie: kółko myszy albo dwa palce powiększają, przeciąganie przesuwa.</p>
+          <SkanyDokumentu obrazy={d.obrazy} tytul={d.tytul} zrodlo={zrodloSkanu(d.url)} />
         </>
       )}
 
@@ -92,8 +85,8 @@ export default async function Dokument({ params }) {
       {osoby.length === 0 ? <p>Nie powiązaliśmy go jeszcze z nikim z drzewa.</p> : (
         <ul className="lista">
           {osoby.map((o, i) => (
-            <li key={i} className="karta">
-              <div className="rzad" style={{ justifyContent: 'space-between' }}>
+            <li key={i} className="karta dowod">
+              <div className="naglowek-dowodu">
                 <span><Link href={`/osoba/${o.id}`}>{o.imie} {o.nazwisko}</Link> – {o.rola}</span>
                 <Znaczek p={o.pewnosc} />
               </div>

@@ -1,6 +1,7 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "strona", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3010 }
+    { "name": "strona", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3010 },
+    { "name": "design", "runtimeExecutable": "npx", "runtimeArgs": ["next", "dev", "-p", "3020"], "port": 3020 }
   ]
 }

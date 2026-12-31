@@ -85,3 +85,29 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - Aloizy Tukalski-Nielubowicz: w IA (pełny tekst, PL i RU) nic poza Kuryerem Litewskim 1823–1829. Rodzice dalej nieznani (pytanie 82).
 - Słonim, wg Kuryera Litewskiego: Ignacy Nielubowicz – regent grodzki 1821–1822, potem ziemski 1824–1828; Adam Nielubowicz – regent ziemski 1820–1829 (m.in. ogłoszenie o dobrach Planta w Radzyńskiem, 1830?). Żaden nie pisze się „Tukalski”.
 - Grodno (Памятные книжки Гродненской губ.): Осип Адамович i Болеслав Адамович Нелюбовичи (urzędnicy od 1864–1866, rz.-kat., Gimnazjum Grodzieńskie) – może synowie regenta Adama; Виктор Осипович – adwokat w Grodnie ok. 1900; Wiktor Nielubowicz, adwokat, Grodno 1930. Osobna gałąź bez przydomka – nie dodana; ewentualne pokrewieństwo z linią wołkowyską (Melchior, Cierechowicze) niesprawdzalne.
+
+## Porcja 116 (31.12.2026) – Kupiatycze i katalog BN
+
+**„Киевская старина” 1904, t. 84 (marzec), s. 413 nn.** (IA `kievstar1904`): artykuł o wierszowanym żywocie św. Makarego Tokarewskiego.
+- Józef Nielubowicz-Tukalski był igumenem kupiatyckim w 1645 i 1646 r. Źródłem jest skarga hieromnicha Palemona Jewniewicza o gwałt (AWAK t. 3 s. 49).
+- Igumenem pozostał do 1654 r., potem został starszym monasteru Św. Ducha w Wilnie (za Czistowiczem). Po nim igumenem kupiatyckim był Makary Tokarewski.
+- **Kalnofojski 1638** (Paregon cudów obrazu kupiatyckiego, rozdz. VIII–IX): rody Tukalskich i Tokarewskich należą do woj. brzeskiego, a „Dymitr Tukalski” pochował swoje dzieci w krypcie cerkwi monasteru kupiatyckiego. Prawdopodobnie chodzi o ojca metropolity (dowód: prawdopodobne).
+- 1 II 1674 metropolita uciekł z Kaniowa do Czehrynia. Zmarł 26 VII 1675.
+- Do sprawdzenia: oryginał Kalnofojskiego (1638) i AWAK t. 3 s. 49.
+
+**Katalog BN** (22 rekordy „Tukalski-Nielubowicz”):
+- Rękopisy we własnych zbiorach BN:
+  - Rps akc. 8268 – „Polesie” (1952).
+  - Rps 18407 III – „Monografia większej własności ziemskiej powiatu pińskiego” (Radom 1966/67, 114 k.).
+  - Rps akc. 8713 – kronika korporacji „Kujawja” (1924–1965).
+  - Rps akc. 8306 – odpis „Ostatniego kalendarzyka” Rodziewiczówny.
+- Rekordy Ossolineum potwierdzają opis z porcji 69. „Pół wieku wspomnień” (15444/II) ma 9 woluminów.
+- Nic nie jest zdigitalizowane: katalog nie ma linków, a w Polonie brak tych pozycji.
+- Druki pośmiertne:
+  - Karta 87 (2016) s. 12–19, „Obieranie dworu” (o Mutwicy).
+  - Glaukopis 29 (2013) s. 250–281.
+  - Notatnik Janowiecki 14.
+  - **Ukraiński przekład historii rodziny**: „Історія родини Тукальських-Нелюбовичів і Рівненське Полісся”, cz. 1 (Równe 2011).
+- O rodzinie: **M. Czeppe 2025**, „Żywot Mateusza Tukalskiego Nielubowicza dla PSB: czy jest wyjście z tego labiryntu?”, s. 285–323.
+- Pytanie 83: przeczytać te druki (tylko fakty).
+- Polona ma też dwa portrety „Marii Nielubowicz” (1876/77 i ok. 1910). Ich związek z rodziną jest nieznany i nie zostały dodane.

@@ -55,3 +55,9 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - AVAK t. 20 nr 14 (3.12.1598) i 157 (8.01.1607): Jan Nielubowicz, marszałek lidzki, ż. Zofia Ryłówna, kamienica przy Świętojańskiej w Wilnie. Herbarz: marszałek lidzki „Mieczysław” – pytanie 81.
 - Bez wyniku: IA FTS „Bartłomiej/Stefan/Melchior Tukalski”, „Тукальский Волковыск”; AVAK nie ma Tukalskich wołkowyskich. Ciągłości Mutwicy 1650–1800 nie ma w drukach – zostaje NIAB/LVIA (inwentarze, księgi grodzkie pińskie).
 - Na marginesie: Kuryer Litewski 1825 – Adam Tukalski Nielubowicz, podsędek ziemski piński (już w porcji 87).
+
+# Porcja 111 (31.12.2026) – taryfa wołkowyska 1690, dobra metropolity
+- Regestr podymnego pow. wołkowyskiego 1690 (Wiadomości Studium Historii Prawa Litewskiego t. 1, 1938; IA `jbc.bj.uj.edu.pl.NDIGCZAS017134_1938_001`): Malcher Nielubowicz – Cierechowicze, par. Międzyrzecz (s. 228); Adam Nielubowicz i Wawrzyniec Nielub[owicz] (Leskow) – par. Porozów. Ponoć oryginał w zbiorach Bychowców; księgi grodzkie wołkowyskie w Wilnie (AAD 10627–10630) zdekompletowane.
+- Marszałek lidzki: Bobrowicz t. 9 s. 149 też „Mięcisław”. Jan Nielubowicz (AVAK t. 20) nadal tylko kandydat.
+- Prawosławna encyklopedia t. 25 „Иосиф”: dobra rodowe Poczapowo, Lachowicze, Mutwica, Nienkowicze (bez źródła z epoki). Herbarz 1757 ma tuż po Tukalskich wzmiankę „w Pińskim Lachowice y Poczopow” (OCR, kontekst niejasny – sprawdzić na skanie).
+- Mutwica w archiwach: online brak inwentarzy XVIII w. D. Drozd, „Землевладельцы Минской губернии 1861–1900” (2012) ma Мутвица i Неньковичи z sygnaturami NIAB – trzeba książki. Rówieński archiwum obwodowe – do sprawdzenia.

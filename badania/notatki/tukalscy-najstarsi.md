@@ -119,3 +119,15 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - Wniosek: małżeństwo Dymitra i Eudoksji Olszewskiej potwierdza źródło z epoki. Oboje mają teraz pewność „pewne”. Ich związek z metropolitą (rodzic) zostaje na poziomie „prawdopodobne”, bo opiera się tylko na PSB.
 - Na s. 25 jest nagrobek „Olszewscy Bráciá”, zabitych przez mieszczan pińskich. Mogą to być krewni Eudoksji (niepewne).
 - W rozdz. IX (cuda) na przejrzanych stronach nie ma Tukalskich. Wzmianka o Marynie Tokarewskiej nie została sprawdzona.
+
+## Porcja 118 (31.12.2026) – bracia Olszewscy i ród Eudoksji
+
+- **„Parergon” s. 25:** nagrobek „Olszewscy Bráciá” w babińcu cerkwi kupiatyckiej, zginęli w zwadzie z mieszczanami pińskimi. Imion nie podano.
+- **Niesiecki-Bobrowicz t. 7 (s. 87–95)** i **Uruski t. 12 (s. 319–330, Polona, czytane ze skanów):** nie ma Olszewskich pińskich z ok. 1600 r. ani Eudoksji.
+  - Jedyna ruska gałąź na Litwie to Olszewscy **h. Haki**, wywodzący się od bojara Iwana Olchowika. W 1532 r. dostał wieś Holszewo/Olszewo w star. zdzitowskim, pow. słonimski. W 1562 r. nadanie potwierdzono jego synom: Jan, Fiedor, Piotr, Iwan, Andrzej, Roman i Ostafi.
+  - Ślepowronowie litewscy przyszli dopiero ok. 1600 r. w okolice Lidy i Oszmiany. Maciejowice w woj. brzeskim to XVIII w.
+- **AWAK t. 18:**
+  - Nr 130 (1593, gród słonimski): Iwan Olszewski, jego bratanek Filon Piotrowicz Olszewski i „pani Andrzejowa Olszewska”. Zgadza się to z rodowodem h. Haki.
+  - Nr 295 (1645, Pińsk, s. 847–848): „Anna Olszewska Piotrowa Abramowiczowa, ziemianka hospodarska powiatu pińskiego”. Jej poddany to Roman Fedkowicz **Poczapowski**, a Poczapów był rodowym majątkiem metropolity.
+- **Wniosek:** ród Eudoksji nieustalony. Hipoteza h. Haki albo pińskich Olszewskich jest niepewna (pytanie 84). Nikogo nie dodano do drzewa.
+- **Nie znaleziono w archive.org (pełny tekst):** „Olszewska Tukalski”, „Ольшевская Тукальский”, „Olszewscy Kupiatycze”.

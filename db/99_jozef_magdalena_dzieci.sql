@@ -43,3 +43,6 @@ update osoba set uwagi = uwagi || ' Porcja 99: z Józefem miała synów Józefa 
   where id = 'magdalena-kucharska-bochenska';
 update osoba set uwagi = uwagi || ' Porcja 99: z drugą żoną Magdaleną synowie Józef (1876) i Leon (1878); w skorowidzach urodzeń Wsoli 1876–1878 nie ma Franciszka. Roczniki 1879–1893 są bez skanów w Szukajwarchiwach.'
   where id = 'franciszek-kucharski-1865';
+
+update pytanie set jak_sprawdzic = jak_sprawdzic || ' Porcja 99: Wsola – Kucharscy w skorowidzach urodzeń 1876–1878 to tylko Józef (31/1876), Józefa (42/1876), Andrzej (70/1876) i Leon (22/1878); w latach 1862–1872 (Geneteka) jedyny Franciszek to ten z 1869 r. Lat 1879–1894 Wsoli nie ma ani w Szukajwarchiwach, ani w Metrykach PTG (id739: przerwa 1878 → 1895). Uwaga: wiek naszego Franciszka (ur. ok. 1865–1868 wg aktów z 1910 i 1936) nie pasuje do urodzenia po ślubie Józefa z Magdaleną (1875). Druga możliwość: Franciszek urodził się gdzie indziej, a w akcie zgonu z 1936 r. podano Magdalenę, bo ona go wychowała (macocha) – wtedy jego ojcem mógłby być inny Józef. Sprawdzić księgi okolicznych parafii (Jedlińsk, Jankowice, Radom) ok. 1863–1869.'
+  where id = 74;

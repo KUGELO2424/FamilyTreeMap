@@ -131,3 +131,13 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
   - Nr 295 (1645, Pińsk, s. 847–848): „Anna Olszewska Piotrowa Abramowiczowa, ziemianka hospodarska powiatu pińskiego”. Jej poddany to Roman Fedkowicz **Poczapowski**, a Poczapów był rodowym majątkiem metropolity.
 - **Wniosek:** ród Eudoksji nieustalony. Hipoteza h. Haki albo pińskich Olszewskich jest niepewna (pytanie 84). Nikogo nie dodano do drzewa.
 - **Nie znaleziono w archive.org (pełny tekst):** „Olszewska Tukalski”, „Ольшевская Тукальский”, „Olszewscy Kupiatycze”.
+
+## Porcja 119 (31.12.2026) – Poczapów
+
+- **SGKP t. 8 s. 354:** Poczapów (Poczapowo), wieś i folwark nad zatoką Piny, 4 wiorsty od Pińska, gm. Pieńkowicze (razem z Kupiatyczami, Ostrowiczami i Wysokim). W XIX w. był własnością Świeżyńskiego.
+- **AWAK t. 18 nr 30 (1563):** Poczapów należy do córek Jurija Poczapowskiego: Lubki (żony Jarosława Roskiego) i Zofii (żony Wasila Pileckiego).
+- **AWAK t. 18 nr 294–295 (1645):** „imienie i dwór Poczapów” należy do Anny Olszewskiej Piotrowej Abramowiczowej, ziemianki pow. pińskiego.
+- **AWAK t. 34 nr 214 (19 VIII 1662, s. 243):** Poczapów to „majętność dziedziczna” Józefa Nielubowicza Tukalskiego, archimandryty leszczyńskiego i starszego monasteru brackiego w Wilnie. Indeks tomu błędnie nazywa Poczapów wsią monasteru.
+- **Wniosek (niepewne):** Poczapów mógł przejść na Józefa po matce, Eudoksji Olszewskiej. Anna Olszewska Abramowiczowa byłaby wtedy jej krewną (pytanie 85).
+- **Pominięte:** DIR (dir.icm.edu.pl) pokazał stronę sprawdzania botów (403), więc z niego nie korzystano.
+- **Inny Poczapów:** AWAK t. 15 (Poczapowscy, woj. nowogródzkie) dotyczy innej miejscowości.

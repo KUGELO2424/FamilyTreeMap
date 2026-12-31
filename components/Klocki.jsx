@@ -4,7 +4,7 @@ import { PEWNOSC, RODY, inicjaly, kolorRodu, koloryRodow, lata, pelneImie } from
 export function Znaczek({ p }) {
   const z = PEWNOSC[p];
   if (!z) return null;
-  return <span className={`znaczek ${z.klasa}`} title={z.opis}><span aria-hidden="true">{z.znak}</span>{z.slowo}</span>;
+  return <span className={`znaczek ${z.klasa}`}><span aria-hidden="true">{z.znak}</span>{z.slowo}</span>;
 }
 
 // Co znaczą znaczki pewności – rozwijane objaśnienie przy źródłach.

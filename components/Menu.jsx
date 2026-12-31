@@ -1,7 +1,6 @@
 'use client';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import Szukajka from '@/components/Szukajka';
 
 const ZAKLADKI = [
   ['/', 'Drzewo'],
@@ -29,7 +28,6 @@ export default function Menu() {
             <li key={h}><Link href={h} aria-current={biezaca(h) ? 'page' : undefined}>{n}</Link></li>
           ))}
         </ul>
-        <Szukajka skrot />
       </nav>
     </header>
   );

@@ -42,7 +42,7 @@ Od grudnia 2026 strona ma charakter rodzinnego archiwum: papier, atrament i odro
 
 ## Klocki, z których zbudowana jest strona
 
-**Nagłówek.** Przyklejony do góry: znak i nazwa strony, zakładki i szukajka osób (klawisz „/”). W węższym oknie zakładki schodzą do drugiego rzędu, a na telefonie przewijają się w bok. Nie ma ukrytego menu.
+**Nagłówek.** Przyklejony do góry: tylko znak i nazwa strony oraz zakładki. W węższym oknie zakładki schodzą do drugiego rzędu, a na telefonie zawijają się w dwa rzędy, żeby żadna nie była ucięta. Szukajka osób stoi na stronie głównej. Nie ma ukrytego menu.
 
 **Przycisk.** Granatowy prostokąt z zaokrąglonymi rogami, co najmniej 44 px wysokości. Mniej ważny przycisk jest kremowy z ramką.
 
@@ -95,7 +95,7 @@ Od grudnia 2026 strona ma charakter rodzinnego archiwum: papier, atrament i odro
 6. **Telefon tak samo ważny jak komputer.** Nic nie wystaje w bok. Szerokie rzeczy, jak drzewo czy tabela, przesuwają się we własnej ramce.
 7. **Mało ruchu.** Nowe elementy delikatnie się pojawiają i tyle. Kto wyłączył animacje w systemie, nie widzi ich wcale.
 8. **Da się używać bez myszki.** Wszystko działa klawiaturą, a wybrany element ma wyraźną złotą obwódkę.
-9. **Do każdej osoby dwa kliknięcia.** Szukajka w nagłówku, a na stronie osoby rodzice nad kartą, małżonkowie i dzieci pod nią.
+9. **Do każdej osoby dwa kliknięcia.** Szukajka na stronie głównej, a na stronie osoby rodzice nad kartą, małżonkowie i dzieci pod nią.
 10. **Skan ogląda się na miejscu.** Kliknięcie otwiera go na cały ekran z powiększaniem; plik w nowej karcie to tylko dodatkowa opcja.
 
 ## Czego unikamy

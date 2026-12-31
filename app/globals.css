@@ -155,7 +155,7 @@ details.karta > div { padding: 0 1.3rem 1.2rem; }
 .osoba-tytul .lata { display: block; font-family: var(--szeryf); font-size: 1.15rem; color: var(--cichy); margin-top: .25rem; }
 dl.fakty { display: grid; grid-template-columns: max-content 1fr; gap: .45rem 1.2rem; margin: 1.1rem 0 0; padding-top: 1rem; border-top: 1px solid var(--linia); }
 dl.fakty dt { color: var(--cichy); font-size: .92rem; padding-top: .05rem; } dl.fakty dd { margin: 0; }
-.spis { position: sticky; top: 3.6rem; z-index: 5; display: flex; gap: .3rem; overflow-x: auto; scrollbar-width: none; margin: 2rem -.3rem 0; padding: .45rem .3rem; background: rgb(246 241 231 / .92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--linia); }
+.spis { position: sticky; top: calc(4rem - 1px); z-index: 5; display: flex; gap: .3rem; overflow-x: auto; scrollbar-width: none; margin: 2rem -.3rem 0; padding: .45rem .3rem; background: rgb(246 241 231 / .92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--linia); }
 .spis::-webkit-scrollbar { display: none; }
 .spis a { flex: none; padding: .35rem .75rem; border-radius: 99px; text-decoration: none; color: var(--tekst); font-weight: 600; font-size: .9rem; border: 1px solid var(--linia2); background: var(--karta); }
 .spis a:hover { border-color: var(--akcent); color: var(--akcent2); }
@@ -301,21 +301,20 @@ figure.skan figcaption { margin: .5rem .3rem 0; color: var(--cichy); font-size: 
 .skrot small { color: var(--cichy); }
 
 /* Węższe okno: nazwa i szukajka w pierwszym rzędzie, zakładki w drugim (przewijane w bok, jeśli trzeba). */
-@media (max-width: 75rem) {
-  .menu { flex-wrap: wrap; padding: .5rem 1rem .15rem; gap: .25rem 1rem; justify-content: space-between; }
+@media (max-width: 64rem) {
+  .menu { flex-wrap: wrap; padding: .5rem 1rem .15rem; gap: .25rem 1rem; }
   .zakladki { order: 3; flex-basis: 100%; margin: 0 -.5rem; padding: 0 .2rem .25rem; }
-  .spis { top: 6.1rem; }
-  html { scroll-padding-top: 9rem; }
+  .spis { top: calc(6.6rem - 1px); }
+  html { scroll-padding-top: 9.5rem; }
 }
 @media (max-width: 52rem) {
   .menu { padding: .45rem .8rem .15rem; gap: .3rem .8rem; }
   .logo { font-size: 1.15rem; } .logo svg { width: 1.6rem; height: 1.6rem; } .logo small { display: none; }
-  .szukajka { flex: 1 1 8rem; } .szukajka kbd { display: none; }
-  .zakladki { margin: 0 -.8rem; padding: 0 .5rem .25rem; mask-image: linear-gradient(90deg, #000 88%, transparent); }
-  .zakladki a { padding: .45rem .6rem; font-size: .95rem; }
+  .zakladki { flex-wrap: wrap; overflow: visible; margin: 0 -.4rem; padding: 0 0 .25rem; row-gap: .1rem; }
+  .zakladki a { padding: .35rem .5rem; font-size: .95rem; }
   .zakladki a[aria-current="page"]::after { bottom: .15rem; }
-  html { scroll-padding-top: 8rem; }
-  .spis { top: 5.6rem; }
+  html { scroll-padding-top: 10.5rem; }
+  .spis { top: calc(7.45rem - 1px); }
 }
 @media (max-width: 40rem) {
   html { font-size: 106.25%; }

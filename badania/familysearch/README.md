@@ -58,3 +58,5 @@ Odczyty i tłumaczenia: `../skany/1898-1911-pinsk-familysearch-tukalscy.md`, `..
 | 30.12 21:42 | indeks: Павлина Нелюбович (kolekcja 4158550) | 84 luźnych (Нестерович itp.) – zgonu Pauliny brak |
 | 30.12 22:08 | indeks: Тукальский, ojciec Адам (4158550) | 130 luźnych – tylko znane wpisy (Iwan, Benedykt, Aleksander, Władysław, Stanisław); dzieci Adama brak |
 | 30.12 22:09 | indeks: Антон Нелюбович (4158550) | 100 luźnych (Немерович, Нестерович, Ненабович 1820) – Antoniego T.-N. brak |
+| 31.12 ok. 14:20 | indeks: Мальвина Тукальская (po zalogowaniu się przez użytkownika) | wyniki luźne, tylko USA i inne nazwiska; zgonu Malwiny z Jurkowskich brak |
+| 31.12 ok. 14:21 | indeks: Мальвина Нелюбович | 556 luźnych (Ненартович, Нестерович…), żadna nie nasza |

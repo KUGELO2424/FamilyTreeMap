@@ -283,3 +283,5 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 | 31.12 ~12:03 | B | mazowieckie, wszystkie | Kucharski × Bulska 1891–1912 | 13; Radom: Franciszka 249/1894, Józef 1415/1903 (Franciszek, Katarzyna Bulska) | — |
 | 31.12 ~13:20 | D | mazowieckie, wszystkie | Kucharska Katarzyna 1903–1905 | 22; Radom 7/1904 Katarzyna Kucharska, ojciec Franciszek (= z Bulskich, skan odczytany) | — |
 | 31.12 ~13:40 | B | mazowieckie, wszystkie | Kucharska Marianna 1894–1898 | 260 (6 stron); Radom 703/1896 Maryanna, Franciszek × Katarzyna Balska, Nowy Świat | — |
+| 31.12 ~14:10 | S | mazowieckie, wszystkie | Hernik Waleria 1885–1910 | 2; Radom 156/1893 Jan Terlicki × Walerya Hernik (Ludwik, Tekla Nosowska); Kaszów 2/1896 (inna) | — |
+| 31.12 ~14:13 | S | mazowieckie, wszystkie | Terlicka Waleria 1894–1910 | 1, nie nasza (Hadynów 1901) – brak drugiego ślubu Walerii w indeksach | — |

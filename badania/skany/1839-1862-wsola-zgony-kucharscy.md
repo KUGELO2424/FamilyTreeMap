@@ -126,3 +126,11 @@ z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczyt
 - **Radom św. Jan 703/1896** (sygn. 58/156/0/1/77, jedn. 2930139, skan 130): Marianna, ur. 13/25.06.1896 na Nowym Świecie;
   ojciec Franciszek Kucharski, robotnik, **27 l.**; matka **Katarzyna z Balskich**, 28 l. → `public/skany/radom-jan_1896_U_703.jpg`.
   Akt ślubu 115/1913 podaje matkę Walerię (macocha).
+
+## Szukanie ślubu Franciszka z Walerią (po porcji 101)
+
+- Skorowidz ślubów Radomia 1905 (sygn. 58/156/0/1/97, jedn. 2930159, skany 77–79; litera K na skanie 79): jest tylko
+  „Kucharski Franciszek × Linnowolska (?) Ewa”, akt 14, czyli inna para. Ślubu z Walerią nie ma.
+- Geneteka: Waleria Hernik poślubiła Jana Terlickiego w Radomiu 156/1893; była córką Ludwika i Tekli z Nosowskich.
+  Wyszukiwanie „Terlicka Waleria” po 1894 r. nic nie dało. Ślub z Franciszkiem był więc pewnie poza Radomiem albo
+  nie ma go w indeksach.

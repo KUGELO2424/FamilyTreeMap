@@ -2,7 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import 'leaflet/dist/leaflet.css';
 
-const KOLORY = ['#1a5fb4', '#7a3fa0', '#1d7a46', '#b4500b'];
+// Kolejność jak RODY[…].nr w lib/slowa.js (0 Kucharscy, 1 Sikorowie, 2 Szlezyngierowie, 3 Tukalscy, 4 Nowotarscy).
+const KOLORY = ['#1a5fb4', '#7a3fa0', '#1d7a46', '#b4500b', '#b8285a'];
 const SZARY = '#7d8ca3';
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 

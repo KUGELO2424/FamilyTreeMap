@@ -150,3 +150,17 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - **t. 34 nr 173 (atestacja z 1661 r., wpis piński z 1664 r.):** Jerzy Kazimierz Olszewski z żoną z Paplońskich i synem Aleksandrem był w niewoli w Swijażsku; spór o spadek po Paplońskich.
 - **Nie mylić:** Poczapów słonimski/nowogródzki (AWAK t. 18 z 1608 r., t. 15 z 1673–1678 r., panowie Poczapowscy) to inna wieś.
 - **Dalej:** oryginalne księgi grodzkie pińskie 1645–1662 (NIAB, Mińsk) – poza zasięgiem online.
+
+## Porcja 121 – „Parergon”, rozdz. IX (cuda)
+
+- Przeczytano s. 28–44 (skany 26–42): dziesięć cudów z lat 1629–1634. Egzemplarz BN urywa się na s. 44.
+- **Wynik negatywny.** Nie występują Tukalscy, Olszewscy, Abramowicze, Wojnowie ani Poczapów.
+- Osoby z cudów, niezwiązane z gałęzią:
+  - Maryna Michałowa (Pińsk)
+  - Płaksowicki (?), sługa Łukasza Jelskiego (1632)
+  - Maryna Tokarzewska Piotrowska (1632)
+  - Paweł Dziewałtowski (1633)
+  - Iwanowa Poczujkowa (?), mieszczka pińska (1633)
+  - Pelagia Truszkowa
+  - Tymoteusz Melipowicz (?) z Horodyszcza (1634)
+- O rodzinie Tukalskich ten druk mówi więc tylko w rozdz. VIII, s. 25–26.

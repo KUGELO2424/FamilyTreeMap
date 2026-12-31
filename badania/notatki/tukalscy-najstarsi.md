@@ -24,3 +24,21 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
 - Pisarska księga starostwa pińskiego 1561–1566 (wyd. 1874) – szukać Tukalskich/Mutwicy.
 - AVAK – tomy z aktami grodu i ziemstwa pińskiego (Mutwica, Nielubowicz XVII–XVIII w.).
 - PSB t. 55 s. 621 i monografia Mironowicza – rodzeństwo metropolity.
+
+# Porcja 108 (31.12.2026) – księgi pisarskie Pińska i AVAK
+
+## Przejrzane
+| Źródło | Wynik |
+|---|---|
+| Piscowaja kniga Pinskogo i Kleckogo kniażestw 1552–1555 (Wilno 1884, IA `pistsovajaknigapinskogoikletskogoknjazhe59`) | brak Tukalskich i Nielubowiczów; „Mutwica” tylko jako uroczyska i rzeczki (np. kolo Swidnia, Glinnej, Iwanicz) |
+| Piscowaja kniga byłego starostwa pińskiego 1561–1566, cz. 1 (Wilno 1874, IA `pistsovajaknigabyvshegopinskogostarostva66`) | brak Tukalskich, brak mostowniczego; Mutwica – uroczysko i rzeczka |
+| Akty Wileńskiej Komisji Archeograficznej t. 1–39 (IA `bel-arch-avak`, pliki AVAK_NN_djvu.txt, przeszukane wszystkie) | t. 11, 12, 15 – metropolita Józef (1662: „Józef Jan”); **t. 18, 28, 29, 33 – Jerzy (Jurij) Nielubowicz-Tukalski**; t. 20 – Jan Nielubowicz, marszałek JKM, × Zofia Rylówna, kamienica w Wilnie 1598 (inna rodzina?); t. 21 – Stanisław i Dorota Nielubowiczowie, pow. grodzieński XVI w.; t. 26 – Nielubowiczowie upiccy 1586 (żmudzcy) |
+
+## Ustalenia
+- **Jerzy Nielubowicz-Tukalski**: pisarz grodzki piński 12.06.1645 (AVAK 28 nr 173); 2.03.1648 skarga o bobry w jego Ostrowiczach (AVAK 18 nr 308); wojski i podstarości piński 19.04.1649 – 13.08.1652 (AVAK 18, 28, 29, 33). Żona wg sejm-wielki Katarzyna Wojna (ok. 1636).
+- Ten sam urząd wojskiego co Dymitr (ojciec metropolity) → pytanie 80 (brat metropolity?).
+- Metropolita w aktach Trybunału 1662: „Józef Jan Nielubowicz Tukalski”.
+
+## Następne kroki
+- Urzędnicy WKL – spisy (wojscy i podstarościowie pińscy XVII w.).
+- Gdzie leżą Ostrowicze nad jeziorem Uzkim (Ładzin, Sosznia, Wyłaz, Porochońsk – okolice Pińska).

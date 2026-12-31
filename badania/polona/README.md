@@ -404,3 +404,12 @@ Metryki PTG, powiat bialski: tylko Janów Podlaski 1664–1774 – Leśnej brak.
 ### Brakujące skany dokumentów (30.12.2026 22:30–22:40)
 
 Dokumenty z Polony, które miały tylko link, dostały stronę skanu w `public/skany/` (porcja 93). Skrypt `badania/pobieranie/polona.mjs`, lista `polona-braki-1.tsv`, przerwa 60 s, licencja „Domena Publiczna” sprawdzona przy każdym obiekcie. Pobrano 10 stron: Kuryer Litewski 1820 nr 90 i 1825 nr 111, Kalendarzyki 1818, 1822, 1825, 1828, Dzień 1909 nr 32, Żychliński t. 26 s. 151, Zbiór Orzeczeń SN 1927, Kurjer Wileński 1926 nr 202. Pominięto opracowanie z 2016 r. (prawa autorskie) i Gazetę Kaliską 1906 (w bazie tylko adres wyszukiwania).
+
+## Nowotarscy (31.12.2026)
+
+| Czas | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 31.12 19:16–19:17 | Chrome: wyszukiwanie w treści | strona nie wczytuje się (wieczne ładowanie) – przejście do przeglądarki w aplikacji |
+| 31.12 19:18 | w treści: „Nowotarski Ludwik” | 1,3 mln (dowolne ze słów); trafne: **Księga pamiątkowa Gimn. im. Franciszka Józefa we Lwowie 1909 (0d79a31f-5a25-4c70-be5f-16bfca96a10f), s. 308: „Nowotarski Kazimierz 67 Strzeliska, Ludwik r. 80—84”**; obok „Nowotarski Ludwik 44 Romanów, Szymon r. 60—66”, „Nowotarski Piotr 42 Rymanów, Jan”, „Nowotarski Teofil 49 Romanów, Szymon r. 61—67”; BZCz 1976 – współcześni (pominięci) |
+| 31.12 19:20–19:24 | ta sama książka, skany 336 (s. 308), 7 (tytuł), 196–197 (początek spisu, s. 177) | spis: nazwisko imię, rok ur., miejsce ur., imię ojca, typ szkoły i lata; objaśnienia skrótów nie znalazłem |
+| 31.12 19:25 | pobrano skan 336 → `public/skany/polona_ksiega_gimn_fj_lwow_s308.jpg` | domena publiczna |

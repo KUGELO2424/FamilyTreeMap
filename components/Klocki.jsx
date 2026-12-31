@@ -43,7 +43,7 @@ export function Pigulka({ href, wybrana, liczba, kolor, children }) {
   );
 }
 
-// Filtr czterech gałęzi – wszędzie ten sam, każda gałąź w swoim stałym kolorze.
+// Filtr gałęzi – wszędzie ten sam, każda gałąź w swoim stałym kolorze.
 // adres(klucz | null) → link; liczba(klucz | null) → ile pozycji.
 export function FiltrRodow({ wybrany, adres, liczba, pytanie = 'Która gałąź?', wszystkie = 'Wszystkie' }) {
   return (

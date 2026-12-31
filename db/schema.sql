@@ -4,7 +4,8 @@
 create type pewnosc as enum ('pewne','prawdopodobne','niepewne','rodzina','legenda');
 
 -- Ród = linia jednego z czworga dziadków; każdy ród ma swój kolor na stronie.
-create type rod as enum ('kucharski','sikora','szlezyngier','tukalski');
+-- Nowotarscy: rodzina Jacka Nowotarskiego, drugiego męża Moniki (nie przodkowie Grzegorza).
+create type rod as enum ('kucharski','sikora','szlezyngier','tukalski','nowotarski');
 
 create table miejsce (
   id text primary key,

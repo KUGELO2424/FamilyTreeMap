@@ -8,6 +8,7 @@
   --r1: #6e3b7f; --r1t: #f2e9f4;
   --r2: #2e6a45; --r2t: #e5f0e7;
   --r3: #9c4a16; --r3t: #f8eadd;
+  --r4: #a12f55; --r4t: #f7e4eb;
   --szeryf: var(--font-szeryf), Georgia, 'Times New Roman', serif;
   --bez: var(--font-tekst), system-ui, sans-serif;
   --zaokr: .9rem;
@@ -95,6 +96,7 @@ main { max-width: 72rem; margin: 0 auto; padding: 1.8rem 1rem 4rem; }
 .osoba .pew { display: inline-block; margin-left: .3rem; font-weight: 700; }
 .r0 { --r: var(--r0); --rt: var(--r0t); } .r1 { --r: var(--r1); --rt: var(--r1t); }
 .r2 { --r: var(--r2); --rt: var(--r2t); } .r3 { --r: var(--r3); --rt: var(--r3t); }
+.r4 { --r: var(--r4); --rt: var(--r4t); }
 
 /* Znaczek pewności: zawsze ikona + słowo, kolor tylko pomaga. */
 .znaczek { display: inline-flex; gap: .35rem; align-items: center; padding: .12rem .6rem; border-radius: 99px; font-size: .84rem; font-weight: 700; white-space: nowrap; border: 1px solid currentColor; }

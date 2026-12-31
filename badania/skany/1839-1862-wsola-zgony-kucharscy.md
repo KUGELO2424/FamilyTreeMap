@@ -183,3 +183,17 @@ z Górków z Lesiowa – nie nasza), Marcel 37, Stanisław 75, Tekla 91 (nieczyt
 - Jan, syn Franciszka i Katarzyny (zm. 1906, 6 l.): brak w skorowidzach Radomia św. Jana 1899 (jedn. 2930144, maszynowy
   skorowidz na skanach 297–299: Kucharski Franciszek 972, Józef 347, Stanisław 518) i 1900 (jedn. 2930146, skan 309:
   tylko Kucharska Bronisława 993, Jadwiga 1398, Marianna 1593, Michalina 1290, Wanda Sabina 512, Kucharski Stanisław 186).
+
+## Porcja 106 – Jan 1901 i Waleria Hernik (31.12.2026)
+
+- **Radom św. Jan 34/1901** (jedn. 2930148, sygn. 58/156/0/1/86; skorowidz maszynowy skan 312: „Kuczarski Jan 34”; akt na skanie 9,
+  lewa u góry): Jan ur. 24.12.1900/6.01.1901 w Radomiu, syn Franciszka Kucharskiego, robotnika, 30 l., i Katarzyny z „Buczewskich” (?), 28 l.;
+  chrzestni Franciszek Czarnecki (?) i Aleksandra Przedwój (?) → `public/skany/radom-jan_1901_U_34.jpg`. Pytanie 77 rozwiązane.
+  Wniosek metodyczny: maszynowe skorowidze Radomia mają literówki – szukać też wariantów (Kuczarski, Kucharzewski).
+- Skorowidz 1901: Kucharska Antonina 712, Helena 308, Janina 1205, Zofia 1550; Kucharski Franciszek 966, Stanisław 49.
+- Waleria Hernik: Geneteka U 1860–1885 – brak. Kandydatka Walerya (Ludwik × Tekla Nosowska, ślub z Janem Terlickim 156/1893)
+  zmarła jako Walerya Terlecka 1894 (Radom 759/1894) – odpada. Dzieci Ludwika i Tekli (Radom, Zamłynie): Jan 337/1879,
+  Stefan Ludwik 418/1882, Anna 470/1884, Stanisława 249/1889.
+- Skorowidze urodzeń Wsoli – Hernikowie bez Walerii: 1874 (skan 22) Antoni 37, Dominika 49, Marianna 52; 1875 (skan 21) – brak;
+  1876 (jedn. 2932816, skan 27) Jan 52, Marianna 66, Julianna 73, Walenty 85, Józefa 86; 1877 (jedn. 2932817, skan 21) Anna, Jan, Zofia, Jan.
+  1878 (jedn. 2932818): po aktach urodzeń od skanu 25 zaczynają się śluby – skorowidza urodzeń nie znaleziono.

@@ -288,3 +288,6 @@ Pusty wynik w latach spoza tych zakresów nic nie znaczy: wtedy trzeba przegląd
 - 2026-12-31 10:32–10:52 – Wsola (rid 5759 U 1794–1872, 4 strony; rid 5760 S 1815–1868; Bocheński U 1825–1860 near=1, S 1840–1868), przerwy ≥120 s. Wyciągi: wyniki/U-wsola-kucharski-1794-1872.md, wyniki/S-wsola-kucharski-1815-1868.md. Porcja 97.
 | 31.12 ~12:33 | B | Radom św. Jan | Kucharski Jan 1897–1902 | 1 (Józef × Maryanna Szewczyk 33/1902 – nie nasz); urodzenia Jana (ur. ok. 1900, syn Franciszka i Katarzyny) brak | — |
 | 31.12 ~12:38–12:47 | B/S/D | mazowieckie, wszystkie (najpierw z pustym rid – wyniki nieważne, powtórzone z rid=B/S/D) | Kucharski Sylwester | B: Kraszewo 17/1909, Malużyn 1/1913; S: Oleksów 30/1914 (Józef s. Sylwestra i Marianny Kalisz); D: nic naszego | — |
+| 31.12 ~13:00 | B | mazowieckie, wszystkie (rid=B) | Hernik Waleria 1860–1885 | 0 | — |
+| 31.12 ~13:02 | B | mazowieckie, wszystkie (rid=B) | Hernik × Nosowska 1855–1890 | 4: Radom św. Jan 337/1879 Jan, 418/1882 Stefan Ludwik, 470/1884 Anna, 249/1889 Stanisława (Ludwik × Tekla Nosowska) | — |
+| 31.12 ~13:04 | D | mazowieckie, wszystkie (rid=D) | Terlicki 1893–1915 (str. 1) | **Radom św. Jan 759/1894 Walerya Terlecka (Ludwik, Tekla Nosowska)** – kandydatka na Walerię z Herników odpada | — |

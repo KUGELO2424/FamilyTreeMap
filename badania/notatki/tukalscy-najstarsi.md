@@ -217,3 +217,20 @@ Skany (domena publiczna): `public/skany/ia_wilenskie_wg_1890_37_s26-27_tukalscy.
 | Lichinicze / Lechinicze | 1924–1936 Chodakowscy i Grabowska, bank 1936 – bez T.-N. |
 | "Andrzej/Andrzey Nielubowicz", "Andrzej Tukalski", "Андрея Тукальскаго", "Aloizy" formy ros. | 0 |
 Nominatim: Gacie (pow. borysowski) – nie znaleziono; Mostyszcze – tylko inne miejscowości tej nazwy.
+
+## Porcja 139 (2.01.2027)
+
+Czeppe s. 316 (przyp. 137–139): bracia Antoniego (1704–1784) – Roch, Ignacy, Walenty (cześnik żytomierski, zm. przed 1761) × Agata Wysocka → Tadeusz Tomasz (zm. ok. 1800), Kazimierz; potomkowie w pow. słonimskim, chrzczeni w Nieświeżu (NGAB f. 319 op. 2 nr 2225). Czeppe odróżnia ich od linii wywodu 1817 (od Wawrzyńca). Dodano Walentego, Agatę, Tadeusza Tomasza, Kazimierza, Rocha (prawdopodobne). Hipoteza: Andrzej, rotmistrz nowogródzki (1836), z linii Walentego.
+
+## Porcja 140 (2.01.2027) – rosyjskie druki urzędowe w IA
+
+| Zapytanie (IA FTS) | Wynik |
+|---|---|
+| "Нелюбовичъ" (strony 1–10, parametr page działa!) | Pamiatnyje kniżki grodzieńskie: Osip i Bolesław Adamowicze Nielubowiczowie (1864–1902, bez „Tukalski”); Siedlce: Henryk Adamowicz (1886–1896); Sbornik 1869: **Матвѣй Адамовичъ Тукальскій-Нелюбовичъ** (Miński Komitet Gubernialny 1858); Pamiatnaja kniżka Mińsk 1903 – Władysław Benedyktowicz |
+| "Тукальскій-Нелюбовичъ" | Pamiatnaja kniżka Mińsk 1914 s. 190 – Kazimierz Iwanowicz, honorowy sędzia pokoju pow. pińskiego |
+| "Нелюбовичу" | Mińskie Wiadomości Eparchialne 1912 nr 12 s. 452: podziękowanie biskupa dla Kazimierza, właściciela Nienkowicz, za 100 rb na remont cerkwi w Nienkowiczach |
+| "Józef Nielubowicz" | Józef Nielubowicz – kasjer w Grodnie (ok. 1820), mason (loża grodzieńska) – bez „Tukalski” |
+| "Rotmistrz Nielubowicz", "Andrzej Tukalski Nielubowicz" | 0 |
+
+Wniosek: pierwsza pewna wzmianka o Mateuszu Julianie jako dorosłym (1858, sekretarz kolegialny). Grodzieńscy Adamowicze – dalej bez powiązania (zob. porcja 115).
+Uwaga techniczna: `page=` w API FTS pozwala wyjść poza 50 trafień.

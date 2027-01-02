@@ -278,3 +278,10 @@ Dalej: akt ślubu Paryż 26 VI 1922 (Archives de Paris), dossier MSZ (La Courneu
 - Spis 1795 (RGIA f. 1343-30-3274, za Czeppe): synowie Mateusza tylko Julian, Adam, Benedykt → Aloizy (regent miński 1823–29) raczej bratanek (hipoteza).
 - Pytanie 93: tradycja „Benedykt 1798” wątpliwa (Benedykt ur. ok. 1793); z chronologii raczej Julian.
 - Szukanie braci: IA i Polona „Seweryn Nielubowicz” 0. „Tomasz Nielubowicz”: Dyaryusz sejmu 1830–31 t. 6 s. 385 (sejmik grodzieński 8 VIII 1831, nr 58); Katalog rękopisów BN t. 3 (1933) – emigrant (1854); Koropeckyj – towiańczyk, list Iwanowskiego 2 VII 1842. Nie łączę z drzewem (tylko imię+nazwisko) – pytanie 94.
+
+## Porcja 153 (2.01.2027): Tomasz Nielubowicz (ok. 1813–1854), towiańczyk
+
+- „Czas” nr 196, 29 VIII 1933, s. 2 (Polona, skan w public/skany): ur. ok. 1813 Mostołowicze pod Grodnem; 1831 podchorąży 13 p. ułanów; emigracja, Eure-et-Loir, 1842 Chartres; Tow. Demokratyczne Polskie; Koło Sprawy Bożej (siódemka 8, Słowacki); list Słowackiego 8 IV 1843; zm. 1854 w szpitalu w Paryżu.
+- Źródło pierwotne: H. Więckowska, Przegląd Współczesny nr 135–136 (1933) s. 212; BN rkps 2413 (batignolskie, 7 listów). Słowacki, Dzieła. Listy (1959) – list XXVII (IA, wypożyczalnia – nie czytane).
+- To NIE brat Mateusza; dodany jako osobna osoba bez połączenia (pytanie 94). Wyborca grodzieński 1831 = zapewne on.
+- Rocznik THL Paryż 1867 s. 342: „Maciej Tykalski-Nielubowicz” – Komitet Miński 1858 (= Mateusz Julian, syn Adama); skan zapisany.

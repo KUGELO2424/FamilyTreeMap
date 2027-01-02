@@ -234,3 +234,9 @@ Czeppe s. 316 (przyp. 137–139): bracia Antoniego (1704–1784) – Roch, Ignac
 
 Wniosek: pierwsza pewna wzmianka o Mateuszu Julianie jako dorosłym (1858, sekretarz kolegialny). Grodzieńscy Adamowicze – dalej bez powiązania (zob. porcja 115).
 Uwaga techniczna: `page=` w API FTS pozwala wyjść poza 50 trafień.
+
+## Porcja 141 (2.01.2027)
+
+- "Julian Nielubowicz" / "Juliana Nielubowicza" (IA FTS): Twardowski, „Wizyta jeneralna w gub. Mińskiej w r. 1819” (Archiwum do dziejów literatury i oświaty, t. 10, s. 327, 508–509, 557) – Julian, ziemski sprawnik piński 1819, zakłada szkółki parafialne (Horodno, Nobel, Serniki). Skan s. 508.
+- Mińskie Wiadomości Eparchialne 1912 nr 12: Kazimierz – 100 rb na remont cerkwi w Nienkowiczach.
+- "Матвѣя Адамовича" – tylko inny Matwiej Adamowicz (Nowosady, gub. wileńska 1906–1913); "Mateusz Nielubowicz" – wyłącznie Mateusz (1745–1797).

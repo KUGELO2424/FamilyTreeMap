@@ -309,3 +309,10 @@ Dalej: akt ślubu Paryż 26 VI 1922 (Archives de Paris), dossier MSZ (La Courneu
 - Łozicki, „Pińsk XVI stulecia”: streszcza tylko ten sam dokument z 1562 r.
 - Polona, pełny tekst „Jakub Tukalski”: 0 wyników.
 - Pozostają archiwa: LVIA (księgi brzeskie 1570–1590), Metryka Litewska (lata 1560–1580) oraz Popis wojska 1567.
+
+## Porcja 157 (2.01.2027): Caumeau w prasie polskiej; Nielubowicz 1784 w prasie francuskiej
+
+- Kurjer Wileński nr 202 (2 IX 1926), s. 1 (skan zapisany): Francuskie Liceum C. Szydłowskiej w Wilnie powstało w 1922 r. „przy współdziałaniu Delegata rządu francuskiego p. Caumeau”.
+- Nowy Dziennik nr 254 (15 IX 1934), s. 4 (skan zapisany): M. Caumeau, p.o. generalnego konsula Francji w Jerozolimie, protestuje przeciw relacjom prasy arabskiej o pogromie w Constantine.
+- Marta nie jest wymieniona ani w Gallica, ani w Polonie.
+- Prasa francuska z listopada 1784 r. (Gazette de France z 9 XI, Courier de l'Europe z 5 XI; oba skany zapisane): marszałek sejmu Chomiński „désigna le sieur Nielubowicz” na sekretarza sejmu grodzieńskiego. To potwierdza Dyaryusz 1784.

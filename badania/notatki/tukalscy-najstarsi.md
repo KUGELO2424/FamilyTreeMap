@@ -184,3 +184,22 @@ Linia Niesieckiego-Bobrowicza (Stefan → Bartłomiej → Lenart → Melchior �
   - Nienkowicze z t. 37 to inna miejscowość.
   - Pozostałe Lachowicze to nowogródzkie, trockie lub mścisławskie.
 - Nowe pytanie 86: jak Józef nabył część Lachowicz.
+
+# Porcja 136 (2.01.2027) – Urzędnicy WKL t. 8 i t. 6
+- t. 8 (ziemia brzeska, RCIN 2020): „Jerzy Dymitrowicz Nielubowicz Tukalski (x Katarzyna Woynianka)” – hasła 1404, 1568, 1908 (pisarz grodzki 1643–45, podstarości 1649–52, wojski 1649–54; zm. przed III 1656, hasło 1909); „Demetry (Dymitr) Tukalski (x Owdokia Olszewska)” – niedoszły podstarości 1610 (hasło 1588); Jakub mostowniczy 1562 (1346); Stanisław cześnik (1173, za Uruskim). Jerzy dopięty jako syn Dymitra.
+- t. 6 (woj. nowogródzkie z pow. wołkowyskim, RCIN 2024) – brak Nielubowiczów. T. 1 (woj. wileńskie, marszałkowie lidzcy) – nie ma w otwartym dostępie.
+- Mycyk 2024 (Труди Київської духовної академії 24) – dokumenty metropolity, bez rodziny.
+
+# Porcja 137 (2.01.2027) – Antoni z Planty = syn Adama
+Narzędzie: pełny tekst Internet Archive (zapytania cyrylicą przez Node – w Git Bash cyrylica psuje się w parametrach).
+| Zapytanie | Wynik |
+|---|---|
+| "Тукальскаго-Нелюбовича" | 6 – Wileńskie Wiadomości Gubernialne 1885, 1888, 1890, 1891: **„Антона Адамова/Адамовича”** – Planta-Murowana (nr zastawu 7812), Mostyszcze (3974); „Ивана Венедиктовича” – Nieńkowicze (6424) |
+| "Плянта-Муровано" | Mohylewskie WG 1893 nr 32 s. 114 – licytacja 2 VII 1893 majątku **„помещика Антона Адамовича Тукальскаго-Нелюбовича”** (Planta-Murowana vel Eleonorowo + Mostyszcze, gorzelnia, 2646 + 1398 dzies.) |
+| "Тукальскій Нелюбовичъ" | K. I. T.-N. – gorzelnia nieńkowicka (1909–1911), Kazimierz – pamiątkowa księga gub. mińskiej (znane) |
+| "Aloizy Nielubowicz" | tylko Kuryer Litewski 1823–1829 (znane); formy rosyjskie – 0 |
+| "Планта-Муравана", "Нелюбович Антон" | 0 |
+Skany (domena publiczna): `public/skany/ia_wilenskie_wg_1890_37_s26-27_tukalscy.jpg`, `ia_mogilewskie_wg_1893_32_s114_antoni_adamowicz.jpg` (pobrane przez BookReaderImages z `_jp2.zip`).
+- Czeppe 2024, s. 305: Adam ∞ ok. 1818 Gertruda Płaskowicka (Anna 1820), potem Felicjanna Wagner, córka aptekarza z Pińska (trzech synów, w tym Mateusz Julian 1823); zm. 1 VI 1838 w Plancie, pochowany w Horodyszczu – dopisani.
+- Wykaz majątków 1939 (kresy.genealodzy.pl, Centrum J. Rokickiego): Anna i Hieronim-Jan – Nowa Ziemia (gm. Moroczna) i Starosiele (gm. Pohost Zahorodzki); Kazimierz – Nieńkowicze; Helena T.-N. – Lichinicze (gm. Piaski, pow. wołkowyski).
+- NIAB (niab.by) – alfabet rodów szlachty mińskiej ma „Нелюбович, Тукальский-…”, bez sygnatur online. Czeppe cytuje NGAB f. 319 op. 2 nr 2225 (potomkowie Walentego) i wywód 1832 (Adam w imieniu braci).

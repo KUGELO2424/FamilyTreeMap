@@ -260,3 +260,14 @@ Wniosek: testamentu trzeba szukać w aktach grodzkich/ziemskich pińskich 1797�
 | Karpowicz 2020 (Wiesnik BrGU), powstanie w pow. pińskim | imienne listy zesłanych i ukaranych – bez Nielubowiczów |
 | WebSearch pl/ru | nic |
 Wniosek: w drukach nic; zostają akta NIAB (f. 296, f. 3, f. 299, f. 1521) i wspomnienia Hieronima.
+
+## Porcja 150 (2.01.2027) – Marta i Lucien Caumeau (pytanie 69), Gallica
+
+API SRU (`gallica.bnf.fr/SRU`) i ContentSearch działają; strony `texteBrut` za weryfikacją Cloudflare – nie obchodzone; obrazy IIIF (`/iiif/ark:/12148/<ark>/f<n>/full/1600,/0/native.jpg`) dostępne.
+
+| Zapytanie | Wynik |
+|---|---|
+| text adj "Lucien Caumeau" (22) | prasa z Troyes: rodzina Caumeau; Tribune de l'Aube 15 IX 1930 – Legia Honorowa, „Caumeau est Troyen” |
+| "Caumeau" w Annuaire diplomatique (23 roczniki) | 1926 s. 209, 1938 s. 240 – przebieg służby, **misja w Wilnie 8 VIII 1920** (skan 1938 zapisany) |
+| "Caumeau" + Nielubowicz / Tukalska / Chrzanowska | 0 |
+Dalej: akt ślubu Paryż 26 VI 1922 (Archives de Paris), dossier MSZ (La Courneuve).

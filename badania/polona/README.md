@@ -478,3 +478,12 @@ Pytanie 93 (który syn dał rękopisy Czackiemu) nadal otwarte. Do zrobienia: Ku
 | 16:09–16:11 | Kuryer Litewski 1817 nr 38 (500bbd94-1279-4407-8093-232dde209cae), skany 2–4 | Skan 3 = Dodatek drugi (11 V 1817): sąd exdywizorski „Wiktorego Ordy, Stefana Terleckiego, Adama Nielubowicza, Urzędników Ziem. Ptu Pińskiego”, Wólka Dostojewska (Czaplic) – zapisane (porcja 146) |
 | 16:13 | Kraushar, TWPN ks. 3 t. 2 (4d9eb049-25e5-4b5c-b04f-6ef552815f02), skan 365 = s. 353 | „rękopism Puławskiego (przez Nielubowicza Czackiemu odkazany)” – imienia brak; zapisane (porcja 146) |
 | — | AGAD 1/399/0/-/468 (szukajwarchiwach, zdjęcia _max), skany 3–7 | Synowie Kazimierza: Szymon, Adam, Aleksander, Ksawery, Jan (bez Andrzeja); Andrzej i Scholastyka N. sprzedają Borowszczyznę 5 X 1808; Ignacy = syn Antoniego, nie Karola |
+
+### Andrzej i Scholastyka, Borowszczyzna (2.01.2027 16:16–16:29)
+
+| Zapytanie | Wynik |
+|---|---|
+| "Andrzeja Nielubowicza", "Andrzey Nielubowicz", "Andrzej Tukalski", "Scholastyka Nielubowiczowa", "Nielubowicza Rotmistrza" | 0 |
+| "Andrzej Nielubowicz" "Andrzeja Nielubowicza" "Andrzejowi Nielubowiczowi" (razem) | 0 – kilka fraz w cudzysłowach naraz działa jak AND, pytać osobno |
+| Borowszczyzna Borowszczyzny Borowszczyznę | 272, bez Nielubowiczów; Korzon 1935 s. 17 = pow. kalwaryjski (Achmatowicz) – nie nasza; Obwieszczenia Publiczne 1923 nr 15: młyn Borowszczyzna, wieś Prud, gm. Derewieńska, pow. słonimski |
+| IA FTS "Андрею Нелюбовичу" | AZR t. 4 – Andrzej Nielubowicz Sukolenow (XVII w.), nie nasz; inne zapytania FTS – HTTP 502 |

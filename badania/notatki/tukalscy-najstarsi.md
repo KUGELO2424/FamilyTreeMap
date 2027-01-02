@@ -271,3 +271,10 @@ API SRU (`gallica.bnf.fr/SRU`) i ContentSearch działają; strony `texteBrut` za
 | "Caumeau" w Annuaire diplomatique (23 roczniki) | 1926 s. 209, 1938 s. 240 – przebieg służby, **misja w Wilnie 8 VIII 1920** (skan 1938 zapisany) |
 | "Caumeau" + Nielubowicz / Tukalska / Chrzanowska | 0 |
 Dalej: akt ślubu Paryż 26 VI 1922 (Archives de Paris), dossier MSZ (La Courneuve).
+
+## Porcja 151–152 (2.01.2027): rodzeństwo Mateusza, Aloizy, Tomasz Nielubowicz 1831
+
+- Czeppe s. 304: rodzeństwo Mateusza (Zuzanna 1746, Anna Brygida 1748–1762, Gertruda Józefa 1749–1836 ∞ Rymóntt, Marianna Fewronia 1750, Seweryn Stanisław 1752, Tomasz Jan Ignacy 1755) – dodane.
+- Spis 1795 (RGIA f. 1343-30-3274, za Czeppe): synowie Mateusza tylko Julian, Adam, Benedykt → Aloizy (regent miński 1823–29) raczej bratanek (hipoteza).
+- Pytanie 93: tradycja „Benedykt 1798” wątpliwa (Benedykt ur. ok. 1793); z chronologii raczej Julian.
+- Szukanie braci: IA i Polona „Seweryn Nielubowicz” 0. „Tomasz Nielubowicz”: Dyaryusz sejmu 1830–31 t. 6 s. 385 (sejmik grodzieński 8 VIII 1831, nr 58); Katalog rękopisów BN t. 3 (1933) – emigrant (1854); Koropeckyj – towiańczyk, list Iwanowskiego 2 VII 1842. Nie łączę z drzewem (tylko imię+nazwisko) – pytanie 94.

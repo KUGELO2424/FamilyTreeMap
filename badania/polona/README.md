@@ -459,3 +459,14 @@ Punkt wyjścia: wykaz rękopisów Mateusza w Bibliotece Czartoryskich u Czeppe (
 | 15:29–15:30 | Kraushar, TWPN ks. 3 t. 2 (4d9eb049), skany 364–365 | s. 353 (relacja Sierakowskiego 1823): „rękopism Puławskiego (przez Nielubowicza Czackiemu odkazany)” – tylko notatka |
 
 Do zrobienia: strona 2 wyników „Nielubowicza”; Teki Naruszewicza t. 22 nr 72 w MNK (gdy serwis nie będzie pod obciążeniem); który syn dał rękopisy Czackiemu (pytanie 93).
+
+### Druga strona „Nielubowicza”, „Nielubowiczowi”, Czacki (2.01.2027 15:41–15:57)
+
+| czas | zapytanie | wynik |
+|---|---|---|
+| 15:41 | treść: „Nielubowicza”, strona 2 (97–166) | **GW 1880 nr 106 s. 3 – „W Plancie u Nielubowicza księgozbiór” (Jelski)**; **GW 1850 nr 128 s. 4 – list króla 10 X 1779 („Bez metafory kocham ja Nielubowicza”)**; Kuryer Litewski 1817 nr 38/39 (s. 2/4) – Adam N. w komplecie exdywizorskim (nie pobrano, do porcji 113); Tygodnik Petersburski 1836 nr 71 – recenzja Narbutta (bez znaczenia genealogicznego); reszta: XX w., inne rodziny, znane już wpisy |
+| 15:48 | Czacki, O prawach 1861 (90afe423) | s. 99 przyp. 1: „To wiem od Mateusza Nielubowicza” – zapisano; syna brak |
+| 15:49 | „"Benedykta Nielubowicza"” | 0 |
+| 15:50 | „Nielubowiczowi” | 30; **Pamiętnik Słuchaczy UJ 1887 s. 514 (skan 527) – Naruszewicz płacił Nielubowiczowi 20 duk. kwartalnie (1781)**; Korzon t. 4/5 (znane); Witold N.-T. subdiakon 1927–28 (znany, porcja 88); Kuryer Litewski 1826–27 – Joachim i Ignacy N., regent słonimski (inna linia?) |
+
+Pytanie 93 (który syn dał rękopisy Czackiemu) nadal otwarte. Do zrobienia: Kuryer Litewski 1817 nr 38 (Adam, exdywizor), Ignacy N. regent ziemski słonimski 1827 (linia nowogródzka? por. „rodem z Nowogrodzkiego”).

@@ -240,3 +240,13 @@ Uwaga techniczna: `page=` w API FTS pozwala wyjść poza 50 trafień.
 - "Julian Nielubowicz" / "Juliana Nielubowicza" (IA FTS): Twardowski, „Wizyta jeneralna w gub. Mińskiej w r. 1819” (Archiwum do dziejów literatury i oświaty, t. 10, s. 327, 508–509, 557) – Julian, ziemski sprawnik piński 1819, zakłada szkółki parafialne (Horodno, Nobel, Serniki). Skan s. 508.
 - Mińskie Wiadomości Eparchialne 1912 nr 12: Kazimierz – 100 rb na remont cerkwi w Nienkowiczach.
 - "Матвѣя Адамовича" – tylko inny Matwiej Adamowicz (Nowosady, gub. wileńska 1906–1913); "Mateusz Nielubowicz" – wyłącznie Mateusz (1745–1797).
+
+## Porcja 148 (2.01.2027) – testament Mateusza (pytanie 93)
+
+| Zapytanie | Wynik |
+|---|---|
+| Polona "po Nielubowiczu" | 0 |
+| Polona "od Nielubowicza" | 3 – recenzja Narbutta (Tygodnik Petersburski 1836 nr 71, Pamiętnik Naukowy 1837) – znana |
+| IA FTS "Nielubowicza" AND "Czackiego" (27) | **Korzon, Wewnętrzne dzieje t. 3 s. 83: „regent jej [Komisji Skarbowej] Nielubowicz”, kasa obozowa króla VI 1792** – zapisane (niepewne); Akty Wileńskie t. 20: testament kan. Wilczopolskiego 1610 – kamienica „od pana Jana Nielubowicza” (XVII w., nie nasza) |
+| IA FTS "Nielubowicz" AND "testament" (264), AND "Poryck" (2), AND "rękopis" (31) | bez testamentu Mateusza |
+Wniosek: testamentu trzeba szukać w aktach grodzkich/ziemskich pińskich 1797–1798 (NGAB/NIAB) – druki nic nie dają.

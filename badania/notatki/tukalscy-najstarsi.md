@@ -300,3 +300,12 @@ Dalej: akt ślubu Paryż 26 VI 1922 (Archives de Paris), dossier MSZ (La Courneu
 - Położenie: SGKP t. 13 (1893) – Worotynicze, pow. kobryński, gm. Horodziec, ok. 20 w. od Kobrynia, przy ujściu kanału Muchawieckiego do Muchawca (w XVI w. pow. brzeski). Te same Worotynicze: AVAK t. 18 (granica z Kamieniem Szlacheckim), Boniecki t. 4 s. 260 (Dernałowiczowie, 1656).
 - Ponownie przeszukane: obie pińskie księgi pisarskie (1874, 1884) nie znają Tukalskich; w wyszukiwaniu pełnotekstowym IA Jakub występuje tylko u Hruszewskiego (1901) i Łozickiego, a Tukalscy w indeksie RGIA f. 823 to wyłącznie metropolita Józef.
 - Dalej: Opis wyp. 11–12 (gród brzeski po 1577), Metryka Litewska – działy Worotynicz.
+
+## Porcja 156 (2.01.2027): Jakub Tukalski – dalsze kwerendy (wyniki negatywne)
+
+- „Opis dokumentów Wileńskiego Centralnego Archiwum” ma tylko wyp. 1–10 (1901–1913). Wyp. 11–12 nie istnieją. Wyp. 1–9 (Rosienie, Upita, Wiłkomierz) nie wymieniają ani Tukalskich, ani Worotynicz.
+- Popis wojska WKL 1528 (Kamunikat, wyd. 2003): brak Tukalskich. Są inni Nielubowicze (np. Mikołaj, pow. wasiliski), ale nie mają z nami związku.
+- Hruszewski 1901: Tukalski występuje tylko na s. 135. Wcześniej mostowniczym pińskim był Iwan Wiazietycki (1529–1530).
+- Łozicki, „Pińsk XVI stulecia”: streszcza tylko ten sam dokument z 1562 r.
+- Polona, pełny tekst „Jakub Tukalski”: 0 wyników.
+- Pozostają archiwa: LVIA (księgi brzeskie 1570–1590), Metryka Litewska (lata 1560–1580) oraz Popis wojska 1567.

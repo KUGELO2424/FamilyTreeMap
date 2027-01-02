@@ -431,3 +431,17 @@ Dokumenty z Polony, które miały tylko link, dostały stronę skanu w `public/s
 - 1903 (44bec824-…) s. 664: Strutyn – Kazimierz (pow. złoczowski) → skan; s. 767 inny Kazimierz – poczta w Krakowie.
 - 1906 (fbfad3ee-…) s. 590: Laszki – Kazimierz, n. k.; Jarosław – Aleksander → skan.
 - Niezbadane: 1904 (3f227221-…, nie wczytał się), 1909 (cec5d88d-…), 1913 (2506e41c-…), 1889 (f8b16010-…), 1893 (001c794f-…), 1897 (dfa2b377-…).
+
+### Andrzej, Aloizy, synowie Adama (2.01.2027 14:53–15:16, odstęp ≥ 60 s)
+
+| Godz. | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 14:53 | treść: „"Aloizy Nielubowicz"” | 13 – tylko Kuryer Litewski 1823, 1825, 1829: regent (exdywizorski) Sądu Ziemskiego Mińskiego; nic o rodzinie |
+| 14:55–14:56 | „"Andrzej Nielubowicz"” (także z 4 frazami naraz) | 0; „"Andrzey Nielubowicz"” (15:14) – 0 |
+| 14:57–15:02 | treść: Tukalski Tukalskiego Tukalskiemu (dowolne ze słów) | 594, strony 1–5 (strona 6+ zwraca 0 – limit ok. 480). Poza znanymi: Biblioteka Warszawska 1886 t. 2 (komitet miński, niżej); Biuletyn PMH nr 8 (2013) (Mateusz 1784, niżej); Kurjer Warszawski 57/1858; Index codicum Musei Czartoryski (1928) – „Tukalski Matthaeus” (rękopisy w Muzeum Czartoryskich – nie sprawdzane); Obwieszczenia Publiczne 53/1939 – testament Władysława Tukalskiego (bez „Nielubowicz”, nie nasz?) |
+| 15:04–15:06 | Kurjer Warszawski 57/1858 (56ab3fd9-b321-43d3-9456-cdc6900f5616), skan 4 (s. 296) | „Wyjechali: … Tukalski Wład: Ob: do Grodna” (1 III 1858) – tylko imię zgodne z Władysławem (1834–1907), **nie łączę** |
+| 15:07–15:11 | Biblioteka Warszawska 1886 t. 2 (d4976506-7c32-44b8-8b7c-79ccb3e744d1), skan 217 = s. 215 | **Komitet Gubernialny Miński (11 IX 1858 – 23 V 1859), delegaci pow. pińskiego: Aleksander Skirmunt, Mateusz Tukalski-Nielubowicz, zast. Adam Statkowski** – skan pobrany (porcja 142) |
+| 15:13 | Biuletyn PMH nr 8 (2013) (2030cb90-402f-4bf4-89e9-1bb61060678e), s. 110–111 | **Mateusz N.-T., prawnik i historyk, w orszaku ks. Stanisława Poniatowskiego w podróży po Niemczech 1784 (Berlin); przyp. 38: list do Benedykta Morykoniego 26 VIII 1790, rękopis w Bibliotece Narodowej Litwy** (utwór chroniony – tylko fakty) |
+| 15:15 | „Jolenda Jolendy” | 3 – 1948, nie nasze |
+
+Wniosek: w Polonie nie ma nic więcej o Andrzeju ani o pochodzeniu Aloizego; trzeciego syna Adama nie znaleziono.

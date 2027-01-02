@@ -250,3 +250,13 @@ Uwaga techniczna: `page=` w API FTS pozwala wyjść poza 50 trafień.
 | IA FTS "Nielubowicza" AND "Czackiego" (27) | **Korzon, Wewnętrzne dzieje t. 3 s. 83: „regent jej [Komisji Skarbowej] Nielubowicz”, kasa obozowa króla VI 1792** – zapisane (niepewne); Akty Wileńskie t. 20: testament kan. Wilczopolskiego 1610 – kamienica „od pana Jana Nielubowicza” (XVII w., nie nasza) |
 | IA FTS "Nielubowicz" AND "testament" (264), AND "Poryck" (2), AND "rękopis" (31) | bez testamentu Mateusza |
 Wniosek: testamentu trzeba szukać w aktach grodzkich/ziemskich pińskich 1797–1798 (NGAB/NIAB) – druki nic nie dają.
+
+## Porcja 149 (2.01.2027) – Władysław (1834–1907) a powstanie 1863 (pytanie 46)
+
+| Zapytanie / źródło | Wynik |
+|---|---|
+| IA FTS "Władysław Nielubowicz", "Władysława Nielubowicza", "Нелюбовичъ Владиславъ", "Nielubowicz" AND "1863" | tylko inni Władysławowie (XX w.; lekarz W. Adamowicz) |
+| IA FTS "Mutwica", "Mutwicy" | Mutwica włodawska i wołkowyska – nie nasze |
+| Karpowicz 2020 (Wiesnik BrGU), powstanie w pow. pińskim | imienne listy zesłanych i ukaranych – bez Nielubowiczów |
+| WebSearch pl/ru | nic |
+Wniosek: w drukach nic; zostają akta NIAB (f. 296, f. 3, f. 299, f. 1521) i wspomnienia Hieronima.

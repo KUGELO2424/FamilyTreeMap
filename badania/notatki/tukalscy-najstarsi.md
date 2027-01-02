@@ -285,3 +285,10 @@ Dalej: akt ślubu Paryż 26 VI 1922 (Archives de Paris), dossier MSZ (La Courneu
 - Źródło pierwotne: H. Więckowska, Przegląd Współczesny nr 135–136 (1933) s. 212; BN rkps 2413 (batignolskie, 7 listów). Słowacki, Dzieła. Listy (1959) – list XXVII (IA, wypożyczalnia – nie czytane).
 - To NIE brat Mateusza; dodany jako osobna osoba bez połączenia (pytanie 94). Wyborca grodzieński 1831 = zapewne on.
 - Rocznik THL Paryż 1867 s. 342: „Maciej Tykalski-Nielubowicz” – Komitet Miński 1858 (= Mateusz Julian, syn Adama); skan zapisany.
+
+## Porcja 154 (2.01.2027): Tomasz Nielubowicz w TDP i katalogu BN
+
+- Okólniki TDP (IA/JBC): 1842 Chartres, 1843–45 Sours, 1845–46 Chartres (skan 1842). Demokrata Polski 1844 (Sours), 1847 (Chartres) – składki.
+- Katalog rkps BN t. 3: s. 30 (korespondent Centralizacji TDP), s. 131 (papiery A. Hłuszniewicza, list 1854) – skany.
+- Więckowska (Przegl. Współcz. 1933) – nieosiągalna online. Chronione: Micewski 1983 s. 237, Roczniki Biblioteczne 1971 s. 29.
+- Pochodzenie dalej nieznane; następny krok: archiwa francuskie (zasiłki uchodźców, Eure-et-Loir, AN F/7) – poza zasięgiem online.

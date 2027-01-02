@@ -292,3 +292,11 @@ Dalej: akt ślubu Paryż 26 VI 1922 (Archives de Paris), dossier MSZ (La Courneu
 - Katalog rkps BN t. 3: s. 30 (korespondent Centralizacji TDP), s. 131 (papiery A. Hłuszniewicza, list 1854) – skany.
 - Więckowska (Przegl. Współcz. 1933) – nieosiągalna online. Chronione: Micewski 1983 s. 237, Roczniki Biblioteczne 1971 s. 29.
 - Pochodzenie dalej nieznane; następny krok: archiwa francuskie (zasiłki uchodźców, Eure-et-Loir, AN F/7) – poza zasięgiem online.
+
+## Porcja 155 (2.01.2027): Jakub Tukalski i Worotynicze (pytanie 79)
+
+- Opis Wileńskiego Archiwum wyp. 10 (1913), s. 116, nr 442 (skan zapisany): 18 VII 1577 Jakub Tukalski pozywa Łukasza Krzywonosa-Worotynickiego „o nierozdzielenie gruntu” w majątku Worotynicze (uroczyska Nietesz i Piesoczna), a Wasyla Marcinowicza Worotynickiego o szkody. Tukalski był więc współwłaścicielem. Skąd miał ten udział (spadek, wiano), nie wiadomo; małżeństwo z Worotynicką to tylko hipoteza.
+- Inne wpisy z 1577 r. (nr 140, 246, 343): Łukasz Iw. Krzywonos-Worotynicki, żona Owdotia Iw. Wereszczaczanka; dług u Szczęsnego Wereszczaki zabezpieczony na Worotyniczach; bójka w Kobryniu.
+- Położenie: SGKP t. 13 (1893) – Worotynicze, pow. kobryński, gm. Horodziec, ok. 20 w. od Kobrynia, przy ujściu kanału Muchawieckiego do Muchawca (w XVI w. pow. brzeski). Te same Worotynicze: AVAK t. 18 (granica z Kamieniem Szlacheckim), Boniecki t. 4 s. 260 (Dernałowiczowie, 1656).
+- Ponownie przeszukane: obie pińskie księgi pisarskie (1874, 1884) nie znają Tukalskich; w wyszukiwaniu pełnotekstowym IA Jakub występuje tylko u Hruszewskiego (1901) i Łozickiego, a Tukalscy w indeksie RGIA f. 823 to wyłącznie metropolita Józef.
+- Dalej: Opis wyp. 11–12 (gród brzeski po 1577), Metryka Litewska – działy Worotynicz.

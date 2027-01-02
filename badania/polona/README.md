@@ -470,3 +470,11 @@ Do zrobienia: strona 2 wyników „Nielubowicza”; Teki Naruszewicza t. 22 nr 7
 | 15:50 | „Nielubowiczowi” | 30; **Pamiętnik Słuchaczy UJ 1887 s. 514 (skan 527) – Naruszewicz płacił Nielubowiczowi 20 duk. kwartalnie (1781)**; Korzon t. 4/5 (znane); Witold N.-T. subdiakon 1927–28 (znany, porcja 88); Kuryer Litewski 1826–27 – Joachim i Ignacy N., regent słonimski (inna linia?) |
 
 Pytanie 93 (który syn dał rękopisy Czackiemu) nadal otwarte. Do zrobienia: Kuryer Litewski 1817 nr 38 (Adam, exdywizor), Ignacy N. regent ziemski słonimski 1827 (linia nowogródzka? por. „rodem z Nowogrodzkiego”).
+
+### Kuryer Litewski 1817 nr 38, Kraushar, rękopis wywodu 1817 (2.01.2027 16:05–16:14)
+
+| Czas | Źródło | Wynik |
+|---|---|---|
+| 16:09–16:11 | Kuryer Litewski 1817 nr 38 (500bbd94-1279-4407-8093-232dde209cae), skany 2–4 | Skan 3 = Dodatek drugi (11 V 1817): sąd exdywizorski „Wiktorego Ordy, Stefana Terleckiego, Adama Nielubowicza, Urzędników Ziem. Ptu Pińskiego”, Wólka Dostojewska (Czaplic) – zapisane (porcja 146) |
+| 16:13 | Kraushar, TWPN ks. 3 t. 2 (4d9eb049-25e5-4b5c-b04f-6ef552815f02), skan 365 = s. 353 | „rękopism Puławskiego (przez Nielubowicza Czackiemu odkazany)” – imienia brak; zapisane (porcja 146) |
+| — | AGAD 1/399/0/-/468 (szukajwarchiwach, zdjęcia _max), skany 3–7 | Synowie Kazimierza: Szymon, Adam, Aleksander, Ksawery, Jan (bez Andrzeja); Andrzej i Scholastyka N. sprzedają Borowszczyznę 5 X 1808; Ignacy = syn Antoniego, nie Karola |

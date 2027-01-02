@@ -203,3 +203,17 @@ Skany (domena publiczna): `public/skany/ia_wilenskie_wg_1890_37_s26-27_tukalscy.
 - Czeppe 2024, s. 305: Adam ∞ ok. 1818 Gertruda Płaskowicka (Anna 1820), potem Felicjanna Wagner, córka aptekarza z Pińska (trzech synów, w tym Mateusz Julian 1823); zm. 1 VI 1838 w Plancie, pochowany w Horodyszczu – dopisani.
 - Wykaz majątków 1939 (kresy.genealodzy.pl, Centrum J. Rokickiego): Anna i Hieronim-Jan – Nowa Ziemia (gm. Moroczna) i Starosiele (gm. Pohost Zahorodzki); Kazimierz – Nieńkowicze; Helena T.-N. – Lichinicze (gm. Piaski, pow. wołkowyski).
 - NIAB (niab.by) – alfabet rodów szlachty mińskiej ma „Нелюбович, Тукальский-…”, bez sygnatur online. Czeppe cytuje NGAB f. 319 op. 2 nr 2225 (potomkowie Walentego) i wywód 1832 (Adam w imieniu braci).
+
+# Porcja 138 (2.01.2027) – pełny tekst IA, dalsze formy nazwiska
+| Zapytanie | Wynik |
+|---|---|
+| "Тукальскому-Нелюбовичу" | Ogłoszenia Senatu 1836 t. 3: **Andrzej T.-N., rotmistrz woj. nowogródzkiego** – kupno przy Gaciach (pow. borysowski), 19 III 1836 – NOWA OSOBA |
+| "Нелюбовичъ-Тукальскій" (30) | metropolita Józef (znany); Władysław Benedyktowicz – księga pamiątkowa gub. mińskiej (znany) |
+| "Nielubowicz Tukalski" (75) | ks. Witold (znany, porcja 88); sędzia grodzki J./Janusz N.-T. (Białystok – Nowe Prawo 12/1950; Brzeg – Informator sądowy 1947) – NIE SZUKAĆ DALEJ BEZ POWODU (pokolenie Hieronima/Seweryna, możliwi żyjący krewni); herbarz 1757 (znany) |
+| "Tukalski-Nielubowicz" (35) | Hieronim: obwód łowiecki 1205 ha gm. Wiczówka (Pol. Dz. Woj. 4/1929), medale w Brześciu 1937–1938 (Kurjer Wileński); Kazimierz – obwód w gm. Moroczno |
+| "Tukalskiego-Nielubowicza" (12) | Droblin – stajnia, „Bajaderka” (Wieś i Dwór 4/1913); Mutwica i Weszna (Lot Polski 9/1930); reszta znana (Korol, przejęcia Nieńkowicz) |
+| "Tukalska-Nielubicz" | Helena w Kijowie 1917 (Głos Narodu 43/1917) |
+| "Tadeusz Nielubowicz" | Pol. Dz. Woj. 23/1930 – to „Rydzewski Tadeusz” + „Nielubowicz Tukalski” bez imienia (OCR), NIE nowa osoba |
+| Lichinicze / Lechinicze | 1924–1936 Chodakowscy i Grabowska, bank 1936 – bez T.-N. |
+| "Andrzej/Andrzey Nielubowicz", "Andrzej Tukalski", "Андрея Тукальскаго", "Aloizy" formy ros. | 0 |
+Nominatim: Gacie (pow. borysowski) – nie znaleziono; Mostyszcze – tylko inne miejscowości tej nazwy.

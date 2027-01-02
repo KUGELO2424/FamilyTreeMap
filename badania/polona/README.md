@@ -445,3 +445,17 @@ Dokumenty z Polony, które miały tylko link, dostały stronę skanu w `public/s
 | 15:15 | „Jolenda Jolendy” | 3 – 1948, nie nasze |
 
 Wniosek: w Polonie nie ma nic więcej o Andrzeju ani o pochodzeniu Aloizego; trzeciego syna Adama nie znaleziono.
+
+### Rękopisy i biogramy Mateusza (2.01.2027 15:20–15:32, odstęp ≥ 60 s)
+
+Punkt wyjścia: wykaz rękopisów Mateusza w Bibliotece Czartoryskich u Czeppe (rkp. 696 IV, 697 IV, 966, 1065 IV, 1328 III, 1363 IV; Teki Naruszewicza t. 22 poz. 72). Biblioteka Cyfrowa MNK: t. 22 nr 72 (publication/4621, „Domena Publiczna”, sygn. 22 IV Rkps). Wyszukiwanie „Nielubowicz” w MNK dało 0 wyników; kolejne zapytania trafiły na weryfikację przeglądarki („High Load”), więc przerwano. epaveldas.lt (list do Morykoniego 1790) nie odpowiadał (2 próby).
+
+| Godz. | Zapytanie / obiekt | Wynik |
+|---|---|---|
+| 15:21 | treść: „Nielubowicza” | 166 (strona 1 z 2 przejrzana). Nowe poza znanymi niżej: Bartoszewicz 1853 i 1860, Koźmian 1842 (listy króla – znane z porcji 74), Marylski 1829 s. 13 (TPN nie zna daty śmierci Nielubowicza), Nussbaum 1890 s. 133 (oryginał ruski odnaleziony w 1790 r. przez Mateusza), Ilowajski 1872 s. 15 (Diariusz 1793 „Macieja Nielubowicza, komisarza”), Kraszewski 1847, Narbutt 1837, Augustaitis 1911, Czacki 1800/1844/1861 (wzmianki o pracach Mateusza), Iwanowski 1882 (Bohdan Nielubowicz, Siedliszcza – inna rodzina), Katalog batignolski BN 1933 (Tomasz Nielubowicz, emigrant – inna rodzina), Oksiński 1939 (dr Nielubowicz, lekarz 1863 – nie sprawdzano) |
+| 15:22–15:24 | Encyklopedyja powszechna t. XIX (85b66baf), skany 368–369 | **s. 361: hasło „Nielubowicz Tukalski (Mateusz)”** (F. M. S.) – skan pobrany (porcja 143, pytanie 65 rozwiązane) |
+| 15:25–15:26 | Gazeta Warszawska 1795 nr 33 (e40e1bcd), skan 1 | **„subaltern Julian Nielubowicz”** przy regencie kasy powstańczej – skan pobrany, łączenie z Julianem niepewne |
+| 15:27–15:28 | Pamiętnik Fizyjograficzny t. 4 (914ead09), skany 19–20 | **s. 428: Antoni Nielubowicz, kotewka z jeziora Pohost** – skan pobrany |
+| 15:29–15:30 | Kraushar, TWPN ks. 3 t. 2 (4d9eb049), skany 364–365 | s. 353 (relacja Sierakowskiego 1823): „rękopism Puławskiego (przez Nielubowicza Czackiemu odkazany)” – tylko notatka |
+
+Do zrobienia: strona 2 wyników „Nielubowicza”; Teki Naruszewicza t. 22 nr 72 w MNK (gdy serwis nie będzie pod obciążeniem); który syn dał rękopisy Czackiemu (pytanie 93).
